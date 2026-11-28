@@ -2734,13 +2734,17 @@
     {
       "id": "car-bugatti",
       "section": "cars",
-      "title": "Bugatti на прицепе у Boone Speedway",
-      "hint": "Boone Speedway: суперкар стоит на прицепе. В нём трекер.",
-      "confidence": "single",
+      "title": "Truffade Thrax (Bugatti) на прицепе у Boone Speedway",
+      "hint": "Boone Speedway, парковка снаружи трека: прицеп у контейнера SCOOP. Появляется не всегда, перезагружай сохранение, бывает 10-20 раз. В машине продвинутый трекер.",
+      "confidence": "confirmed",
       "sources": [
         {
           "name": "DETONATED",
           "url": "https://detonated.com/gta-6-best-car-locations/"
+        },
+        {
+          "name": "Game Rant",
+          "url": "https://gamerant.com/gta-6-fastest-car-truffade-thrax-locations-bugatti-veyron-grand-theft-auto-6/"
         }
       ],
       "added": "2026-11-27",
@@ -2918,13 +2922,21 @@
     {
       "id": "car-pink-lowrider",
       "section": "cars",
-      "title": "Розовый лоурайдер в гараже JakJak's",
-      "hint": "Юго-запад Вайс-Сити: JakJak's Garage, территория банды San4San.",
-      "confidence": "single",
+      "title": "Розовый донк Tulip из трейлера в гараже JakJak's",
+      "hint": "Ла-Перль, комплекс San4San, главная мастерская JakJak's Garage. Территория банды. Можно продать в Pay 'n' Spray или зарегистрировать.",
+      "confidence": "confirmed",
       "sources": [
         {
           "name": "DETONATED",
           "url": "https://detonated.com/gta-6-best-car-locations/"
+        },
+        {
+          "name": "gta6.house",
+          "url": "https://gta6.house/library/vehicles/donk"
+        },
+        {
+          "name": "Game Checklists",
+          "url": "https://game-checklists.com/gta6/standout-vehicles-checklist/"
         }
       ],
       "added": "2026-11-27",
@@ -2979,12 +2991,16 @@
       "id": "car-kamacho",
       "section": "cars",
       "title": "Грузовик Kamacho на складе Leonida Carrier",
-      "hint": "Запад Вайс-Сити: зачисти склад Leonida Carrier, машина в заднем гараже. Перекраска в Pay 'n' Spray регистрирует за $9000.",
-      "confidence": "single",
+      "hint": "Balsero, склад Leonida Carrier: зачисти его, машина в юго-восточном гараже, заходи через западный. Перекраска в Pay 'n' Spray регистрирует за $9000.",
+      "confidence": "confirmed",
       "sources": [
         {
           "name": "DETONATED",
           "url": "https://detonated.com/gta-6-best-car-locations/"
+        },
+        {
+          "name": "LeonidaPlayers",
+          "url": "https://leonidaplayers.com/guides/gta-6-standout-vehicles-rare-car-locations-list"
         }
       ],
       "added": "2026-11-27",
@@ -3039,16 +3055,21 @@
       "id": "car-dom-charger",
       "section": "cars",
       "title": "Charger Доминика из «Форсажа» к северу от Порт-Геллхорна",
-      "hint": "Север карты, выше Порт-Геллхорна: стоит запертым рядом с прицепом-домом.",
+      "hint": "Север карты, выше Порт-Геллхорна: стоит запертым рядом с прицепом-домом. По другому гайду: Грейсон, сарай за деревянным домом. Разбей окно, Key Cloner не нужен. Ржаво-синий, перекрась в чёрный.",
       "confidence": "single",
       "sources": [
         {
           "name": "DETONATED",
           "url": "https://detonated.com/gta-6-best-car-locations/"
+        },
+        {
+          "name": "LeonidaPlayers",
+          "url": "https://leonidaplayers.com/guides/gta-6-standout-vehicles-rare-car-locations-list"
         }
       ],
       "added": "2026-11-27",
-      "added_by": "lead"
+      "added_by": "lead",
+      "note": "Источники расходятся в месте: DETONATED - север от Порт-Геллхорна, LeonidaPlayers - Грейсон."
     },
     {
       "id": "car-gold-rolls",
@@ -3116,12 +3137,20 @@
       "id": "car-infernus",
       "section": "cars",
       "title": "Pegassi Infernus в гараже полиции Кросстаун",
-      "hint": "Кросстаун, гараж полицейского участка на NW 9th St, 7-й уровень. Выезжай по пандусам или прыгни с крыши. Нужен Key Cloner (задание Randy's Wish List).",
-      "confidence": "single",
+      "hint": "Кросстаун, гараж полицейского участка на NW 9th St, 7-й уровень, у двери на лестницу. Код южной лестницы: 5270. Выезжай по пандусам или прыгни с крыши. Нужен Key Cloner (задание Randy's Wish List).",
+      "confidence": "confirmed",
       "sources": [
         {
           "name": "gta6pat (по Insider Gaming и Sportskeeda)",
           "url": "https://gta6pat.com/secrets/hidden-cars/"
+        },
+        {
+          "name": "PowerPyx",
+          "url": "https://www.powerpyx.com/gta-6-randys-wish-list-car-locations-walkthrough/"
+        },
+        {
+          "name": "GTABase",
+          "url": "https://www.gtabase.com/gta-6/strangers/randys-wish-list"
         }
       ],
       "added": "2026-11-27",
@@ -3162,6 +3191,336 @@
       "added_by": "lead",
       "chapter": 3,
       "chapter_note": "Randy's Wish List"
+    },
+    {
+      "id": "car-penumbra-ff",
+      "section": "cars",
+      "title": "Maibatsu Penumbra FF (Eclipse Пола Уокера) на острове Веспуччи",
+      "hint": "Остров Веспуччи, вилла в середине острова, слева по дороге к Вайс-Бич. Перелезь изгородь, вскрой боковую дверь у гаража. Сработает сигналка: выключи на щитке у дальней стены, ворота подними выключателем. Окно разбей или Slim Jim. Багажник не открывай. Сохранить: Pay 'n' Spray, Register. Если машины нет, загляни позже.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "Gfinity",
+          "url": "https://www.gfinityesports.com/article/gta-6-how-to-find-the-fast-furious-1995-mitsubishi-eclipse"
+        },
+        {
+          "name": "Jalopnik",
+          "url": "https://www.jalopnik.com/2322396/gta-6-grand-theft-auto-paul-walker-fast-and-furious-toyota-supra-turbo-tribute/"
+        },
+        {
+          "name": "games.gg",
+          "url": "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-paul-walker-car-location-how-to-get/"
+        }
+      ],
+      "added": "2026-11-29",
+      "added_by": "claude"
+    },
+    {
+      "id": "car-thrax-starfish",
+      "section": "cars",
+      "title": "Truffade Thrax Эндрю Нода на юге острова Старфиш",
+      "hint": "Юг острова Старфиш, особняк у Sabal Cir, гараж. Отсканируй WAiNK 10 меток No Flusher, потом на складе введи код 8554013. Трекера нет. Регистрация у Moses $70 000.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "LeonidaPlayers",
+          "url": "https://leonidaplayers.com/guides/gta-6-standout-vehicles-rare-car-locations-list"
+        },
+        {
+          "name": "Game Rant",
+          "url": "https://gamerant.com/gta-6-fastest-car-truffade-thrax-locations-bugatti-veyron-grand-theft-auto-6/"
+        }
+      ],
+      "added": "2026-11-29",
+      "added_by": "claude"
+    },
+    {
+      "id": "car-black-emerus",
+      "section": "cars",
+      "title": "Чёрный Emerus с красной подсветкой в порту Вайс-Сити",
+      "hint": "Порт Вайс-Сити, жёлтый контейнер. Нужен резак (Cut Tool), он появляется в главе 3.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "DETONATED",
+          "url": "https://detonated.com/gta-6-best-car-locations/"
+        },
+        {
+          "name": "LeonidaPlayers",
+          "url": "https://leonidaplayers.com/guides/gta-6-standout-vehicles-rare-car-locations-list"
+        }
+      ],
+      "added": "2026-11-29",
+      "added_by": "claude",
+      "chapter": 3
+    },
+    {
+      "id": "car-firebug-dominator",
+      "section": "cars",
+      "title": "Vapid Firebug Dominator у мотеля La Cascara",
+      "hint": "Порт-Геллхорн, заброшенный мотель La Cascara, машина у входа. Заперта: разбей окно и заведи напрямую.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "LeonidaPlayers",
+          "url": "https://leonidaplayers.com/guides/gta-6-standout-vehicles-rare-car-locations-list"
+        },
+        {
+          "name": "The GTA 6 Files",
+          "url": "https://thegta6files.com/guides/gta-6-rare-and-hidden-vehicles"
+        }
+      ],
+      "added": "2026-11-29",
+      "added_by": "claude"
+    },
+    {
+      "id": "car-gold-infernus",
+      "section": "cars",
+      "title": "Золотой Infernus Gold Rope в Амброзии",
+      "hint": "Амброзия, Reservoir St, дом у воды: машина под навесом крыльца. Сигналка и продвинутый трекер, нужен Key Cloner.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "LeonidaPlayers",
+          "url": "https://leonidaplayers.com/guides/gta-6-standout-vehicles-rare-car-locations-list"
+        }
+      ],
+      "added": "2026-11-29",
+      "added_by": "claude",
+      "chapter": 3
+    },
+    {
+      "id": "car-comet-class-act",
+      "section": "cars",
+      "title": "Зелёный Pfister Comet Class Act на юго-западе острова Старфиш",
+      "hint": "Юго-запад острова Старфиш, подъездная дорожка особняка. Заходи через ворота пешком. Нужен Key Cloner.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "LeonidaPlayers",
+          "url": "https://leonidaplayers.com/guides/gta-6-standout-vehicles-rare-car-locations-list"
+        }
+      ],
+      "added": "2026-11-29",
+      "added_by": "claude",
+      "chapter": 3
+    },
+    {
+      "id": "car-charred-toros",
+      "section": "cars",
+      "title": "Донк Pegassi Charred Toros у притона в Ла-Перль",
+      "hint": "Север Ла-Перль, NW 10th Ave, двор притона (Trap House). Подходишь - нападает San4San. Трекера нет, Key Cloner не нужен. Регистрация со 2 главы: Moses или Pay 'n' Spray, $8950.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "gta6.house",
+          "url": "https://gta6.house/library/vehicles/donk"
+        },
+        {
+          "name": "Game Checklists",
+          "url": "https://game-checklists.com/gta6/standout-vehicles-checklist/"
+        }
+      ],
+      "added": "2026-11-29",
+      "added_by": "claude"
+    },
+    {
+      "id": "car-donks-more",
+      "section": "cars",
+      "title": "Ещё донки: Rockridge, Сток-ярд, округ Леонард",
+      "hint": "Declasse Blue Silk Walton: парковка в Rockridge к северу от станции метро Fleeca Field. Dinka Donk Verus: контейнер в Rockridge. Buckingham Bourbon Windsor: Сток-ярд, студия, съёмочная площадка. Maibatsu Donk Caddy: округ Леонард, Dwindle Wood.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "Game Checklists",
+          "url": "https://game-checklists.com/gta6/standout-vehicles-checklist/"
+        }
+      ],
+      "added": "2026-11-29",
+      "added_by": "claude"
+    },
+    {
+      "id": "car-randy-how",
+      "section": "cars",
+      "title": "Список Randy: как сдавать машины",
+      "hint": "Глава 3, миссия Clonin' Keys, Makin' GS: после неё есть Key Cloner и список Randy. Подходит любая машина нужной модели, даже с улицы. Сдавай в метку Randy в Balsero, целой: за битую платят меньше. Чинись на заправке к северу от его салона. WAiNK покажет, какой трекер. Нет машины на месте - перезагрузи сохранение.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "PowerPyx",
+          "url": "https://www.powerpyx.com/gta-6-randys-wish-list-car-locations-walkthrough/"
+        },
+        {
+          "name": "GTABase",
+          "url": "https://www.gtabase.com/gta-6/strangers/randys-wish-list"
+        }
+      ],
+      "added": "2026-11-29",
+      "added_by": "claude",
+      "chapter": 3
+    },
+    {
+      "id": "car-randy-dealers",
+      "section": "cars",
+      "title": "Список Randy: салоны в Бэйсайде и Саутсайде",
+      "hint": "Салон в Бэйсайде: Dubsta слева от входа, Jubilee за стойкой, Paragon и Itali RSX в южном углу, Windsor Drop (выезжай через восточную стену). Саутсайд, три шестиугольных шоурума на северо-востоке: Toros и Banshee в центральном, Growler внутри и к северу.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "PowerPyx",
+          "url": "https://www.powerpyx.com/gta-6-randys-wish-list-car-locations-walkthrough/"
+        }
+      ],
+      "added": "2026-11-29",
+      "added_by": "claude",
+      "chapter": 3
+    },
+    {
+      "id": "car-randy-islands",
+      "section": "cars",
+      "title": "Список Randy: острова Веспуччи, Казанова, Белвилл",
+      "hint": "Остров Веспуччи: Tempesta во дворе 4-го дома к северу от центральной дороги, Furia во дворе 2-го. Остров Казанова: Baller ST-D во дворе 2-го дома к северу от центральной дороги. Белвилл: Jugular в запертом гараже у дома к северу от Peewees.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "PowerPyx",
+          "url": "https://www.powerpyx.com/gta-6-randys-wish-list-car-locations-walkthrough/"
+        }
+      ],
+      "added": "2026-11-29",
+      "added_by": "claude",
+      "chapter": 3
+    },
+    {
+      "id": "car-coquette-d10",
+      "section": "cars",
+      "title": "Invetero Coquette D10 на острове Ваксман",
+      "hint": "Остров Ваксман, компаунд. Ключи в кабинете на верхнем этаже. Машина из списка Randy.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "Insider Gaming",
+          "url": "https://insider-gaming.com/where-to-find-all-of-randys-wishlist-supercars-in-gta-6-car-locations-tips/"
+        },
+        {
+          "name": "gta.guide",
+          "url": "https://gta.guide/gta-6/guides/randy-wish-list-cars"
+        },
+        {
+          "name": "GamingBolt",
+          "url": "https://gamingbolt.com/gta-6-guide-all-22-randys-wish-list-cars-and-where-to-find-them"
+        }
+      ],
+      "added": "2026-11-29",
+      "added_by": "claude",
+      "chapter": 3
+    },
+    {
+      "id": "car-mamba-gt",
+      "section": "cars",
+      "title": "Declasse Mamba GT '64 в Leaf Links",
+      "hint": "Leaf Links, особняк. Появится, только когда Randy позвонит сам. Клонировать нельзя: укради ключи в доме.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "Insider Gaming",
+          "url": "https://insider-gaming.com/where-to-find-all-of-randys-wishlist-supercars-in-gta-6-car-locations-tips/"
+        },
+        {
+          "name": "gta.guide",
+          "url": "https://gta.guide/gta-6/guides/randy-wish-list-cars"
+        }
+      ],
+      "added": "2026-11-29",
+      "added_by": "claude",
+      "chapter": 3
+    },
+    {
+      "id": "car-stolen-valor",
+      "section": "cars",
+      "title": "Вертолёт Lapwing Stolen Valor на Бобкэт-Ки",
+      "hint": "Юго-восток Бобкэт-Ки, аэродром. Не заперт, садись и лети.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "LeonidaPlayers",
+          "url": "https://leonidaplayers.com/guides/gta-6-standout-vehicles-rare-car-locations-list"
+        },
+        {
+          "name": "Game Checklists",
+          "url": "https://game-checklists.com/gta6/standout-vehicles-checklist/"
+        },
+        {
+          "name": "All Things How",
+          "url": "https://allthings.how/gta-6-rare-cars-standout-vehicles-locations/"
+        }
+      ],
+      "added": "2026-11-29",
+      "added_by": "claude"
+    },
+    {
+      "id": "car-erode-giant",
+      "section": "cars",
+      "title": "Мотоцикл Del Perro Midsummer Erode в руке великана",
+      "hint": "Юг Bonanza, лесистый холм, статуя Bonanza Giant: мотоцикл у неё в руке. Лезь наверх.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "LeonidaPlayers",
+          "url": "https://leonidaplayers.com/guides/gta-6-standout-vehicles-rare-car-locations-list"
+        }
+      ],
+      "added": "2026-11-29",
+      "added_by": "claude"
+    },
+    {
+      "id": "car-carbos-tree",
+      "section": "cars",
+      "title": "Nagasaki Hung Carbos RS на дереве в Белвилле",
+      "hint": "Северо-запад Белвилла, дерево у железной дороги: мотоцикл висит на ветках. Сбей или залезь.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "LeonidaPlayers",
+          "url": "https://leonidaplayers.com/guides/gta-6-standout-vehicles-rare-car-locations-list"
+        }
+      ],
+      "added": "2026-11-29",
+      "added_by": "claude"
+    },
+    {
+      "id": "car-beer-marshall",
+      "section": "cars",
+      "title": "Vapid Beer Monster Marshall на крыше Mud Club",
+      "hint": "Северо-восток Фрогсуотер, бар Thrillbilly Mud Club: монстр-трак стоит на крыше.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "LeonidaPlayers",
+          "url": "https://leonidaplayers.com/guides/gta-6-standout-vehicles-rare-car-locations-list"
+        }
+      ],
+      "added": "2026-11-29",
+      "added_by": "claude"
+    },
+    {
+      "id": "car-ridgway",
+      "section": "cars",
+      "title": "Броневик Hauners Ridgway у бункера в Грассриверс",
+      "hint": "Северо-запад болот Грассриверс, вход в секретный бункер: машина стоит перед ним.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "LeonidaPlayers",
+          "url": "https://leonidaplayers.com/guides/gta-6-standout-vehicles-rare-car-locations-list"
+        },
+        {
+          "name": "Game Checklists",
+          "url": "https://game-checklists.com/gta6/standout-vehicles-checklist/"
+        }
+      ],
+      "added": "2026-11-29",
+      "added_by": "claude"
     },
     {
       "id": "merman",
