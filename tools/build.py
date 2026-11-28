@@ -25,6 +25,8 @@ OUT = ROOT / "out"
 CONFIDENCE_TAGS = {"confirmed": "●", "single": "○", "rumor": "◇"}
 KINDS = ("egg", "poi")
 POI_TITLE = "Отсылки: прийти и посмотреть"
+# Разделы-справки: их не «находят», галочки там не нужны.
+NO_MARK = {"cheats", "controls"}
 CONFIDENCE_NAMES = {"confirmed": "подтверждено", "single": "одно сообщение", "rumor": "слух"}
 
 # Слова, которые почти всегда означают, что автор описывает награду, а не путь к ней.
@@ -447,6 +449,10 @@ def _new_ids(data: dict, days: int = 2) -> set[str]:
     return out
 
 
+def mk_btn(id_: str) -> str:
+    return f'<button type="button" class="mk" role="checkbox" aria-label="Найдено" data-mark="{esc(id_)}"></button>'
+
+
 def render_html(data: dict, links: dict | None = None, img_prefix: str = "../",
                 need_credit: bool = False, print_href: str = "") -> str:
     """Обычная версия: сайт с кодами середины 2000-х (таблицы, меню слева, бегущая строка)."""
@@ -600,7 +606,7 @@ def render_html(data: dict, links: dict | None = None, img_prefix: str = "../",
                 add(f'<tr><td colspan="2" class="sub">{esc(POI_TITLE)}</td></tr>\n')
             new = '<span class="new">NEW!</span>' if e["id"] in fresh else ""
             add(f'<tr class="r{i % 2}" id="e-{esc(e["id"])}" data-added="{esc(e.get("added", ""))}" data-mrow="{esc(e["id"])}"><td class="k">'
-                f'<button type="button" class="mk" role="checkbox" aria-label="Найдено" data-mark="{esc(e["id"])}"></button><span class="tag">{CONFIDENCE_TAGS[e["confidence"]]}</span> '
+                f'{"" if e["section"] in NO_MARK else mk_btn(e["id"])}<span class="tag">{CONFIDENCE_TAGS[e["confidence"]]}</span> '
                 f'{iconize(esc(e["title"]))}{new}</td><td>{thumb(e)}{render_hint(e["hint"])}</td></tr>\n')
         add('</table><div class="up"><a href="#top">[наверх]</a></div>\n')
 
@@ -1069,7 +1075,7 @@ def render_modern(data: dict, links: dict | None = None, img_prefix: str = "../"
             ch = f'<span class="ch">гл. {e["chapter"]}</span>' if e.get("chapter") else '<span></span>'
             items.append(f'<li class="it" data-mrow="{esc(e["id"])}" data-tab="{k}" data-t="e-{esc(e["id"])}" data-added="{esc(e.get("added", ""))}" tabindex="-1">'
                          f'<span class="dot {e["confidence"]}"></span><span class="k">{iconize(esc(e["title"]))}</span>{ch}'
-                         f'<button type="button" class="mk" role="checkbox" aria-label="Найдено" data-mark="{esc(e["id"])}"></button></li>')
+                         f'{"<span></span>" if e["section"] in NO_MARK else mk_btn(e["id"])}</li>')
             where = esc(s_["title"]) + (f" · глава {e['chapter']}" if e.get("chapter") else "")
             if e.get("chapter_note"):
                 where += " · " + esc(e["chapter_note"])
@@ -1078,7 +1084,7 @@ def render_modern(data: dict, links: dict | None = None, img_prefix: str = "../"
                         f'<span class="btn cir">○</span> Назад</button>'
                         f'<h2>{iconize(esc(e["title"]))}</h2><div class="where">{where}</div>'
                         f'<div class="h">{render_hint(e["hint"])}</div>'
-                        f'<button type="button" class="mkbig" role="checkbox" data-mark="{esc(e["id"])}"></button>{pic(e)}'
+                        f'{"" if e["section"] in NO_MARK else f"<button type=\"button\" class=\"mkbig\" role=\"checkbox\" data-mark=\"{esc(e['id'])}\"></button>"}{pic(e)}'
                         f'<div class="meta">{conf[e["confidence"]].capitalize()}. Источники: {srcs}</div></article>')
     for w in waink:
         for i2, it in enumerate(data["checklists"][w["id"]]):

@@ -119,7 +119,10 @@ class MarksTests(unittest.TestCase):
         old, modern = build.render_html(data), build.render_modern(data)
         for e in data["entries"]:
             for page in (old, modern):
-                self.assertIn(f'data-mark="{e["id"]}"', page)
+                if e["section"] in build.NO_MARK:
+                    self.assertNotIn(f'data-mark="{e["id"]}"', page)
+                else:
+                    self.assertIn(f'data-mark="{e["id"]}"', page)
 
 
 if __name__ == "__main__":
