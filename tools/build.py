@@ -24,7 +24,7 @@ OUT = ROOT / "out"
 
 CONFIDENCE_TAGS = {"confirmed": "●", "single": "○", "rumor": "◇"}
 KINDS = ("egg", "poi")
-POI_TITLE = "Точки интереса: просто посмотреть"
+POI_TITLE = "Отсылки: прийти и посмотреть"
 CONFIDENCE_NAMES = {"confirmed": "подтверждено", "single": "одно сообщение", "rumor": "слух"}
 
 # Слова, которые почти всегда означают, что автор описывает награду, а не путь к ней.
@@ -484,7 +484,7 @@ def render_html(data: dict, links: dict | None = None, img_prefix: str = "../",
     add('<table class="main"><tr><td colspan="2" class="top">'
         '<div class="logo">LEONIDA<span>-CHEATS</span> <small>.narod.ru</small></div>'
         '<div class="slogan">Коды, секреты и пасхалки к GTA VI. Без спойлеров.</div></td></tr>\n')
-    nav = [lnk("Главная"), lnk("Пасхалки"), lnk("Машины"), lnk("Ultimate"), lnk("Читы"), lnk("Кнопки"), lnk("Версия для печати"),
+    nav = [lnk("Главная"), lnk("Пасхалки"), lnk("Машины"), lnk("Ultimate", "Бонусы Ultimate"), lnk("Читы"), lnk("Кнопки", "Управление"), lnk("Версия для печати"),
            lnk("Файлы", "Скачать PDF"), lnk("Форум"), lnk("Гостевая книга")]
     nav.insert(5, '<a href="#" data-mopen>Мои отметки</a>')
     if links.get("Современная версия"):
@@ -573,7 +573,8 @@ def render_html(data: dict, links: dict | None = None, img_prefix: str = "../",
             if not items:
                 continue
             add(f'<a name="{sid}"></a><table class="codes" id="{sid}"><tr><th colspan="2" class="sech">'
-                f'{esc(sec["title"])}</th></tr>\n')
+                f'{esc(sec["title"])}</th></tr>\n'
+                f'<tr><td colspan="2" class="sub">Только пешком: рядом телефон завибрирует. Зажми крестовину вверх, открой WAiNK и наведи камеру. 100 сканов из 108 дают трофей.</td></tr>\n')
             for i, item in enumerate(items, 1):
                 add(f'<tr class="r{i % 2}" data-mrow="{sid}-{i - 1}"><td class="ci" style="width:40px">'
                     f'<button type="button" class="mk" role="checkbox" aria-label="Найдено" data-mark="{sid}-{i - 1}"></button></td>'
@@ -1049,9 +1050,9 @@ def render_modern(data: dict, links: dict | None = None, img_prefix: str = "../"
     polls_path = ROOT / "data" / "polls.json"
     polls = json.loads(polls_path.read_text(encoding="utf-8")) if polls_path.is_file() else []
     waink = [s_ for s_ in secs if s_.get("type") == "checklist"]
-    tabs = [("egg", "Пасхалки", counts["egg"]), ("poi", "Точки интереса", counts["poi"]), ("cars", "Машины", counts["cars"]), ("ultimate", "Ultimate", counts["ultimate"]),
+    tabs = [("egg", "Пасхалки", counts["egg"]), ("poi", "Отсылки", counts["poi"]), ("cars", "Машины", counts["cars"]), ("ultimate", "Бонусы Ultimate", counts["ultimate"]),
             ("cheats", "Читы", counts["cheats"]),
-            ("controls", "Кнопки", counts["controls"]), ("waink", "WAiNK", sum(len(data["checklists"][w["id"]]) for w in waink)),
+            ("controls", "Управление", counts["controls"]), ("waink", "Сканы WAiNK", sum(len(data["checklists"][w["id"]]) for w in waink)),
             ("chapters", "По главам", len(groups)), ("polls", "Опросы", len(polls))]
 
     items: list[str] = []
@@ -1093,7 +1094,7 @@ def render_modern(data: dict, links: dict | None = None, img_prefix: str = "../"
             mp = (f'<div class="shot"><a class="zoom" href="{url}" target="_blank"><img class="map" src="{url}" alt=""></a>'
                   + (f'<div class="cap">Скрин: <a href="{esc(src["url"])}">{esc(src["name"])}</a></div>' if src else "") + "</div>")
         dets.append(f'<article class="det" id="wk-{esc(w["id"])}" hidden><button class="back" type="button"><span class="btn cir">○</span> Назад</button>'
-                    f'<h2>{esc(w["title"])}</h2><div class="where">Отмечай найденное, отметки сохраняются</div>'
+                    f'<h2>{esc(w["title"])}</h2><div class="where">Только пешком: рядом телефон завибрирует. Зажми крестовину вверх, открой WAiNK и наведи камеру. 100 сканов из 108 дают трофей.</div>'
                     f'<div class="chk">{boxes}</div>{mp}</article>')
     for gi, (cname, gitems) in enumerate(groups):
         items.append(f'<li class="it" data-tab="chapters" data-t="ch-{gi}" tabindex="-1"><span class="dot"></span>'
