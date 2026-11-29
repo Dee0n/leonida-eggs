@@ -1547,6 +1547,26 @@ SITE_URL = "https://dee0n.github.io/leonida-eggs/"
 POLLS_API = "https://leonida-polls.leonida-eggs.workers.dev"
 
 
+def write_seo(data: dict) -> None:
+    """Описания для поиска, страницы по темам, карта сайта и файлы из assets/."""
+    import seo
+
+    index, modern = SITE / "index.html", SITE / "modern.html"
+    title = "LEONIDA: пасхалки и секреты GTA 6, современный вид"
+    index.write_text(seo.main_page(index.read_text(encoding="utf-8"), data, SITE_URL), encoding="utf-8")
+    modern.write_text(seo.with_head(modern.read_text(encoding="utf-8"), title, seo.head(
+        SITE_URL, title, "Пасхалки, машины, читы и точки WAiNK в GTA 6. Без спойлеров.", SITE_URL)), encoding="utf-8")
+    for name in ("print.html", "print-modern.html"):
+        f = SITE / name
+        f.write_text(seo.with_head(f.read_text(encoding="utf-8"), "Версия для печати - LEONIDA",
+                                   '<meta name="robots" content="noindex, follow">'), encoding="utf-8")
+    for topic in seo.TOPICS:
+        (SITE / f"{topic[0]}.html").write_text(seo.topic_page(topic, data, SITE_URL, render_hint), encoding="utf-8")
+    (SITE / "sitemap.xml").write_text(seo.sitemap(data, SITE_URL), encoding="utf-8")
+    for f in (ROOT / "assets").iterdir():
+        shutil.copy2(f, SITE / f.name)
+
+
 def cmd_site(args: argparse.Namespace) -> int:
     """Публичная версия для GitHub Pages: docs/index.html и PDF без картинок."""
     data = load_data()
@@ -1602,6 +1622,7 @@ def cmd_site(args: argparse.Namespace) -> int:
         print(f"Готово: {SITE / 'leonida_easter_eggs_modern.pdf'}")
     index.write_text(render_html(data, links=site_links, img_prefix="", need_credit=True), encoding="utf-8")
     print(f"Готово: {print_page}")
+    write_seo(data)
     (SITE / "leonida_easter_eggs.txt").write_text(render_txt(data), encoding="utf-8")
     (SITE / ".nojekyll").write_text("", encoding="utf-8")
     print(f"Готово: {index}")

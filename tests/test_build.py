@@ -135,5 +135,16 @@ class PollsTests(unittest.TestCase):
                 self.assertIn(f'data-poll="{poll["id"]}"', page)
 
 
+class SeoTests(unittest.TestCase):
+    def test_every_entry_is_on_exactly_one_topic_page(self) -> None:
+        import seo
+        data = build.load_data()
+        for e in data["entries"]:
+            n = sum(1 for t in seo.TOPICS if t[3] and t[3](e))
+            self.assertEqual(n, 1, e["id"])
+        for t in seo.TOPICS:
+            self.assertIn('rel="canonical"', seo.topic_page(t, data, build.SITE_URL, build.render_hint))
+
+
 if __name__ == "__main__":
     unittest.main()
