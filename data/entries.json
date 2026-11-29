@@ -122,7 +122,7 @@
     {
       "id": "tommy-substations",
       "section": "keys",
-      "title": "Весь штат: 12 электроподстанций LPL (Leonida Power & Light)",
+      "title": "Весь штат: 12 электроподстанций LPL",
       "hint": "По всему штату, только своим ходом, без быстрого перемещения. На каждой синяя буква и кнопка или рычаг. Буквы по порядку: LIFEISPASSINGMEBY.",
       "confidence": "confirmed",
       "sources": [
@@ -2872,13 +2872,29 @@
     {
       "id": "car-itali-rsx",
       "section": "cars",
-      "title": "Grotti Itali RSX в гараже Rialto Island",
-      "hint": "Rialto Island, закрытый гараж. Нужен Key Cloner.",
-      "confidence": "single",
+      "title": "Список Рэнди: Grotti Itali RSX",
+      "hint": "Остров Веспуччи (Rialto Islands): перелезь деревянный забор, правая дверь гаража. Или салон Status Auto Imports в Бэйсайде, южный угол. Нужен Key Cloner.",
+      "confidence": "confirmed",
       "sources": [
         {
           "name": "DETONATED",
           "url": "https://detonated.com/gta-6-best-car-locations/"
+        },
+        {
+          "name": "Insider Gaming",
+          "url": "https://insider-gaming.com/where-to-find-all-of-randys-wishlist-supercars-in-gta-6-car-locations-tips/"
+        },
+        {
+          "name": "gta.guide",
+          "url": "https://gta.guide/gta-6/guides/randy-wish-list-cars"
+        },
+        {
+          "name": "PowerPyx",
+          "url": "https://www.powerpyx.com/gta-6-randys-wish-list-car-locations-walkthrough/"
+        },
+        {
+          "name": "GTABase",
+          "url": "https://www.gtabase.com/gta-6/strangers/randys-wish-list"
         }
       ],
       "added": "2026-11-27",
@@ -3042,21 +3058,13 @@
     {
       "id": "car-pink-lowrider",
       "section": "cars",
-      "title": "Розовый донк Tulip из трейлера в гараже JakJak's",
-      "hint": "Ла-Перль, комплекс San4San, главная мастерская JakJak's Garage. Территория банды. Можно продать в Pay 'n' Spray или зарегистрировать.",
-      "confidence": "confirmed",
+      "title": "Розовый лоурайдер в гараже JakJak's",
+      "hint": "Юго-запад Вайс-Сити: JakJak's Garage, территория банды San4San.",
+      "confidence": "single",
       "sources": [
         {
           "name": "DETONATED",
           "url": "https://detonated.com/gta-6-best-car-locations/"
-        },
-        {
-          "name": "gta6.house",
-          "url": "https://gta6.house/library/vehicles/donk"
-        },
-        {
-          "name": "Game Checklists",
-          "url": "https://game-checklists.com/gta6/standout-vehicles-checklist/"
         }
       ],
       "added": "2026-11-27",
@@ -3175,21 +3183,16 @@
       "id": "car-dom-charger",
       "section": "cars",
       "title": "Charger Доминика из «Форсажа» к северу от Порт-Геллхорна",
-      "hint": "Север карты, выше Порт-Геллхорна: стоит запертым рядом с прицепом-домом. По другому гайду: Грейсон, сарай за деревянным домом. Разбей окно, Key Cloner не нужен. Ржаво-синий, перекрась в чёрный.",
+      "hint": "Север карты, выше Порт-Геллхорна: стоит запертым рядом с прицепом-домом.",
       "confidence": "single",
       "sources": [
         {
           "name": "DETONATED",
           "url": "https://detonated.com/gta-6-best-car-locations/"
-        },
-        {
-          "name": "LeonidaPlayers",
-          "url": "https://leonidaplayers.com/guides/gta-6-standout-vehicles-rare-car-locations-list"
         }
       ],
       "added": "2026-11-27",
-      "added_by": "lead",
-      "note": "Источники расходятся в месте: DETONATED - север от Порт-Геллхорна, LeonidaPlayers - Грейсон."
+      "added_by": "lead"
     },
     {
       "id": "car-vamos-grayson",
@@ -3309,7 +3312,7 @@
     {
       "id": "car-infernus",
       "section": "cars",
-      "title": "Pegassi Infernus в гараже полиции Кросстаун",
+      "title": "Список Рэнди: Pegassi Infernus",
       "hint": "Кросстаун, гараж полицейского участка на NW 9th St, 7-й уровень, у двери на лестницу. Код южной лестницы: 5270. Выезжай по пандусам или прыгни с крыши. Нужен Key Cloner (задание Randy's Wish List).",
       "confidence": "confirmed",
       "sources": [
@@ -3334,7 +3337,7 @@
     {
       "id": "car-vitello",
       "section": "cars",
-      "title": "Pegassi Vitello на вилле в Уэйнинг-Сэндс",
+      "title": "Список Рэнди: Pegassi Vitello",
       "hint": "Уэйнинг-Сэндс, вилла на Flamingo Parkway: перелезь через забор и открой правый гараж. Машина легко бьётся. Нужен Key Cloner.",
       "confidence": "single",
       "sources": [
@@ -3351,7 +3354,7 @@
     {
       "id": "car-hellfire",
       "section": "cars",
-      "title": "Gauntlet Hellfire на свалке M7 в Хэмлете",
+      "title": "Список Рэнди: Gauntlet Hellfire",
       "hint": "M7 Nova Auto Junkyard у Boone Speedway, Хэмлет: сначала позвони Randy, пока M7 жёлтый или оранжевый, машины нет. Забирай у синего контейнера.",
       "confidence": "single",
       "sources": [
@@ -3392,7 +3395,7 @@
       "id": "car-thrax-starfish",
       "section": "cars",
       "title": "Truffade Thrax Эндрю Нода на юге острова Старфиш",
-      "hint": "Юг острова Старфиш, особняк у Sabal Cir, гараж. Отсканируй WAiNK 10 меток No Flusher, потом на складе введи код 8554013. Трекера нет. Регистрация у Moses $70 000.",
+      "hint": "Юг острова Старфиш, особняк у Sabal Cir. Гараж открывают 10 меток No Flusher в районе Вайс-Бич. Трекера нет. Регистрация у Moses $70 000.",
       "confidence": "confirmed",
       "sources": [
         {
@@ -3419,8 +3422,8 @@
           "url": "https://detonated.com/gta-6-best-car-locations/"
         },
         {
-          "name": "LeonidaPlayers",
-          "url": "https://leonidaplayers.com/guides/gta-6-standout-vehicles-rare-car-locations-list"
+          "name": "Game Checklists",
+          "url": "https://game-checklists.com/gta6/standout-vehicles-checklist/"
         }
       ],
       "added": "2026-11-29",
@@ -3506,10 +3509,29 @@
       "added_by": "claude"
     },
     {
+      "id": "car-pink-tulip",
+      "section": "cars",
+      "title": "Донк Declasse Pink Gin Tulip в Ла-Перль",
+      "hint": "Ла-Перль, территория San4San, главная мастерская Janjak's Garage. Можно зарегистрировать в Pay 'n' Spray.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "gta6.house",
+          "url": "https://gta6.house/library/vehicles/donk"
+        },
+        {
+          "name": "Game Checklists",
+          "url": "https://game-checklists.com/gta6/standout-vehicles-checklist/"
+        }
+      ],
+      "added": "2026-11-29",
+      "added_by": "claude"
+    },
+    {
       "id": "car-donks-more",
       "section": "cars",
-      "title": "Ещё донки: Rockridge, Сток-ярд, округ Леонард",
-      "hint": "Declasse Blue Silk Walton: парковка в Rockridge к северу от станции метро Fleeca Field. Dinka Donk Verus: контейнер в Rockridge. Buckingham Bourbon Windsor: Сток-ярд, студия, съёмочная площадка. Maibatsu Donk Caddy: округ Леонард, Dwindle Wood.",
+      "title": "Ещё донки: Rockridge, Сток-ярд, Уэйнинг-Сэндс",
+      "hint": "Blue Silk Walton: парковка в Rockridge. Donk Verus: запертый контейнер в Rockridge. Bourbon Windsor: студия Sound4Sound в Сток-ярде, может понадобиться Key Cloner. Donk Caddy: округ Леонард, Уэйнинг-Сэндс, посёлок Dwindle Wood.",
       "confidence": "single",
       "sources": [
         {
@@ -3523,8 +3545,260 @@
     {
       "id": "car-randy-how",
       "section": "cars",
-      "title": "Список Randy: как сдавать машины",
-      "hint": "Глава 3, миссия Clonin' Keys, Makin' GS: после неё есть Key Cloner и список Randy. Подходит любая машина нужной модели, даже с улицы. Сдавай в метку Randy в Balsero, целой: за битую платят меньше. Чинись на заправке к северу от его салона. WAiNK покажет, какой трекер. Нет машины на месте - перезагрузи сохранение.",
+      "title": "Список Рэнди: как работает",
+      "hint": "Глава 3, миссия Clonin' Keys, Makin' Gs: после неё Key Cloner и список, на карте Robberies > Randy's Wish List. Zorrusso сдаёшь в самой миссии. Вези в салон Рэнди в Balsero, чинись на заправке к северу от него. Подходит любая машина нужной модели. Нет на месте - перезагрузи сохранение. Почти у всех продвинутый трекер. Машин в списке гайды насчитали от 15 до 22.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "PowerPyx",
+          "url": "https://www.powerpyx.com/gta-6-randys-wish-list-car-locations-walkthrough/"
+        },
+        {
+          "name": "GTABase",
+          "url": "https://www.gtabase.com/gta-6/strangers/randys-wish-list"
+        },
+        {
+          "name": "gta.guide",
+          "url": "https://gta.guide/gta-6/guides/randy-wish-list-cars"
+        },
+        {
+          "name": "Game Rant",
+          "url": "https://gamerant.com/gta-6-all-randy-wish-list-vehicles-locations/"
+        }
+      ],
+      "added": "2026-11-29",
+      "added_by": "claude",
+      "chapter": 3
+    },
+    {
+      "id": "car-randy-tempesta",
+      "section": "cars",
+      "title": "Список Рэнди: Pegassi Tempesta",
+      "hint": "Днём на NE 3rd St, рядом с эвакуатором. Или остров Веспуччи, двор 4-го дома к северу от центральной дороги. Или у Pegassi Residences в Tequesta, там без охраны.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "Insider Gaming",
+          "url": "https://insider-gaming.com/where-to-find-all-of-randys-wishlist-supercars-in-gta-6-car-locations-tips/"
+        },
+        {
+          "name": "gta.guide",
+          "url": "https://gta.guide/gta-6/guides/randy-wish-list-cars"
+        },
+        {
+          "name": "PowerPyx",
+          "url": "https://www.powerpyx.com/gta-6-randys-wish-list-car-locations-walkthrough/"
+        },
+        {
+          "name": "GTABase",
+          "url": "https://www.gtabase.com/gta-6/strangers/randys-wish-list"
+        }
+      ],
+      "added": "2026-11-29",
+      "added_by": "claude",
+      "chapter": 3
+    },
+    {
+      "id": "car-randy-paragon",
+      "section": "cars",
+      "title": "Список Рэнди: Ascot Paragon",
+      "hint": "Салон Status Auto Imports в Бэйсайде, южный угол, выезд через восточную стену. Или Shore Dr, Оушен-Бич, у бара The Banana Hole.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "PowerPyx",
+          "url": "https://www.powerpyx.com/gta-6-randys-wish-list-car-locations-walkthrough/"
+        },
+        {
+          "name": "GTABase",
+          "url": "https://www.gtabase.com/gta-6/strangers/randys-wish-list"
+        },
+        {
+          "name": "gta.guide",
+          "url": "https://gta.guide/gta-6/guides/randy-wish-list-cars"
+        },
+        {
+          "name": "GamingBolt",
+          "url": "https://gamingbolt.com/gta-6-guide-all-22-randys-wish-list-cars-and-where-to-find-them"
+        },
+        {
+          "name": "Insider Gaming",
+          "url": "https://insider-gaming.com/where-to-find-all-of-randys-wishlist-supercars-in-gta-6-car-locations-tips/"
+        }
+      ],
+      "added": "2026-11-29",
+      "added_by": "claude",
+      "chapter": 3
+    },
+    {
+      "id": "car-randy-toros",
+      "section": "cars",
+      "title": "Список Рэнди: Pegassi Toros",
+      "hint": "У входа Pegassi Residences, Bayside Dr, Tequesta. Или Саутсайд, средний из трёх шестиугольных шоурумов: нет машины - перезагрузи сохранение.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "Insider Gaming",
+          "url": "https://insider-gaming.com/where-to-find-all-of-randys-wishlist-supercars-in-gta-6-car-locations-tips/"
+        },
+        {
+          "name": "gta.guide",
+          "url": "https://gta.guide/gta-6/guides/randy-wish-list-cars"
+        },
+        {
+          "name": "GamingBolt",
+          "url": "https://gamingbolt.com/gta-6-guide-all-22-randys-wish-list-cars-and-where-to-find-them"
+        },
+        {
+          "name": "PowerPyx",
+          "url": "https://www.powerpyx.com/gta-6-randys-wish-list-car-locations-walkthrough/"
+        },
+        {
+          "name": "GTABase",
+          "url": "https://www.gtabase.com/gta-6/strangers/randys-wish-list"
+        }
+      ],
+      "added": "2026-11-29",
+      "added_by": "claude",
+      "chapter": 3
+    },
+    {
+      "id": "car-randy-furia",
+      "section": "cars",
+      "title": "Список Рэнди: Piccia Furia",
+      "hint": "Особняк в Пикок-Эстейтс, левый гараж, внутри охрана. Или остров Веспуччи, двор 2-го дома к северу от центральной дороги.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "gta.guide",
+          "url": "https://gta.guide/gta-6/guides/randy-wish-list-cars"
+        },
+        {
+          "name": "GamingBolt",
+          "url": "https://gamingbolt.com/gta-6-guide-all-22-randys-wish-list-cars-and-where-to-find-them"
+        },
+        {
+          "name": "PowerPyx",
+          "url": "https://www.powerpyx.com/gta-6-randys-wish-list-car-locations-walkthrough/"
+        },
+        {
+          "name": "GTABase",
+          "url": "https://www.gtabase.com/gta-6/strangers/randys-wish-list"
+        }
+      ],
+      "added": "2026-11-29",
+      "added_by": "claude",
+      "chapter": 3
+    },
+    {
+      "id": "car-randy-banshee",
+      "section": "cars",
+      "title": "Список Рэнди: Bravado Banshee",
+      "hint": "Саутсайд, салон Sunrise Premium Autos, только днём. Или Капри, мотель Sweetbay Inn, ночью.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "GTABase",
+          "url": "https://www.gtabase.com/gta-6/strangers/randys-wish-list"
+        },
+        {
+          "name": "gta.guide",
+          "url": "https://gta.guide/gta-6/guides/randy-wish-list-cars"
+        },
+        {
+          "name": "GamingBolt",
+          "url": "https://gamingbolt.com/gta-6-guide-all-22-randys-wish-list-cars-and-where-to-find-them"
+        }
+      ],
+      "added": "2026-11-29",
+      "added_by": "claude",
+      "chapter": 3
+    },
+    {
+      "id": "car-randy-growler",
+      "section": "cars",
+      "title": "Список Рэнди: Pfister Growler",
+      "hint": "Саутсайд, салон Marlin Motors на северо-востоке. Или парковка на Fig St в Оушен-Бич.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "PowerPyx",
+          "url": "https://www.powerpyx.com/gta-6-randys-wish-list-car-locations-walkthrough/"
+        },
+        {
+          "name": "GTABase",
+          "url": "https://www.gtabase.com/gta-6/strangers/randys-wish-list"
+        },
+        {
+          "name": "gta.guide",
+          "url": "https://gta.guide/gta-6/guides/randy-wish-list-cars"
+        },
+        {
+          "name": "GamingBolt",
+          "url": "https://gamingbolt.com/gta-6-guide-all-22-randys-wish-list-cars-and-where-to-find-them"
+        }
+      ],
+      "added": "2026-11-29",
+      "added_by": "claude",
+      "chapter": 3
+    },
+    {
+      "id": "car-randy-jugular",
+      "section": "cars",
+      "title": "Список Рэнди: Ocelot Jugular",
+      "hint": "У магазина BITE на Atlantic Ave, к северу от Оушен-Бич. Или Белвилл, запертый гараж у дома к северу от Peewees.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "gta.guide",
+          "url": "https://gta.guide/gta-6/guides/randy-wish-list-cars"
+        },
+        {
+          "name": "Game Rant",
+          "url": "https://gamerant.com/gta-6-all-randy-wish-list-vehicles-locations/"
+        },
+        {
+          "name": "PowerPyx",
+          "url": "https://www.powerpyx.com/gta-6-randys-wish-list-car-locations-walkthrough/"
+        }
+      ],
+      "added": "2026-11-29",
+      "added_by": "claude",
+      "chapter": 3
+    },
+    {
+      "id": "car-randy-windsor",
+      "section": "cars",
+      "title": "Список Рэнди: Buckingham Windsor Drop",
+      "hint": "Бэйсайд, салон Status Auto Imports, северо-восточный угол. Выезжай через восточную стену.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "PowerPyx",
+          "url": "https://www.powerpyx.com/gta-6-randys-wish-list-car-locations-walkthrough/"
+        },
+        {
+          "name": "GTABase",
+          "url": "https://www.gtabase.com/gta-6/strangers/randys-wish-list"
+        },
+        {
+          "name": "Insider Gaming",
+          "url": "https://insider-gaming.com/where-to-find-all-of-randys-wishlist-supercars-in-gta-6-car-locations-tips/"
+        },
+        {
+          "name": "gta.guide",
+          "url": "https://gta.guide/gta-6/guides/randy-wish-list-cars"
+        }
+      ],
+      "added": "2026-11-29",
+      "added_by": "claude",
+      "chapter": 3
+    },
+    {
+      "id": "car-randy-jubilee",
+      "section": "cars",
+      "title": "Список Рэнди: Buckingham Jubilee",
+      "hint": "Бэйсайд, салон Status Auto Imports, за стойкой. Выезжай через главные двери.",
       "confidence": "confirmed",
       "sources": [
         {
@@ -3541,15 +3815,19 @@
       "chapter": 3
     },
     {
-      "id": "car-randy-dealers",
+      "id": "car-randy-dubsta",
       "section": "cars",
-      "title": "Список Randy: салоны в Бэйсайде и Саутсайде",
-      "hint": "Салон в Бэйсайде: Dubsta слева от входа, Jubilee за стойкой, Paragon и Itali RSX в южном углу, Windsor Drop (выезжай через восточную стену). Саутсайд, три шестиугольных шоурума на северо-востоке: Toros и Banshee в центральном, Growler внутри и к северу.",
-      "confidence": "single",
+      "title": "Список Рэнди: Benefactor Dubsta",
+      "hint": "Бэйсайд, у салона Status Auto Imports: две машины слева от входа.",
+      "confidence": "confirmed",
       "sources": [
         {
           "name": "PowerPyx",
           "url": "https://www.powerpyx.com/gta-6-randys-wish-list-car-locations-walkthrough/"
+        },
+        {
+          "name": "GTABase",
+          "url": "https://www.gtabase.com/gta-6/strangers/randys-wish-list"
         }
       ],
       "added": "2026-11-29",
@@ -3557,15 +3835,111 @@
       "chapter": 3
     },
     {
-      "id": "car-randy-islands",
+      "id": "car-randy-baller",
       "section": "cars",
-      "title": "Список Randy: острова Веспуччи, Казанова, Белвилл",
-      "hint": "Остров Веспуччи: Tempesta во дворе 4-го дома к северу от центральной дороги, Furia во дворе 2-го. Остров Казанова: Baller ST-D во дворе 2-го дома к северу от центральной дороги. Белвилл: Jugular в запертом гараже у дома к северу от Peewees.",
-      "confidence": "single",
+      "title": "Список Рэнди: Gallivanter Baller ST-D",
+      "hint": "Остров Казанова, двор 2-го дома к северу от центральной дороги. Или северный край Капри, у особняков.",
+      "confidence": "confirmed",
       "sources": [
         {
           "name": "PowerPyx",
           "url": "https://www.powerpyx.com/gta-6-randys-wish-list-car-locations-walkthrough/"
+        },
+        {
+          "name": "GTABase",
+          "url": "https://www.gtabase.com/gta-6/strangers/randys-wish-list"
+        },
+        {
+          "name": "gta.guide",
+          "url": "https://gta.guide/gta-6/guides/randy-wish-list-cars"
+        },
+        {
+          "name": "GamingBolt",
+          "url": "https://gamingbolt.com/gta-6-guide-all-22-randys-wish-list-cars-and-where-to-find-them"
+        }
+      ],
+      "added": "2026-11-29",
+      "added_by": "claude",
+      "chapter": 3
+    },
+    {
+      "id": "car-randy-carbonizzare",
+      "section": "cars",
+      "title": "Список Рэнди: Grotti Carbonizzare",
+      "hint": "Парковки на севере Капри.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "gta.guide",
+          "url": "https://gta.guide/gta-6/guides/randy-wish-list-cars"
+        },
+        {
+          "name": "Game Rant",
+          "url": "https://gamerant.com/gta-6-all-randy-wish-list-vehicles-locations/"
+        },
+        {
+          "name": "GamingBolt",
+          "url": "https://gamingbolt.com/gta-6-guide-all-22-randys-wish-list-cars-and-where-to-find-them"
+        }
+      ],
+      "added": "2026-11-29",
+      "added_by": "claude",
+      "chapter": 3
+    },
+    {
+      "id": "car-randy-neon",
+      "section": "cars",
+      "title": "Список Рэнди: Pfister Neon",
+      "hint": "Капри, у богатых домов. Нет машины - перезагрузи сохранение.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "gta.guide",
+          "url": "https://gta.guide/gta-6/guides/randy-wish-list-cars"
+        },
+        {
+          "name": "Game Rant",
+          "url": "https://gamerant.com/gta-6-all-randy-wish-list-vehicles-locations/"
+        },
+        {
+          "name": "GamingBolt",
+          "url": "https://gamingbolt.com/gta-6-guide-all-22-randys-wish-list-cars-and-where-to-find-them"
+        }
+      ],
+      "added": "2026-11-29",
+      "added_by": "claude",
+      "chapter": 3
+    },
+    {
+      "id": "car-randy-cypher",
+      "section": "cars",
+      "title": "Список Рэнди: Ubermacht Cypher",
+      "hint": "Shore Dr в Оушен-Бич, у Cirque de Cuisine.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "Game Rant",
+          "url": "https://gamerant.com/gta-6-all-randy-wish-list-vehicles-locations/"
+        }
+      ],
+      "added": "2026-11-29",
+      "added_by": "claude",
+      "chapter": 3
+    },
+    {
+      "id": "car-randy-thrax",
+      "section": "cars",
+      "title": "Список Рэнди: Truffade Thrax",
+      "hint": "После звонка Рэнди: остров Далтон, туда паром с острова Ваксман. На месте охрана.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "Insider Gaming",
+          "url": "https://insider-gaming.com/where-to-find-all-of-randys-wishlist-supercars-in-gta-6-car-locations-tips/"
+        },
+        {
+          "name": "Game Rant",
+          "url": "https://gamerant.com/gta-6-fastest-car-truffade-thrax-locations-bugatti-veyron-grand-theft-auto-6/"
         }
       ],
       "added": "2026-11-29",
@@ -3575,8 +3949,8 @@
     {
       "id": "car-coquette-d10",
       "section": "cars",
-      "title": "Invetero Coquette D10 на острове Ваксман",
-      "hint": "Остров Ваксман, компаунд. Ключи в кабинете на верхнем этаже. Машина из списка Randy.",
+      "title": "Список Рэнди: Invetero Coquette D10",
+      "hint": "Остров Ваксман, охраняемая территория. Ключи в кабинете наверху.",
       "confidence": "confirmed",
       "sources": [
         {
@@ -3599,8 +3973,8 @@
     {
       "id": "car-mamba-gt",
       "section": "cars",
-      "title": "Declasse Mamba GT '64 в Leaf Links",
-      "hint": "Leaf Links, особняк. Появится, только когда Randy позвонит сам. Клонировать нельзя: укради ключи в доме.",
+      "title": "Список Рэнди: Declasse Mamba GT '64",
+      "hint": "Leaf Links, особняк. Появится после нескольких сданных машин, когда Рэнди позвонит. Key Cloner не берёт: ключи возьми в доме.",
       "confidence": "confirmed",
       "sources": [
         {
@@ -3610,17 +3984,21 @@
         {
           "name": "gta.guide",
           "url": "https://gta.guide/gta-6/guides/randy-wish-list-cars"
+        },
+        {
+          "name": "Game Rant",
+          "url": "https://gamerant.com/gta-6-fastest-car-truffade-thrax-locations-bugatti-veyron-grand-theft-auto-6/"
         }
       ],
       "added": "2026-11-29",
       "added_by": "claude",
-      "chapter": 3
+      "chapter": 4
     },
     {
       "id": "car-stolen-valor",
       "section": "cars",
-      "title": "Вертолёт Lapwing Stolen Valor на Бобкэт-Ки",
-      "hint": "Юго-восток Бобкэт-Ки, аэродром. Не заперт, садись и лети.",
+      "title": "Lapwing 300-H Stolen Valor на аэродроме Бобкэт-Ки",
+      "hint": "Юго-восток Бобкэт-Ки, полоса у ангара. Не заперт, трекера нет.",
       "confidence": "confirmed",
       "sources": [
         {
@@ -3643,7 +4021,7 @@
       "id": "car-erode-giant",
       "section": "cars",
       "title": "Мотоцикл Del Perro Midsummer Erode в руке великана",
-      "hint": "Юг Bonanza, лесистый холм, статуя Bonanza Giant: мотоцикл у неё в руке. Лезь наверх.",
+      "hint": "Юг Bonanza, лесистый холм, великан Bonanza Giant: мотоцикл у него в руке.",
       "confidence": "single",
       "sources": [
         {
@@ -3658,7 +4036,7 @@
       "id": "car-carbos-tree",
       "section": "cars",
       "title": "Nagasaki Hung Carbos RS на дереве в Белвилле",
-      "hint": "Северо-запад Белвилла, дерево у железной дороги: мотоцикл висит на ветках. Сбей или залезь.",
+      "hint": "Северо-запад Белвилла, дерево у железной дороги: мотоцикл висит на нём.",
       "confidence": "confirmed",
       "sources": [
         {
@@ -3696,7 +4074,7 @@
       "id": "car-ridgway",
       "section": "cars",
       "title": "Броневик Hauners Ridgway у бункера в Грассриверс",
-      "hint": "Северо-запад болот Грассриверс, вход в секретный бункер: машина стоит перед ним.",
+      "hint": "Гайды расходятся. Северо-запад болот Грассриверс, перед секретным бункером. Или округ Марианна, северо-западнее Big Pine. Не заперт.",
       "confidence": "confirmed",
       "sources": [
         {
@@ -3746,7 +4124,7 @@
       "id": "tyrone-spin",
       "section": "north",
       "title": "Грейсон: закусочная на выезде, финал у Тайрона",
-      "hint": "Разбери достаточно лаб Kitty Litter (сколько именно, гайды не пишут). Тайрон позовёт на миссию Spin On This: закусочная на выезде из Грейсона, округ Ламмокс. Начинает Джейсон.",
+      "hint": "Разбери достаточно лаб Kitty Litter (сколько именно, гайды не пишут). Тайрон позовёт на миссию Spin On This: закусочная на выезде из Грейсона, округ Ламмокс.",
       "confidence": "confirmed",
       "sources": [
         {
@@ -3783,7 +4161,7 @@
       "id": "tyrone-labs",
       "section": "city",
       "title": "Вайс-Сити: лаборатории Kitty Litter для Тайрона",
-      "hint": "Глава 3, после миссии Here, Kitty Kitty. Первую лабу Тайрон даёт сразу: трейлер на юге зоны поиска, сверху розовый дым, из окон жёлтые трубы, у входа двое. Дальше спрашивай адреса у Тайрона или Dook, или ищи сам: новая фиолетовая зона на карте, у здания дым, трубы и бочки с химией. Пропустить нельзя, доделаешь и после сюжета.",
+      "hint": "Глава 3, после миссии Here, Kitty Kitty. Первую лабу Тайрон даёт сразу: трейлер на юге зоны поиска, сверху розовый дым, из окон жёлтые трубы, у входа двое. Дальше спрашивай адреса у Тайрона или Dook, или ищи сам: новая фиолетовая зона на карте, у здания дым, трубы и бочки с химией. Можно доделать и после сюжета.",
       "confidence": "confirmed",
       "sources": [
         {
@@ -3909,7 +4287,7 @@
       "id": "tyrone-salton",
       "section": "city",
       "title": "Salton: запертая квартира в большом доме",
-      "hint": "Большое здание на всю зону, квартира заперта. Лезь через открытое окно с восточной стороны. Внутри двое: не стреляй по оборудованию, загорится.",
+      "hint": "Большое здание на всю зону, квартира заперта. Лезь через открытое окно с восточной стороны. Внутри двое поваров: начнёшь стрелять - могут поджечь лабу.",
       "confidence": "confirmed",
       "sources": [
         {
