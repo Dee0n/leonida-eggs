@@ -183,7 +183,7 @@
     {
       "id": "michael-boat",
       "section": "keys",
-      "title": "Ки-Ленто: лодка во дворе Джейсона",
+      "title": "Ки-Ленто, двор Джейсона: яхта Майкла из GTA V",
       "hint": "Ки-Ленто, двор Джейсона, с начала главы 1. Залезь на лодку, наведи камеру телефона или бинокль на экран навигатора.",
       "confidence": "confirmed",
       "sources": [
@@ -203,7 +203,8 @@
         "name": "Beebom",
         "url": "https://beebom.com/gta-6-easter-eggs/"
       },
-      "chapter": 1
+      "chapter": 1,
+      "note": "Что это лодка именно Майкла, пишет Beebom; gtascoop считает это слухом."
     },
     {
       "id": "jason-magazine",
@@ -281,7 +282,7 @@
     {
       "id": "parrot",
       "section": "keys",
-      "title": "Ки-Ленто: попугай за винным Three Sheets Liquor",
+      "title": "Ки-Ленто, Three Sheets Liquor: попугай Кена Розенберга из San Andreas",
       "hint": "Ки-Ленто, за магазином Three Sheets Liquor, глава 1. Поговори с ним и спроси про деньги Kingfisher.",
       "confidence": "single",
       "sources": [
@@ -297,7 +298,8 @@
         "name": "Beebom",
         "url": "https://beebom.com/gta-6-easter-eggs/"
       },
-      "chapter": 1
+      "chapter": 1,
+      "note": "Связь с попугаем Розенберга пишет только Beebom."
     },
     {
       "id": "brians-marina",
@@ -754,7 +756,7 @@
     {
       "id": "trilogy-house",
       "section": "north",
-      "title": "Белвилл: дом с гаражом к юго-западу",
+      "title": "Белвилл: дом с фотографии из San Andreas Definitive Edition",
       "hint": "Округ Леонард, юго-западнее Белвилла. Заходи через гараж. Удобнее всего после глав 2-3.",
       "confidence": "confirmed",
       "sources": [
@@ -804,7 +806,7 @@
     {
       "id": "cowboy-hat",
       "section": "north",
-      "title": "Порт-Геллхорн: гаражная распродажа на Orchard Avenue",
+      "title": "Порт-Геллхорн, Orchard Avenue: шляпа Артура Моргана из RDR 2",
       "hint": "Юг Порт-Геллхорна, Orchard Avenue, у Dirt Merchants. Синий дом с забором, белый диван. Глава 2.",
       "confidence": "single",
       "sources": [
@@ -1098,7 +1100,7 @@
     {
       "id": "signpost",
       "section": "water",
-      "title": "Острова у Gambit Bay: указатель у пианино",
+      "title": "Острова у Gambit Bay: указатель на города прошлых GTA",
       "hint": "Острова южнее Cottonmouth Lake и Gambit Bay, тот, где пианино. Иди вглубь деревьев.",
       "confidence": "single",
       "sources": [
