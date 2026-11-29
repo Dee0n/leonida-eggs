@@ -1,0 +1,1286 @@
+{
+  "entries": {
+    "tommy-tower": {
+      "title": "Key Lento: Badger R&D radio tower",
+      "hint": "Key Lento, the whole map must be open. Go up to the control room, pull the power lever down, press the button on the wall and wait by the TV.",
+      "ru": "5f9bf1ca"
+    },
+    "tommy-substations": {
+      "title": "Statewide: 12 LPL power substations",
+      "hint": "All over the state, travel there yourself, no fast travel. Each one has a blue letter and a button or lever. The letters in order: LIFEISPASSINGMEBY.",
+      "ru": "8845d140"
+    },
+    "tommy-sequence": {
+      "title": "LPL power substations: which buttons to press",
+      "hint": "PS5: {CIR}, {CIR}, L1, {SQ}, L1, {SQ}, {SQ}, {SQ}, L1, {TRI}, {CIR}, {TRI}. Xbox: B, B, LB, X, LB, X, X, X, LB, Y, B, Y. Press one button per substation, in order, from substation 1 to 12.",
+      "ru": "4f40fc1e"
+    },
+    "tommy-reactor": {
+      "title": "Tortoise Head power plant: reactor 2 after the SMS",
+      "hint": "The SMS comes after substation 12. Tortoise Head power plant, reactor 2, 19:00 to 06:00 in-game time. Go inside.",
+      "ru": "e25dfae9"
+    },
+    "michael-boat": {
+      "title": "Key Lento: boat in Jason's yard",
+      "hint": "Key Lento, Jason's yard, from the start of chapter 1. Climb onto the boat and point your phone camera or binoculars at the navigator screen.",
+      "ru": "7f7a3c2f"
+    },
+    "jason-magazine": {
+      "title": "Key Lento, Jason's house: magazine on the terrace, Fabien the yoga teacher from GTA V",
+      "hint": "Jason's house, the small table by the bench press. Body Copy magazine, page 3.",
+      "ru": "7fd3f65e"
+    },
+    "jason-book": {
+      "title": "Key Lento, Jason's house: book by the back door, a gangster's memoir from GTA IV",
+      "hint": "Jason's house, the small table by the back door, chapter 1. Read it.",
+      "ru": "172de7a6"
+    },
+    "joystation": {
+      "title": "Key Lento, Jason's house: JoyStation, a Clair Obscur nod",
+      "hint": "Jason's house. Start the game Tenebrae Lux.",
+      "ru": "d40ea478"
+    },
+    "rx-men": {
+      "title": "Key Lento, 24/7 store: RX-Men comic #13, an X-Men parody",
+      "hint": "24/7 store in north Key Lento, the magazine rack.",
+      "ru": "c013df9e"
+    },
+    "parrot": {
+      "title": "Key Lento: parrot behind Three Sheets Liquor",
+      "hint": "Key Lento, behind the Three Sheets Liquor store, chapter 1. Talk to it and ask about Kingfisher's money.",
+      "ru": "3e1d99e6"
+    },
+    "brians-marina": {
+      "title": "Key Lento, Brian's Marina: a book about Flaco Hernández from RDR 2",
+      "hint": "Key Lento, Brian's Marina. Find the book inside and read it.",
+      "ru": "e5218be8"
+    },
+    "toilet-flyer": {
+      "title": "Corsair Key: flyer in the men's restroom",
+      "hint": "Corsair Key, north of Key Lento. Men's restroom, left stall. Scan the QR code on the flyer with WAiNK, reply TRUTH to the SMS, then follow the instructions.",
+      "ru": "d11fcf13"
+    },
+    "paraglider": {
+      "title": "Bobcat Key: paraglider in a tree by the beach",
+      "hint": "Bobcat Key, south of Capri, by Bobcat Bight, the very edge of the beach. Look up and shoot the three lines. Available from chapter 1.",
+      "ru": "9df85c21"
+    },
+    "base-jump": {
+      "title": "Mile Zero Air Station: jump over the fence",
+      "hint": "Mile Zero Air Station, southwest Mariana County. Use the dirt pile by the fence along the highway as a ramp, or ram the main gate. You get 4 stars as soon as you are on the base.",
+      "ru": "dee344d5"
+    },
+    "souvenirs": {
+      "title": "Leonida Keys, souvenir shops: Trevor's bear and Tommy's shirt",
+      "hint": "Any souvenir shop in the Leonida Keys. Look over the shelves.",
+      "ru": "c4be6f25"
+    },
+    "sos-island": {
+      "title": "Leonida Keys: mangrove islet with an SOS",
+      "hint": "A small mangrove islet in the Leonida Keys, west of the main group. Pick the phone up off the sand and watch the video.",
+      "ru": "73cf0637"
+    },
+    "crab-lab": {
+      "title": "Pelican Valley: crab lab in the swamp",
+      "hint": "Pelican Valley, the Grassrivers swamps north of the Leonida Keys. First turn on the breaker box outside. The computer password is carved on the wood in the cabin. Safe: 00072. Boathouse: 0212.",
+      "ru": "8547a3f8"
+    },
+    "capri-warehouse": {
+      "title": "Capri: abandoned warehouse by Tortoise Lake",
+      "hint": "North Capri, the abandoned warehouse by Tortoise Lake. Come at night and save first. Knock out a pedestrian, carry them into the warehouse and put them on the pentagram on the floor. Keep a Molotov or a gas can at hand.",
+      "ru": "97890388"
+    },
+    "dexter": {
+      "title": "Dexter Morgan's apartment: Trinity Apartments",
+      "hint": "Washington Island, next to the Top Fun Drones store. You can't get inside, climb to the roof.",
+      "ru": "7d135eb4"
+    },
+    "vercetti-mansion": {
+      "title": "Tommy Vercetti's mansion on Starfish Island",
+      "hint": "Starfish Island, the mansion by the water. You can't get in, look from outside.",
+      "ru": "db143652"
+    },
+    "eclipse": {
+      "title": "Vespucci Island: locked garage",
+      "hint": "Vespucci Island, west of Vice Beach. Break into the garage. Bring what is inside to Moses before you first meet him in chapter 2.",
+      "note": "before you first meet Moses in chapter 2",
+      "ru": "233dd341"
+    },
+    "marbelle": {
+      "title": "Crosstown: abandoned Marbelle hotel",
+      "hint": "Vice City, south Crosstown. The front is boarded up: go in from the back and take the stairs to the roof, where a sheet with the code is. Safe in the basement: 955214.",
+      "ru": "28c4bbe4"
+    },
+    "russo": {
+      "title": "Downtown: Friends of Freedom memorial",
+      "hint": "East Downtown, Catalan Blvd, the Friends of Freedom memorial. In the daytime, talk to the veteran by the wall: ask \"What really happened?\", then \"Russo?\". Then go to Little Cuba, NW 4th Avenue: pink house with Cuban flags, right staircase, second door on the right. Look at the photo by the fridge.",
+      "ru": "d1754b5f"
+    },
+    "russo-bunker": {
+      "title": "Sharktooth Island: door with a code",
+      "hint": "An islet north of Waning Sands, northeast Leonard County, reachable only by boat. Do the Russo memorial first. Door at the back of the island: 010317. Inside, turn on the light on the right, the office is on the left: sit in the chair, open the drawer, pick up the receiver and listen to the whole tape. Safe: 2975.",
+      "ru": "efe139f7"
+    },
+    "collateral": {
+      "title": "Vice Beach: passenger in a gray suit",
+      "hint": "Drive around Vice Beach as Jason. If a man in a gray suit and glasses gets into your car, take him where he says.",
+      "ru": "47d64940"
+    },
+    "little-sam": {
+      "title": "Little Sam the janitor: a Sam Houser cameo",
+      "hint": "Chapter 3, mission 25 \"Boobie Time\". Watch the janitor in the club.",
+      "note": "mission 25 \"Boobie Time\"",
+      "ru": "4d5b63d1"
+    },
+    "vault-poster": {
+      "title": "Downtown, The Vault club: poster, secret station",
+      "hint": "Downtown, The Vault club, the red poster right past the entrance. From chapter 1. Scan it with WAiNK (R1 / RB), and The Vault Radio will appear on the radio.",
+      "ru": "50d5bd41"
+    },
+    "egg-tower": {
+      "title": "Hamlet: the tallest tower to the north",
+      "hint": "South Vice-Dale County, the tallest tower north of Hamlet. The climb takes about seven minutes. At the top: {TRI}/Y to pick up, L2 + R2 to throw.",
+      "ru": "69e2c6b8"
+    },
+    "skunk-ape": {
+      "title": "Hamlet: road to the south, sounds from the woods",
+      "hint": "The road south of Hamlet, southeast of Cottonmouth Lake. Second spot: the islet south of Watson Bay. Follow the sound. Then look for posters around the state and call the number.",
+      "ru": "dfe7edd2"
+    },
+    "ufo": {
+      "title": "Kelly County: car on the roadside at night",
+      "hint": "Kelly County, the dirt road northwest of the Starlet motel, east of Port Gellhorn. Needs chapter 2, at night around 02:00. A car with flashing headlights, not there every night.",
+      "note": "at night around 02:00",
+      "ru": "82e158c8"
+    },
+    "alien-lab": {
+      "title": "Hamlet: the closed South Point Airfield site",
+      "hint": "First do the entry about the car on the roadside and sleep as the same character until the strange dream. Everyone's dream code is different: count the tally marks above the keypad. Then go south of Hamlet, east of the Manatee motel: ram the gate, double doors, down the stairs, enter your code. On the console press 4-3-4-3-1. Take the milk from the left room to the machine in the right one, stay out of the middle one.",
+      "note": "after the car on the roadside in Kelly County",
+      "ru": "ca51e18d"
+    },
+    "trilogy-house": {
+      "title": "Belville: house with a garage to the southwest",
+      "hint": "Leonard County, southwest of Belville. Go in through the garage. Easiest after chapters 2-3.",
+      "ru": "c841cca9"
+    },
+    "monument": {
+      "title": "Monument in Manifest Canyon: a Mount Chiliad style mystery",
+      "hint": "The north of the canyon, west of highway SR-73, north of Port Gellhorn. Look at the symbols on the base, or come at night in a thunderstorm.",
+      "ru": "c1db3396"
+    },
+    "cowboy-hat": {
+      "title": "Port Gellhorn: yard sale on Orchard Avenue",
+      "hint": "South Port Gellhorn, Orchard Avenue, by Dirt Merchants. Blue house with a fence, white couch. Chapter 2.",
+      "ru": "46fd9973"
+    },
+    "mini-golf": {
+      "title": "Leonard County, mini golf on Valentine Drive: Arthur Morgan from RDR 2",
+      "hint": "Leonard County, next to the Hot Skidz go-karts. Walk along the wooden deck and look under your feet.",
+      "ru": "0e95e462"
+    },
+    "mario": {
+      "title": "Mount Kalaga: paper mill ruins",
+      "hint": "Moreau area, the Lawton Co. Paper Mill ruins north of Mount Kalaga, a meditation spot. Purple tarp: interact, then look up and jump off the ruins.",
+      "ru": "3daa63e9"
+    },
+    "kalaga": {
+      "title": "Top of Mount Kalaga: mini Stonehenge",
+      "hint": "The far north of the map. Climb to the top.",
+      "ru": "c0356836"
+    },
+    "starlet-flyer": {
+      "title": "Kelly County: flyer at the Starlet motel",
+      "hint": "Chapter 2. Starlet motel, by the reception, the Pilot Wanted flyer. Or a post on the in-game Instagram: McKittrick is looking for a pilot to help. Then the McKittrick farm in Frogswater. He calls back later with one or two more missions. Take them all.",
+      "ru": "dea1af20"
+    },
+    "tootsie": {
+      "title": "Ambrosia: farmer by the road to the west",
+      "hint": "West of Ambrosia, south of Frogswater. Play as Lucia. A farmer is crying by the road: catch up with the cow.",
+      "ru": "7b1be9f8"
+    },
+    "hyde-island": {
+      "title": "Hyde Island: southern edge",
+      "hint": "By the Moreau River, Lummox County. Just get there.",
+      "ru": "97f8a732"
+    },
+    "tallaloko": {
+      "title": "Millport: shore of Lake Tallaloko",
+      "hint": "North of Millport, Lummox County. Find the box with eyes.",
+      "ru": "60b3b63f"
+    },
+    "jacobs": {
+      "title": "Millport, Jacob's tavern: a western about New Austin from RDR",
+      "hint": "Millport. Find the book and read it.",
+      "ru": "7ff469df"
+    },
+    "pineapple": {
+      "title": "Pineapple bus stop on Cicada Avenue: SpongeBob's house",
+      "hint": "Near Bluegrass. The yellow stop by the road.",
+      "ru": "d9933b02"
+    },
+    "freddie": {
+      "title": "Leonard County: Freddie's compound in the west",
+      "hint": "The west of North Leonard County. They won't just let you in, it takes some work. Come back when there is a hurricane.",
+      "ru": "2cdbdb78"
+    },
+    "gellhorn-garage": {
+      "title": "Port Gellhorn: house with an open garage at night",
+      "hint": "Kelly County, north Port Gellhorn, a house with an open garage and a group inside. 00:00 to 04:00. Join them and drink, pick \"Rock On\" in the dialogue. Ride with them in the van to the campfire and look into the fire.",
+      "ru": "f6b7420b"
+    },
+    "hollow-earth": {
+      "title": "Emerald Springs: trail with Hollow Earth signs",
+      "hint": "Kelly County, west of Emerald Springs. Follow the Hollow Earth signs to the end of the trail. Talk to the seller: hold L2.",
+      "ru": "e8d77c8d"
+    },
+    "jet-dog": {
+      "title": "Open sea: barking far from shore",
+      "hint": "Sail well away from shore, leave the boat and swim for a few minutes. Best near Key Lento. When you hear barking, climb aboard and don't get off until you reach the shore.",
+      "ru": "e6f2a7e7"
+    },
+    "lighthouse": {
+      "title": "Little Hardin Island: St. Lucia lighthouse",
+      "hint": "Little Hardin Island, the north side, at night. Then come back to the lighthouse after midnight, climb up and around 01:30 look at the sea through binoculars.",
+      "ru": "87815f73"
+    },
+    "signpost": {
+      "title": "Islands near Gambit Bay: signpost by the piano",
+      "hint": "The islands south of Cottonmouth Lake and Gambit Bay, the one with the piano. Go deep into the trees.",
+      "ru": "f0d5cbbd"
+    },
+    "sea-monster": {
+      "title": "Shipwreck: mission \"Island Dreams\"",
+      "hint": "Chapter 1, mission \"Island Dreams\", Kenton's job. Underwater by the wreck, look at the seabed. Almost never seen in free roam.",
+      "note": "mission \"Island Dreams\"",
+      "ru": "8da6b58c"
+    },
+    "ringtone": {
+      "title": "Wind Chimes ringtone: Michael's phone from GTA V",
+      "hint": "Phone -> Settings -> Ringtones, pick Wind Chimes.",
+      "ru": "eb163aa5"
+    },
+    "rac7": {
+      "title": "RAC 7 post: a joke about GTA 7",
+      "hint": "Snapmatic, scroll the feed and look for Barnyard Blue.",
+      "ru": "8124a897"
+    },
+    "badlife": {
+      "title": "badlife999 account: a nod to Juice WRLD",
+      "hint": "Snapmatic, find the badlife999 account.",
+      "ru": "db37b686"
+    },
+    "vice-fm": {
+      "title": "Vice City FM host: \"Weird Al\" Yankovic",
+      "hint": "Turn on Vice City FM and listen to the host.",
+      "ru": "abfc0c86"
+    },
+    "kaleidoscope": {
+      "title": "DJ Dicky on Kaleidoscope FM: Jeremy Irons",
+      "hint": "Turn on Kaleidoscope FM and listen to DJ Dicky, you'll know the voice right away.",
+      "ru": "8887def5"
+    },
+    "podcast": {
+      "title": "Final Act podcast: Wade from GTA V",
+      "hint": "Find the Final Act podcast, episode \"Juggling with the Turd\", and listen to the interview.",
+      "ru": "c45facca"
+    },
+    "bam-cards": {
+      "title": "B.A.M. wrestler cards",
+      "hint": "The cards are scattered all over Leonida, pick them up along the way.",
+      "ru": "38409f5f"
+    },
+    "plate": {
+      "title": "License plate on the stolen Phoenix: a Seinfeld nod",
+      "hint": "Chapter 1, mission 5. Look at the license plate.",
+      "note": "mission 5",
+      "ru": "254f894e"
+    },
+    "radio-la-perle": {
+      "title": "Secret station The Sniper of La Perle",
+      "hint": "From chapter 3. Scan four posters in north Vice City with WAiNK: TWA Ponya tattoo parlor, Drip Drops, Aunt Zola's Soul Food restaurant and Jack of Hearts, second floor, recording studio. Your phone tells you when a poster is near.",
+      "ru": "b27b78c1"
+    },
+    "tallaloko-drain": {
+      "title": "Millport: storm drain by the Tallaloko dam",
+      "hint": "Lummox County, right north of Millport, between the town and Lake Tallaloko. A concrete drain with railings and a lamp. Park and go down the slope toward the steam. Best in the evening or at night.",
+      "ru": "d877271a"
+    },
+    "haymarket-lift": {
+      "title": "Vice Beach: elevators in the Haymarket Hotel",
+      "hint": "Vice Beach, west of Ocean Beach, behind a row of shops. After the prologue, after midnight. Inside, go left to the elevators, enter the right one and press up.",
+      "ru": "fb05de34"
+    },
+    "sunlite-motel": {
+      "title": "Ocean Beach: room at the Sunlite Motel",
+      "hint": "Ocean Beach, Sunlite motel. 12:00 to 13:00. Try the door of the first room on the second floor. Walk along the balcony, go down the stairs and come back to the same door.",
+      "ru": "6111095e"
+    },
+    "capri-halloween": {
+      "title": "Capri: Halloween house on Fortuna Street",
+      "hint": "Southeast Capri, the corner of Fortuna Street and Viola Street, just south of Tortoise Lake. From chapter 2, once Moses's shop is open. Get into what is parked in the driveway and drive off. Scan both the house and the vehicle with WAiNK.",
+      "note": "after Moses's shop opens",
+      "ru": "348c125f"
+    },
+    "capri-patrol": {
+      "title": "Capri: police patrol on the streets",
+      "hint": "Chapter 2, after the mission Coffee Break. In Capri find a street drummer with two cops, or just a patrol. Talk to the cops and taunt them until they threaten you. Then walk around Capri to the next patrol and surrender.",
+      "note": "after the mission Coffee Break",
+      "ru": "57571611"
+    },
+    "capri-tent": {
+      "title": "House under a fumigation tent in Capri: Breaking Bad",
+      "hint": "Southeast Capri, east of the stadium and south of Tortoise Lake. A house under a green and yellow tent with a Bugstars van next to it. You can get under the tent from the back, but you lose health inside.",
+      "ru": "76429c18"
+    },
+    "bayside-night": {
+      "title": "Bayside: the intersection by Jack of Hearts at night",
+      "hint": "Vice City, Bayside, just east of the Jack of Hearts club, at night, by car. Not every night. When you see a crowd of cops around one pedestrian, drive up, D-pad up, Offer Ride. Then take them where they say.",
+      "ru": "2ab4f964"
+    },
+    "fake-tunnel": {
+      "title": "Painted tunnel in Decor District: Looney Tunes",
+      "hint": "Vice City, Decor District, the wall beside the overpass on the way out to Leonard County. The tunnel is painted: don't drive into it at speed.",
+      "ru": "a06053b3"
+    },
+    "kalaga-keypad": {
+      "title": "Mount Kalaga: tower and a small house with a code",
+      "hint": "Lummox County, Mount Kalaga National Park, the tall metal tower near the top. The code is on the plates by the upper platform. At the bottom is a small house with a keypad: 69185.",
+      "ru": "f5ddec56"
+    },
+    "russo-hatch": {
+      "title": "Big Pine: hatch in the woods",
+      "hint": "The south of North Mariana County, the woods south of the Ammu-Nation on the highway, west of Big Pine. Leave the locked building alone and look for a hatch in the ground. Keypad on the tree behind you: 085355. Below, take a flashlight to the breaker box and turn on the light, then press the red button in the control room.",
+      "ru": "2474311b"
+    },
+    "grayson-pet-cemetery": {
+      "title": "Pet cemetery near Grayson: Stephen King's Pet Sematary",
+      "hint": "Lummox County, the woods south of Grayson, next to State Route 73. Find the small graves around the altar and scan the altar with WAiNK.",
+      "ru": "6771d350"
+    },
+    "car-how": {
+      "title": "How to keep a car",
+      "hint": "Drive the car to Moses's shop in Port Gellhorn and register it. The shop opens at the start of chapter 2. Moses won't take cars with an advanced tracker, those can be removed from chapter 3. Some cars open only with a Key Cloner.",
+      "note": "Moses's shop",
+      "ru": "1b1bbad2"
+    },
+    "car-swap": {
+      "title": "Swap cars: Jason and Lucia",
+      "hint": "You need any third car and a free garage slot. 1) As Jason, register the third car, his old one goes to the garage. 2) As Lucia, call Jason's old car from the garage. Check the garage: if Lucia's old car is not there, stop swapping. 3) As Jason, call Lucia's old car.",
+      "ru": "cdf0b503"
+    },
+    "car-bugatti": {
+      "title": "Truffade Thrax (Bugatti) on a trailer at Boone Speedway",
+      "hint": "Boone Speedway, the parking lot outside the track: trailer by the SCOOP container. It doesn't always appear, reload your save, sometimes 10-20 times. The car has an advanced tracker.",
+      "ru": "512c203a"
+    },
+    "car-gold-aventador": {
+      "title": "Gold Aventador at Crimsonpalms",
+      "hint": "The Crimsonpalms condo by Washington Island, next to the beach. The car is under a balcony.",
+      "ru": "ae65ce23"
+    },
+    "car-itali-rsx": {
+      "title": "Randy's Wish List: Grotti Itali RSX",
+      "hint": "Vespucci Island (Rialto Islands): climb the wooden fence, right garage door. Or the Status Auto Imports dealership in Bayside, south corner. Needs a Key Cloner.",
+      "note": "needs a Key Cloner",
+      "ru": "f7ac8817"
+    },
+    "car-ruby-emerus": {
+      "title": "Red Emerus (McLaren) on Vespucci Island",
+      "hint": "Vespucci Island: there are guards at the gate. Go around the gate, climb the hedge and enter the patio garage.",
+      "ru": "d8cae2c0"
+    },
+    "car-nitro-muscle": {
+      "title": "Nitro muscle car near Jason's house",
+      "hint": "Key Lento, parked not far from Jason's house, black and gray with flames. Respray it and park it at Jason's house to keep it.",
+      "ru": "0800fa5e"
+    },
+    "car-purple-mclaren": {
+      "title": "Purple supercar on Waxman Island",
+      "hint": "Waxman Island, east of Vice City: the Chatfield Storage and Logistics crime location. The car is inside.",
+      "ru": "1ae4d09a"
+    },
+    "car-drift-elegy": {
+      "title": "Drift Elegy (Skyline) at Gellhorn Speedway",
+      "hint": "The garage at Gellhorn Speedway: side door, go through the offices to the garage. Registration at Moses costs $14,000.",
+      "ru": "6ef6806c"
+    },
+    "car-gold-torus": {
+      "title": "Gold Pegassi Torus on Casanova Island",
+      "hint": "Casanova Island, the house at the bottom center of the island. The car is in the mansion garage.",
+      "ru": "0df7c217"
+    },
+    "car-leopard": {
+      "title": "Leopard supercar on Starfish Island",
+      "hint": "Starfish Island, the house in the upper right of the island: the car is in front of it. The right garage usually has two more Lamborghinis.",
+      "ru": "befb2f4d"
+    },
+    "car-hogstars": {
+      "title": "Challenger in the Hog Stars building (Ambrosia)",
+      "hint": "Leonard County, Ambrosia: the building with the Hog Stars sign, guards inside. Better to sneak in through the roof.",
+      "ru": "a3b6201e"
+    },
+    "car-nfs": {
+      "title": "The Need for Speed car in Peacock Estates",
+      "hint": "Peacock Estates, garage. Go in through the side door. Needs a Key Cloner.",
+      "note": "needs a Key Cloner",
+      "ru": "79250da5"
+    },
+    "car-orange-merc": {
+      "title": "Orange Mercedes at Casa Guardia",
+      "hint": "Central Vice City: the Casa Guardia crime location, the car is at the back.",
+      "ru": "d95a5778"
+    },
+    "car-pink-lowrider": {
+      "title": "Pink lowrider in JakJak's garage",
+      "hint": "Southwest Vice City: JakJak's Garage, San4San gang territory.",
+      "ru": "1aef1cba"
+    },
+    "car-urus": {
+      "title": "Black and yellow Urus at a house in La Perle",
+      "hint": "North Vice City, a house in La Perle, the car is in the driveway. Registration $14,000.",
+      "ru": "620c2cd5"
+    },
+    "car-firebird": {
+      "title": "Black and red Firebird at Slater Towing",
+      "hint": "South Vice City: the Slater Towing Inc robbery, the car is in the garage.",
+      "ru": "3a5442d9"
+    },
+    "car-anime-skyline": {
+      "title": "Anime-wrapped Skyline on west Starfish Island",
+      "hint": "West Starfish Island, east of Vice City, the garage of one of the houses.",
+      "ru": "c74abe1b"
+    },
+    "car-kamacho": {
+      "title": "Kamacho truck at the Leonida Carrier warehouse",
+      "hint": "Balsero, Leonida Carrier warehouse: clear it out, the car is in the southeast garage, go in through the west one. A respray at Pay 'n' Spray registers it for $9,000.",
+      "ru": "5bdbccd0"
+    },
+    "car-cherry-chino": {
+      "title": "Cherry Chino at the Saber Shipping warehouse",
+      "hint": "Central Vice City: Saber Shipping warehouse, the car is inside the fenced area.",
+      "ru": "f78e82d8"
+    },
+    "car-avarus": {
+      "title": "Purple Avarus chopper at a biker den near Ambrosia",
+      "hint": "East of Ambrosia: clear out the Final Chapter biker den, the chopper is at the back.",
+      "ru": "9b5401f9"
+    },
+    "car-sandking": {
+      "title": "Sandking pickup on a farm in North Mariana County",
+      "hint": "North Mariana County, Industrial Farm: the car is at the far end of the warehouse, you can drive out of it.",
+      "ru": "f993fb21"
+    },
+    "car-dom-charger": {
+      "title": "Dominic's Charger from Fast & Furious north of Port Gellhorn",
+      "hint": "The north of the map, above Port Gellhorn: it is locked next to a mobile home trailer.",
+      "ru": "25445481"
+    },
+    "car-vamos-grayson": {
+      "title": "'74 Declasse Vamos in a garage near Grayson",
+      "hint": "Southwest Lummox County, a lone house in Grayson, the owner is sometimes inside at night. The garage next to the house, code 2727 (also on the walls in the hallway). Open the big doors first, then start the car.",
+      "ru": "2a138a13"
+    },
+    "car-vamos-martha": {
+      "title": "Martha's rusty '74 Vamos in a shed in Bonanza",
+      "hint": "Bonanza area, an abandoned shed. Finding it unlocks the Cataclysm filter cheat.",
+      "ru": "bcf97cc5"
+    },
+    "car-love-fist": {
+      "title": "'74 Bravado Youga Love Fist at VCIA airport",
+      "hint": "Vice City airport (VCIA), one of the hangars: the van is inside.",
+      "ru": "375404a8"
+    },
+    "car-gold-rolls": {
+      "title": "Gold Rolls-Royce at the San4San studio",
+      "hint": "Clear out the San4San studio, the car is in the middle of the garage. Sells for $25,000.",
+      "ru": "edd1875a"
+    },
+    "car-ecto": {
+      "title": "Ghostbusters car in Capri",
+      "hint": "Capri: the house decorated for Halloween, the car is in the driveway.",
+      "ru": "3002b174"
+    },
+    "car-buccaneer": {
+      "title": "Buccaneer at the M7 base north of Millport",
+      "hint": "The far north of the map, the M7 base north of Millport. The green and black car is at the back by the building.",
+      "ru": "18dc893b"
+    },
+    "car-pink-porsche": {
+      "title": "Pink Porsche via the Pink Book password",
+      "hint": "Chapter 3 only. In the apartment in Bayside take the Pink Book from the table, look at the dog photo by the kitchen, the laptop password is Muffins - Queen - 15. The garage is on Del Rio Boulevard, across from Aunt Zola's Soul Food in La Perle: 92665.",
+      "note": "chapter 3 only",
+      "ru": "116556e3"
+    },
+    "car-infernus": {
+      "title": "Randy's Wish List: Pegassi Infernus",
+      "hint": "Crosstown, police station garage on NW 9th St, level 7, by the stairwell door. South stairwell code: 5270. Drive out down the ramps or jump off the roof. Needs a Key Cloner (Randy's Wish List job). Missed it: Capri, northwest peninsula, the garage of the white house, or by other rich homes in Capri.",
+      "note": "Randy's Wish List",
+      "ru": "27c3302d"
+    },
+    "car-vitello": {
+      "title": "Randy's Wish List: Pegassi Vitello",
+      "hint": "Waning Sands, villa on Flamingo Parkway: climb the fence and open the right garage. The car wrecks easily. Needs a Key Cloner. Missed it: by the Ocean View Hotel, a mansion garage on Starfish Island, or the driveway of the pale green mansion on the west edge of Capri's northwest peninsula.",
+      "note": "Randy's Wish List",
+      "ru": "ffc3b17b"
+    },
+    "car-hellfire": {
+      "title": "Randy's Wish List: Gauntlet Hellfire",
+      "hint": "M7 Nova Auto Junkyard by Boone Speedway, Hamlet: call Randy first, while M7 is yellow or orange the car is not there. Take it by the blue container. Missed it: Capri, the covered parking of the hotel southwest of Hair by Clair, or the parking lots in Ocean Beach.",
+      "note": "Randy's Wish List",
+      "ru": "8d1707b4"
+    },
+    "car-penumbra-ff": {
+      "title": "Maibatsu Penumbra FF (Paul Walker's Eclipse) on Vespucci Island",
+      "hint": "Vespucci Island, villa in the middle of the island, on the left heading to Vice Beach. Climb the hedge and break the side door by the garage. The alarm goes off: turn it off at the panel on the far wall, raise the door with the switch. Smash the window or use a Slim Jim. Don't open the trunk. To keep it: Pay 'n' Spray, Register. If the car isn't there, come back later.",
+      "ru": "a35db6e2"
+    },
+    "car-thrax-starfish": {
+      "title": "Andrew Node's Truffade Thrax on south Starfish Island",
+      "hint": "South Starfish Island, mansion by Sabal Cir. The garage is opened by 10 No Flusher tags around Vice Beach. No tracker. Registration at Moses $70,000.",
+      "ru": "567828de"
+    },
+    "car-black-emerus": {
+      "title": "Black Emerus with red underglow at the Vice City port",
+      "hint": "Port of Vice City, yellow container. You need the Cut Tool, available in chapter 3.",
+      "ru": "1f85e110"
+    },
+    "car-firebug-dominator": {
+      "title": "Vapid Firebug Dominator at the La Cascara motel",
+      "hint": "Port Gellhorn, the abandoned La Cascara motel, the car is outside. Locked: smash the window and hotwire it.",
+      "ru": "dd332698"
+    },
+    "car-gold-infernus": {
+      "title": "Gold Rope Infernus in Ambrosia",
+      "hint": "Ambrosia, Reservoir St, waterside house: the car is under the porch roof. Alarm and advanced tracker, needs a Key Cloner.",
+      "ru": "3fbfcd18"
+    },
+    "car-comet-class-act": {
+      "title": "Green Pfister Comet Class Act on southwest Starfish Island",
+      "hint": "Southwest Starfish Island, a mansion driveway. Walk in through the gate. Needs a Key Cloner.",
+      "ru": "9d41113e"
+    },
+    "car-charred-toros": {
+      "title": "Pegassi Charred Toros donk at the La Perle trap house",
+      "hint": "North La Perle, NW 10th Ave, the yard of the Trap House. San4San attacks when you come close. No tracker, no Key Cloner needed. Registration from chapter 2: Moses or Pay 'n' Spray, $8,950.",
+      "ru": "456a43b0"
+    },
+    "car-pink-tulip": {
+      "title": "Declasse Pink Gin Tulip donk in La Perle",
+      "hint": "La Perle, San4San territory, the main workshop of Janjak's Garage. Can be registered at Pay 'n' Spray.",
+      "ru": "4e67cb4e"
+    },
+    "car-donks-more": {
+      "title": "More donks: Rockridge, Stockyard, Waning Sands",
+      "hint": "Blue Silk Walton: parking lot in Rockridge. Donk Verus: locked container in Rockridge. Bourbon Windsor: Sound4Sound studio in Stockyard, may need a Key Cloner. Donk Caddy: Leonard County, Waning Sands, the Dwindle Wood community.",
+      "ru": "51bbd656"
+    },
+    "car-randy-how": {
+      "title": "Randy's Wish List: how it works",
+      "hint": "Chapter 3, mission Clonin' Keys, Makin' Gs: after it you have the Key Cloner and the list, on the map Robberies > Randy's Wish List. You deliver the Zorrusso in the mission itself. Deliver to Randy's showroom in Balsero, repair at the gas station north of it. Any car of the right model counts. Not there? Reload your save. Almost all have an advanced tracker. Guides count from 15 to 22 cars on the list.",
+      "ru": "6b516024"
+    },
+    "car-randy-tempesta": {
+      "title": "Randy's Wish List: Pegassi Tempesta",
+      "hint": "In the daytime on NE 3rd St, next to a tow truck. Or Vespucci Island, the driveway of the 4th house north of the central road. Or by the Pegassi Residences in Tequesta, no guards there.",
+      "ru": "e928ec9f"
+    },
+    "car-randy-paragon": {
+      "title": "Randy's Wish List: Ascot Paragon",
+      "hint": "Status Auto Imports dealership in Bayside, south corner, drive out through the east wall. Or Shore Dr, Ocean Beach, by The Banana Hole bar.",
+      "ru": "449809c8"
+    },
+    "car-randy-toros": {
+      "title": "Randy's Wish List: Pegassi Toros",
+      "hint": "By the entrance of Pegassi Residences, Bayside Dr, Tequesta. Or Southside, the middle one of the three hexagonal showrooms: if the car isn't there, reload your save.",
+      "ru": "1fe53887"
+    },
+    "car-randy-furia": {
+      "title": "Randy's Wish List: Piccia Furia",
+      "hint": "Mansion in Peacock Estates, left garage, guards inside. Or Vespucci Island, the driveway of the 2nd house north of the central road.",
+      "ru": "0873c6fb"
+    },
+    "car-randy-banshee": {
+      "title": "Randy's Wish List: Bravado Banshee",
+      "hint": "Southside, Sunrise Premium Autos dealership, daytime only. Or Capri, Sweetbay Inn motel, at night.",
+      "ru": "b1dc45fe"
+    },
+    "car-randy-growler": {
+      "title": "Randy's Wish List: Pfister Growler",
+      "hint": "Southside, Marlin Motors dealership in the northeast. Or the parking garage on Fig St in Ocean Beach.",
+      "ru": "f79a7a4b"
+    },
+    "car-randy-jugular": {
+      "title": "Randy's Wish List: Ocelot Jugular",
+      "hint": "By the BITE shop on Atlantic Ave, north of Ocean Beach. Or Belville, the locked garage by a house north of Peewees.",
+      "ru": "9aeab904"
+    },
+    "car-randy-windsor": {
+      "title": "Randy's Wish List: Buckingham Windsor Drop",
+      "hint": "Bayside, Status Auto Imports dealership, northeast corner. Drive out through the east wall.",
+      "ru": "0b7ae620"
+    },
+    "car-randy-jubilee": {
+      "title": "Randy's Wish List: Buckingham Jubilee",
+      "hint": "Bayside, Status Auto Imports dealership, behind the front desk. Drive out through the main doors.",
+      "ru": "90060763"
+    },
+    "car-randy-dubsta": {
+      "title": "Randy's Wish List: Benefactor Dubsta",
+      "hint": "Bayside, by the Status Auto Imports dealership: two cars left of the entrance.",
+      "ru": "744e7338"
+    },
+    "car-randy-baller": {
+      "title": "Randy's Wish List: Gallivanter Baller ST-D",
+      "hint": "Casanova Island, the driveway of the 2nd house north of the central road. Or the north edge of Capri, by the mansions.",
+      "ru": "c07b2d55"
+    },
+    "car-randy-carbonizzare": {
+      "title": "Randy's Wish List: Grotti Carbonizzare",
+      "hint": "Parking lots in north Capri.",
+      "ru": "2284e76e"
+    },
+    "car-randy-neon": {
+      "title": "Randy's Wish List: Pfister Neon",
+      "hint": "Capri, by the rich homes. If the car isn't there, reload your save.",
+      "ru": "995b72b5"
+    },
+    "car-randy-cypher": {
+      "title": "Randy's Wish List: Ubermacht Cypher",
+      "hint": "Shore Dr in Ocean Beach, by Cirque de Cuisine.",
+      "ru": "d6cc843b"
+    },
+    "car-randy-thrax": {
+      "title": "Randy's Wish List: Truffade Thrax",
+      "hint": "After Randy's call: Dalton Island, take the ferry there from Waxman Island. There are guards on site.",
+      "ru": "8f9cd59a"
+    },
+    "car-coquette-d10": {
+      "title": "Randy's Wish List: Invetero Coquette D10",
+      "hint": "Waxman Island, the guarded compound. The keys are in the office upstairs.",
+      "ru": "2343b3c8"
+    },
+    "car-mamba-gt": {
+      "title": "Randy's Wish List: Declasse Mamba GT '64",
+      "hint": "Leaf Links, mansion. It appears after several deliveries, when Randy calls. The Key Cloner doesn't work on it: take the keys from the house.",
+      "ru": "d41c9dce"
+    },
+    "car-stolen-valor": {
+      "title": "Lapwing 300-H Stolen Valor at the Bobcat Key airfield",
+      "hint": "Southeast Bobcat Key, the strip by the hangar. Unlocked, no tracker.",
+      "ru": "13b4f286"
+    },
+    "car-erode-giant": {
+      "title": "Del Perro Midsummer Erode motorcycle in a giant's hand",
+      "hint": "South Bonanza, a wooded hill, the Bonanza Giant: the motorcycle is in its hand.",
+      "ru": "77424264"
+    },
+    "car-carbos-tree": {
+      "title": "Nagasaki Hung Carbos RS in a tree in Belville",
+      "hint": "Northwest Belville, a tree by the railway: the motorcycle is hanging from it.",
+      "ru": "33acabad"
+    },
+    "car-beer-marshall": {
+      "title": "Vapid Beer Monster Marshall on the Mud Club roof",
+      "hint": "Northeast Frogswater, Thrillbilly Mud Club bar: the monster truck is on the roof.",
+      "ru": "88d9438a"
+    },
+    "car-ridgway": {
+      "title": "Hauners Ridgway armored car by a bunker in Grassrivers",
+      "hint": "Guides disagree. The northwest Grassrivers swamp, in front of the secret bunker. Or Mariana County, northwest of Big Pine. Unlocked.",
+      "ru": "2075ad97"
+    },
+    "merman": {
+      "title": "Islands near Gambit Bay: tent on a white beach",
+      "hint": "Leonida Keys by Gambit Bay, the islands on the border with Cottonmouth Lake: a beach with white sand and a tent. Walk up to the person with the camera and interrupt the shoot.",
+      "ru": "3d5dc592"
+    },
+    "mcclane": {
+      "title": "Hamlet, McClane ventilation: a Die Hard nod",
+      "hint": "Hamlet, near the sign of the McClane ventilation shop. Around Hamlet there are also caps with that name in the ads.",
+      "ru": "43170742"
+    },
+    "tyrone-spin": {
+      "title": "Grayson: diner on the way out, Tyrone's finale",
+      "hint": "Take down enough Kitty Litter labs (guides don't say exactly how many). Tyrone will call you to the mission Spin On This: the diner on the way out of Grayson, Lummox County.",
+      "note": "after the mission Here, Kitty Kitty",
+      "ru": "1101cfc9"
+    },
+    "weeknd-house": {
+      "title": "The Weeknd's mansion in Peacock Estates",
+      "hint": "Peacock Estates, the mansion by the water. The grounds are closed, look from outside: the guards react to strangers.",
+      "ru": "45d76a0e"
+    },
+    "tyrone-labs": {
+      "title": "Vice City: Kitty Litter labs for Tyrone",
+      "hint": "Chapter 3, after the mission Here, Kitty Kitty. Tyrone gives you the first lab right away: a trailer in the south of the search area, pink smoke on top, yellow tubes from the windows, two guards at the entrance. Then ask Tyrone or Dook for addresses, or look yourself: a new purple area on the map, smoke, pipes and chemical barrels by the building. You can finish them after the story too.",
+      "note": "after the mission Here, Kitty Kitty",
+      "ru": "3321179f"
+    },
+    "tyrone-balsero": {
+      "title": "Balsero: three Kitty Litter labs",
+      "hint": "1) A garage in the building on the north edge of the area, three armed men inside. 2) A garage in the building in the middle: keypad on the wall, code 1999 (also on the billboard nearby). 3) The second trailer from the south, a guard and a Spin On This van at the entrance. Open the door with the Snap Gun or break it down.",
+      "note": "after the mission Here, Kitty Kitty",
+      "ru": "aa741fd0"
+    },
+    "tyrone-rockridge": {
+      "title": "Central Rockridge: dark garage in the center",
+      "hint": "A garage in the center of the area, darker on the map than the buildings around it. Go in from the alley on the west.",
+      "note": "after the mission Here, Kitty Kitty",
+      "ru": "1def9212"
+    },
+    "tyrone-crosstown": {
+      "title": "Crosstown: three Kitty Litter labs",
+      "hint": "1) An apartment on the 2nd floor, north side: a Spin On This van and pink canisters by the door. A fire may break out when you break in. 2) A garage behind Cross My Heart Tattoos, a guard outside. 3) A garage on the east side of the central building. Question the cook inside for another address.",
+      "note": "after the mission Here, Kitty Kitty",
+      "ru": "546b6f54"
+    },
+    "tyrone-decor": {
+      "title": "Decor District: garage by the highway",
+      "hint": "The northwest building by the highway, garage. Question the cook inside for another address.",
+      "note": "after the mission Here, Kitty Kitty",
+      "ru": "3f1af7fd"
+    },
+    "tyrone-little-cuba": {
+      "title": "Little Cuba: long building in the center",
+      "hint": "The long building in the center of the area. Open the door with the Snap Gun or break it down.",
+      "note": "after the mission Here, Kitty Kitty",
+      "ru": "b234b620"
+    },
+    "tyrone-salton": {
+      "title": "Salton: locked apartment in a big building",
+      "hint": "A big building covering the whole area, the apartment is locked. Climb in through the open window on the east side. Two cooks inside: if you start shooting, they may set the lab on fire.",
+      "note": "after the mission Here, Kitty Kitty",
+      "ru": "d436c902"
+    },
+    "tyrone-tequesta": {
+      "title": "Tequesta: C-shaped motel",
+      "hint": "The eastern C-shaped motel, top floor. Open the door with the Snap Gun or break it down. The cook may throw a flask.",
+      "note": "after the mission Here, Kitty Kitty",
+      "ru": "3dd4d425"
+    },
+    "tyrone-vice-dale": {
+      "title": "Vice-Dale: trailer in the center",
+      "hint": "A trailer in the center of the area, the doors are locked. Climb in through the window on the east side.",
+      "note": "after the mission Here, Kitty Kitty",
+      "ru": "478f45dd"
+    },
+    "ult-enduro-kayak": {
+      "title": "Dinka Enduro motorcycle and Crest kayak",
+      "hint": "Jason's house in Key Lento: they are parked by the house. Chapter 1 only, don't miss them.",
+      "ru": "efcc09e3"
+    },
+    "ult-ganado": {
+      "title": "Retro kit for the Ganado",
+      "hint": "Coastal Auto Care shop in Key Lento, fitted for free. On the map: Vehicle > Mod Shops.",
+      "ru": "9423b2e3"
+    },
+    "ult-es9": {
+      "title": "Jason's personalized Girardi ES9 pistol",
+      "hint": "Any Ammu-Nation, the weapon locker, Variants tab.",
+      "ru": "0fc25435"
+    },
+    "ult-goodtime": {
+      "title": "Goodtime Gear clothing",
+      "hint": "Wonder Whale store in Key Lento. On the map: Style > Souvenir & Swimwear.",
+      "ru": "82a5f3a6"
+    },
+    "ult-willies": {
+      "title": "One-Eyed Willie's shop",
+      "hint": "Lake Leonida. On the map: Vehicle > Mod Shops.",
+      "ru": "c391b24d"
+    },
+    "ult-rideout": {
+      "title": "Rideout Customs shop",
+      "hint": "Vice City, on the map: Vehicle > Mod Shops. Sources name different districts: Crosstown or Little Cuba.",
+      "ru": "68c880b3"
+    },
+    "ult-stock305": {
+      "title": "Stock 305 streetwear store",
+      "hint": "Stockyard. On the map: Style > Casual & Street.",
+      "ru": "00fcc081"
+    },
+    "ult-saras": {
+      "title": "Sara's Unisex Salon",
+      "hint": "Hamlet. On the map: Style > Hair & Beauty. From chapter 2 more haircuts appear there.",
+      "ru": "25ef4129"
+    },
+    "ult-electric-fang": {
+      "title": "Electric Fang tattoo parlor",
+      "hint": "Stockyard. On the map: Style > Tattoos.",
+      "ru": "e3850f74"
+    },
+    "ult-youngins": {
+      "title": "PTT Youngin$ gang hideout",
+      "hint": "Southside, opens after your first visit to the district. On the map: Robberies > Illegal Operations.",
+      "ru": "97d28bbb"
+    },
+    "ult-k17": {
+      "title": "Lucia's personalized Klose K17 pistol",
+      "hint": "Any Ammu-Nation, the weapon locker, Variants section.",
+      "ru": "47485721"
+    },
+    "ult-dominator": {
+      "title": "Vapid Dominator '67 buggy and a garage",
+      "hint": "Go to the Mud Club with Wyman. Garage: Paradise Garage by Watson Bay.",
+      "ru": "41671b35"
+    },
+    "ult-classics": {
+      "title": "Classic car collection",
+      "hint": "After the Dominator, wait for Wyman to contact you.",
+      "ru": "ddaa0c19"
+    },
+    "ult-revolvers": {
+      "title": "Paired Morgan revolvers",
+      "hint": "Any Ammu-Nation, the weapon locker.",
+      "ru": "d772a9d6"
+    },
+    "ult-styles": {
+      "title": "Vice City outfits and haircuts",
+      "hint": "Clothes are in the wardrobe, hair and beards at Sara's Unisex Salon, tattoos in the Special section of the tattoo parlor.",
+      "ru": "92b8c037"
+    },
+    "ult-squalo": {
+      "title": "Shitzu Squalo boat",
+      "hint": "Washington Beach, the dock on the canal. On the map: Personal section.",
+      "ru": "88be3144"
+    },
+    "ult-cheetah": {
+      "title": "Grotti Cheetah '95",
+      "hint": "Pegassi Residences building. A job appears on the map in the Exploration section.",
+      "ru": "c89314e4"
+    },
+    "ctl-engine": {
+      "title": "Get out without turning off the engine",
+      "hint": "{TRI}/Y twice when getting out of the car.",
+      "ru": "ef4bc0c9"
+    },
+    "ctl-lean-wall": {
+      "title": "Lean on a car or a wall",
+      "hint": "Stand next to it and hold {CIR}/B.",
+      "ru": "8562df73"
+    },
+    "ctl-lean-rail": {
+      "title": "Lean on a railing",
+      "hint": "Stand next to a railing and press L3.",
+      "ru": "7b3c0266"
+    },
+    "ctl-sit-edge": {
+      "title": "Sit on the edge of a pool or dock",
+      "hint": "Stand at the edge and hold {CIR}/B.",
+      "ru": "fa45801b"
+    },
+    "ctl-push-car": {
+      "title": "Push a car",
+      "hint": "Walk right up to the hood or trunk and walk into it.",
+      "ru": "808de6bc"
+    },
+    "ctl-flip-car": {
+      "title": "Flip a car back over",
+      "hint": "Stand next to the overturned car, press L3, then hold {SQ}/X. Also works with boats and jet skis.",
+      "ru": "44cb5802"
+    },
+    "ctl-door-hit": {
+      "title": "Hit a pedestrian with the door",
+      "hint": "{SQ}/X while driving: the door swings open.",
+      "ru": "8c46b411"
+    },
+    "ctl-lights": {
+      "title": "Headlights and ducking in the car",
+      "hint": "In a car {CIR}/B turns on the headlights. Hold {CIR}/B and the character ducks.",
+      "ru": "4a80c441"
+    },
+    "ctl-radio": {
+      "title": "Turn the radio on or off",
+      "hint": "In a car press D-pad left twice.",
+      "ru": "da366f66"
+    },
+    "ctl-autodrive": {
+      "title": "Autopilot",
+      "hint": "Hold D-pad down, press Options, then hold {CIR}/B.",
+      "ru": "9028ec69"
+    },
+    "ctl-shout": {
+      "title": "Yell at drivers",
+      "hint": "Near cars press R3 twice.",
+      "ru": "42bd6d4d"
+    },
+    "ctl-first-person": {
+      "title": "First-person view",
+      "hint": "Hold L2/LT and press R3.",
+      "ru": "426d60d8"
+    },
+    "ctl-cap": {
+      "title": "Wear your cap differently",
+      "hint": "Hold L1/LB and press the D-pad.",
+      "ru": "d842f20b"
+    },
+    "ctl-drink": {
+      "title": "Move a drink to the other hand",
+      "hint": "With a drink in hand, press D-pad left.",
+      "ru": "a6f7343e"
+    },
+    "ctl-grab": {
+      "title": "Grab an opponent",
+      "hint": "Hold R2/RT in a fight.",
+      "ru": "e86b0457"
+    },
+    "ctl-finger": {
+      "title": "Give the middle finger",
+      "hint": "On the street press L2 + R1.",
+      "ru": "c21ac24f"
+    },
+    "ctl-headphones": {
+      "title": "Music on foot",
+      "hint": "Buy headphones at Zeke's Gadgets, about $150. After that the radio plays without a car too.",
+      "ru": "10632693"
+    },
+    "cheat-how": {
+      "title": "How to enter codes",
+      "hint": "Works only after the final mission. Take out your phone (D-pad up), on the home screen hold L1 + R1 (LB + RB on Xbox) and enter the code on the D-pad. Each cheat must be unlocked first: Pause, R1/RB to the Progress tab, Cheats, where each one shows its condition. With a cheat on, the game doesn't save and trophies don't unlock, so save beforehand.",
+      "ru": "9ccaea04"
+    },
+    "cheat-money": {
+      "title": "$250,000",
+      "hint": "↑ → ↓ ← ↑ ← ↓ →. Unlock: finish the story.",
+      "ru": "fad1d383"
+    },
+    "cheat-focus": {
+      "title": "Infinite focus",
+      "hint": "↓ ↑ ↑ ↓ ↑ ↓ ↑ ↓ ↑ →. Unlock: finish the story.",
+      "ru": "45832abd"
+    },
+    "cheat-attack-force": {
+      "title": "Punches and bullets knock back",
+      "hint": "↓ ↑ ← ← → ↓ ↓ ↑ ↓. Unlock: finish the story.",
+      "ru": "3946af00"
+    },
+    "cheat-armor": {
+      "title": "Body armor",
+      "hint": "↓ ↑ ← ↑ ↑ ↑ ↑ ↑ ↓ ↓. Unlock: 100 workouts.",
+      "ru": "ce0f5c91"
+    },
+    "cheat-heat": {
+      "title": "Raise Heat level",
+      "hint": "← ↓ → ↓ ↑ ↓ ↑. Unlock: escape 3 stars 25 times.",
+      "ru": "62a844e3"
+    },
+    "cheat-wanted": {
+      "title": "Raise wanted level",
+      "hint": "← ↓ → ↓ ↑ → ↑. Unlock: escape 3 stars 50 times.",
+      "ru": "b3473084"
+    },
+    "cheat-drunk": {
+      "title": "Drunk",
+      "hint": "↑ ← → ↑ ↑ ← → ↑ ← →. Unlock: spend $2,500 on alcohol.",
+      "ru": "a6c4559d"
+    },
+    "cheat-max-ammo": {
+      "title": "Full ammo",
+      "hint": "↓ ↑ → ↓ ← ← ↑ ↑ ↓ ←. Unlock: 25 bronze medals at shooting ranges.",
+      "ru": "660413cc"
+    },
+    "cheat-inf-ammo": {
+      "title": "Infinite ammo",
+      "hint": "↓ ↑ → ↓ ← ← ↑ ↓ ↓ ↓. Unlock: 25 silver medals at shooting ranges.",
+      "ru": "f67a629b"
+    },
+    "cheat-no-reload": {
+      "title": "No reloading",
+      "hint": "↓ ↑ → ↓ ← ← ↑ ↓ ↓ ↑. Unlock: 25 gold medals at shooting ranges.",
+      "ru": "ea8f4db2"
+    },
+    "cheat-balls": {
+      "title": "Exploding balls",
+      "hint": "↓ ↑ ← ← → ↓ ↓ ↑ →. Unlock: hit 20 enemies with an explosion.",
+      "ru": "c1371b87"
+    },
+    "cheat-vehicle-force": {
+      "title": "Vehicle knocks back on impact",
+      "hint": "↓ ↑ ← ← → ↓ ← ↑ ↓. Unlock: run over 25 people.",
+      "ru": "6e8696ad"
+    },
+    "cheat-weather": {
+      "title": "Change the weather",
+      "hint": "↓ → ↑ ↓ → ↑ →. Unlock: according to GamesRadar you need the whole map open, GTAside hasn't confirmed the condition yet.",
+      "ru": "ea2335ad"
+    },
+    "cheat-boomazoom": {
+      "title": "Vehicle: Maibatsu Boomazoom",
+      "hint": "← ↑ → ↓ ← ← ↑ ←. Unlock: 5 purchase challenges.",
+      "ru": "50b80870"
+    },
+    "cheat-pumper": {
+      "title": "Vehicle: MTL Pumper",
+      "hint": "← ↑ → ↓ ← → → ↑. Unlock: find the MTL Pumper (list in the Progress menu).",
+      "ru": "92328228"
+    },
+    "cheat-bulldozer": {
+      "title": "HVY bulldozer",
+      "hint": "← ↑ → ↓ ← → → ↓. Unlock: find the HVY Bulldozer (list in the Progress menu).",
+      "ru": "f2c21d55"
+    },
+    "cheat-cataclysm": {
+      "title": "Cataclysm filter: smoke and haze",
+      "hint": "↓ ↓ ↑ → → ↑ ← ← → →. Unlock: find Martha's Vamos (list in the Progress menu).",
+      "ru": "316c0d6e"
+    },
+    "cheat-dollhouse": {
+      "title": "Dollhouse filter: bright and narrow frame",
+      "hint": "↓ ↓ ↑ → → ↑ ← ← ↓ →. Unlock: spend 8 hours with your partner.",
+      "ru": "4ed138af"
+    },
+    "cheat-faded-glory": {
+      "title": "Faded Glory filter: old color TV",
+      "hint": "↓ ↓ ↑ → → ↑ ← ← ← →. Unlock: rob 50 stores with your partner.",
+      "ru": "5a146652"
+    },
+    "cheat-no-fall": {
+      "title": "No fall damage",
+      "hint": "↓ ↑ ↑ ↑ ↑ ↑ ↑ ↑ ↓. Unlock: survive a fall from 40 feet (12 m) 20 times.",
+      "ru": "f7e787ca"
+    },
+    "cheat-parachute": {
+      "title": "Parachute",
+      "hint": "→ ↑ ← ↑ → ↑ ← ↑ →. Unlock: 50 parachute jumps or base jumps from 300 feet (90 m) or higher.",
+      "ru": "5445e9b1"
+    },
+    "cheat-repair": {
+      "title": "Repair vehicle",
+      "hint": "→ ↓ ↓ → ↓ → → ↓. Unlock: 10 first places in races at Gellhorn Raceway, Thrillbilly Mud Club and Boone Speedway.",
+      "ru": "899e22e4"
+    },
+    "cheat-nitrous": {
+      "title": "Infinite nitrous and fuel",
+      "hint": "→ ↓ ↓ → ↓ → → ←. Unlock: 50 stunt jumps.",
+      "ru": "84a5290f"
+    },
+    "cheat-explosives": {
+      "title": "All explosives with full ammo",
+      "hint": "→ ↑ ← ↑ → ↑ ← ↑ ←. Unlock: throw 100 grenades.",
+      "ru": "e9b7b23b"
+    },
+    "cheat-incendiary": {
+      "title": "Incendiary rounds",
+      "hint": "↓ ↑ → ↓ ← ↓ ↑ → ↓ ↓. Unlock: burn 100 enemies.",
+      "ru": "0555beaa"
+    },
+    "cheat-bottles": {
+      "title": "Exploding bottles",
+      "hint": "↓ ↑ ← ← → ↓ ↓ ↑ ←. Unlock: throw 100 Molotov cocktails.",
+      "ru": "0396f854"
+    },
+    "cheat-shotgun": {
+      "title": "Explosive shotgun",
+      "hint": "↓ ↑ → ↓ ← ↓ ↑ → ↓ ←. Unlock: hit 100 enemies with an explosion.",
+      "ru": "fe221a59"
+    },
+    "cheat-h-at": {
+      "title": "Hauners H-AT rocket launcher",
+      "hint": "→ ↑ ← ↑ → ↑ ← ↑ ↑. Unlock: blow up 100 vehicles.",
+      "ru": "0ab16f12"
+    },
+    "cheat-time-forward": {
+      "title": "Fast-forward time",
+      "hint": "↓ → ↑ ↓ → ↑ ↑. Unlock: find 10 collectible watches.",
+      "ru": "ed63192f"
+    },
+    "cheat-time-pause": {
+      "title": "Freeze time of day",
+      "hint": "↓ → ↑ ↓ → ↑ ←. Unlock: find 20 collectible watches.",
+      "ru": "dbc9718f"
+    },
+    "cheat-ambulance": {
+      "title": "Interstate Ambulance",
+      "hint": "← ↑ → ↓ ← → → →. Unlock: find the Interstate Ambulance (list in the Progress menu).",
+      "ru": "fe9a40ce"
+    },
+    "cheat-airboat": {
+      "title": "Airboat 09",
+      "hint": "← ↑ → ↓ ← ↓ ↑ →. Unlock: 5 survival challenges.",
+      "ru": "af337f60"
+    },
+    "cheat-banshee": {
+      "title": "Vehicle: Bravado Banshee",
+      "hint": "← ↑ → ↓ ← → ↑ ←. Unlock: all combat challenges.",
+      "ru": "93e2c76f"
+    },
+    "cheat-bmx": {
+      "title": "Tuff BMX bicycle",
+      "hint": "← ↑ → ↓ ← ← ↑ →. Unlock: 5 fitness challenges.",
+      "ru": "045a87ef"
+    },
+    "cheat-carbon-rs": {
+      "title": "Nagasaki Carbon RS motorcycle",
+      "hint": "← ↑ → ↓ ← ← ↑ ↑. Unlock: all exploration challenges.",
+      "ru": "3dbbf4c1"
+    },
+    "cheat-dominator": {
+      "title": "Vehicle: '65 Vapid Dominator",
+      "hint": "← ↑ → ↓ ← → ← →. Unlock: all fitness challenges.",
+      "ru": "8b7ab2d0"
+    },
+    "cheat-emerus": {
+      "title": "Vehicle: Progen Emerus",
+      "hint": "← ↑ → ↓ ← → ↑ →. Unlock: all vehicle challenges.",
+      "ru": "e5699dc2"
+    },
+    "cheat-flamingo": {
+      "title": "Inflatable flamingo",
+      "hint": "← ↑ → ↓ ← ↓ ↑ ↓. Unlock: destroy 50 cocaine flamingos.",
+      "ru": "1fba0a35"
+    },
+    "cheat-taxi": {
+      "title": "Vapid Stainer G2 taxi",
+      "hint": "← ↑ → ↓ ← → → ←. Unlock: 5 sports challenges.",
+      "ru": "61226cea"
+    },
+    "cheat-lazer": {
+      "title": "Hauners P-996 Lazer fighter jet",
+      "hint": "← ↑ → ↓ ← ↑ ↑ ↓. Unlock: all challenges.",
+      "ru": "9afb4170"
+    },
+    "cheat-mallard": {
+      "title": "Lapwing Mallard plane",
+      "hint": "← ↑ → ↓ ← ↑ ↑ ↑. Unlock: 5 vehicle challenges.",
+      "ru": "f178c425"
+    },
+    "cheat-golfer": {
+      "title": "Brimstone Golfer golf cart",
+      "hint": "← ↑ → ↓ ← → ↑ ↓. Unlock: all sports challenges.",
+      "ru": "8f76728c"
+    },
+    "cheat-rhino": {
+      "title": "Hauners Rhino tank",
+      "hint": "← ↑ → ↓ ← → ← ↑. Unlock: all survival challenges.",
+      "ru": "4fa95a18"
+    },
+    "cheat-sanchez": {
+      "title": "Maibatsu Sanchez motorcycle",
+      "hint": "← ↑ → ↓ ← ← → ↑. Unlock: 5 crime challenges.",
+      "ru": "82f7390a"
+    },
+    "cheat-sea-sparrow": {
+      "title": "Nagasaki Sea Sparrow helicopter",
+      "hint": "← ↑ → ↓ ← ↑ ↑ →. Unlock: 5 exploration challenges.",
+      "ru": "3b66d837"
+    },
+    "cheat-speeder": {
+      "title": "Speeder 700 GT boat",
+      "hint": "← ↑ → ↓ ← ↓ ↑ ↑. Unlock: 5 combat challenges.",
+      "ru": "a3d7f6d7"
+    },
+    "cheat-thrax": {
+      "title": "Vehicle: Truffade Thrax",
+      "hint": "← ↑ → ↓ ← → ↑ ↑. Unlock: all purchase challenges.",
+      "ru": "1675aa45"
+    },
+    "cheat-bobber": {
+      "title": "Western Zombie Bobber motorcycle",
+      "hint": "← ↑ → ↓ ← ← ↑ ↓. Unlock: all crime challenges.",
+      "ru": "a561f8e6"
+    },
+    "cheat-golden-hour": {
+      "title": "Golden Hour filter: golden light and wide frame",
+      "hint": "↓ ↓ ↑ → → ↑ ← ← ↑ ↑. Unlock: hold hands with your partner for 4 hours.",
+      "ru": "0d04c200"
+    },
+    "cheat-powdered-sugar": {
+      "title": "Powdered Sugar filter: white world with glitter",
+      "hint": "↓ ↓ ↑ → → ↑ ← ← ↑ →. Unlock: scan all the space debris with WAiNK.",
+      "ru": "6166dbff"
+    },
+    "cheat-pinhole": {
+      "title": "Pinhole filter: camera obscura",
+      "hint": "↓ ↓ ↑ → → ↑ ← ← ↑ ↓. Unlock: clear 25 gang spots with your partner.",
+      "ru": "1a767d52"
+    },
+    "cheat-neon-jungle": {
+      "title": "Neon Jungle filter: neon lighting",
+      "hint": "↓ ↓ ↑ → → ↑ ← ← ↑ ←. Unlock: find all 16 Girlypop cars.",
+      "ru": "3b9b5667"
+    },
+    "cheat-yesteryear": {
+      "title": "Yesteryear filter: black and white TV",
+      "hint": "↓ ↓ ↑ → → ↑ ← ← → ↑. Unlock: find the Ridgway.",
+      "ru": "dbb8e5ca"
+    },
+    "cheat-videotape": {
+      "title": "Videotape filter: VHS tape",
+      "hint": "↓ ↓ ↑ → → ↑ ← ← → ↓. Unlock: 50 activities with your partner.",
+      "ru": "d5043875"
+    },
+    "cheat-dark-mirror": {
+      "title": "Dark Mirror filter: world upside down and in black",
+      "hint": "↓ ↓ ↑ → → ↑ ← ← → ←. Unlock: earn $500,000 selling cars.",
+      "ru": "98c5b24a"
+    },
+    "cheat-migraine": {
+      "title": "Migraine filter: blurred picture",
+      "hint": "↓ ↓ ↑ → → ↑ ← ← ↓ ↑. Unlock: survive 6 minutes with 6 wanted stars.",
+      "ru": "676e4a9f"
+    },
+    "cheat-bubblegum": {
+      "title": "Bubblegum filter: purple and yellow world",
+      "hint": "↓ ↓ ↑ → → ↑ ← ← ↓ ↓. Unlock: collect all 24 Vice City Flamingos cards.",
+      "ru": "627cd925"
+    },
+    "cheat-fast-forward": {
+      "title": "Fast Forward filter: motion blur",
+      "hint": "↓ ↓ ↑ → → ↑ ← ← ↓ ←. Unlock: 50 meditations.",
+      "ru": "0d372626"
+    },
+    "cheat-fisheye": {
+      "title": "Fisheye filter: fisheye lens",
+      "hint": "↓ ↓ ↑ → → ↑ ← ← ← ↑. Unlock: catch 100 fish.",
+      "ru": "2ff05640"
+    },
+    "cheat-pixel-art": {
+      "title": "Pixel Art filter: pixels",
+      "hint": "↓ ↓ ↑ → → ↑ ← ← ← ↓. Unlock: earn $250,000 selling collectibles.",
+      "ru": "448d8ffc"
+    },
+    "cheat-hellscape": {
+      "title": "Hellscape filter: red and orange world in a heat haze",
+      "hint": "↓ ↓ ↑ → → ↑ ← ← ← ←. Unlock: steal 100 police cars.",
+      "ru": "18612719"
+    }
+  },
+  "waink": {
+    "fa7e54a6": "Christmas house - Key Lento, center, the house with Christmas decorations",
+    "5b61acdc": "Plunge Masters chalet - south Key Lento, mural on the dive center",
+    "59b9d245": "Carcass on Abismo Key - south shore of the island",
+    "a89ef65e": "Carcass on Goose Key - north shore by Mile Zero Air Station",
+    "1d4d1935": "Abandoned spy ship - Permit Keys, southeast island, south beach",
+    "548bf2ac": "Beach party spot - Permit Keys, middle island, wooden platform by the dock",
+    "19e08b40": "Signpost - Permit Keys, the large central island",
+    "42530d52": "Piano on a desert island - Shoeless Keys, the westernmost islet",
+    "138df484": "Dead sharks - Wetman Bay, shore of the long island",
+    "98a155c6": "Carcass in Wetman Bay - central island, south beach",
+    "2d038213": "NoFlusher estate - Wetman Bay, the main house on the Y-shaped island",
+    "1e7cadfd": "Bright pond - Gullet Marsh by Cottonmouth Lake, the warning sign by the lake with dead fish",
+    "52a5cda1": "Halloween house - Capri, center",
+    "6ded1443": "Pen for unidentified animals - north Watson Bay, the UFO barn behind the light blue house on Kingston Rd",
+    "fe166b10": "Big Entrance - Dalton Island by Vice Beach, go down the stairs under the sculpture and scan the writing on the wall",
+    "288a3e44": "Sand cars - Ocean Beach, east beach",
+    "4e561b1b": "Mermaid in the aquarium - Catalan Key, Oceanarium by the dock, back room",
+    "0bef9678": "Topiary - Belville, the hedge snake behind the white house on Harmony Dr",
+    "4ba92c44": "Crashed hovercraft - The Sandbars, south island, north side",
+    "e65702ad": "Anti-sugar house - west Ambrosia, lone house on a construction site",
+    "461040c3": "Spaceship house - west Ambrosia, landing module on the roof, corner of Maple Ln and Cedar St",
+    "3f149e1f": "Dino Golf - south Frogswater, sign of the abandoned Dino Adventure Golf",
+    "97eee457": "Camp Moonflower - between Emerald Springs and Buckskin Swamp, the camp sign",
+    "2a3bb60b": "Abandoned house - southwest Emerald Springs, the house covered in leaves by the swamp",
+    "eb8245c7": "Selkie pit - west Emerald Springs, a beam of light, scan from inside the dock",
+    "2f0109df": "Meerwunder wreck - Featherstone Islands, the capsized cargo ship among the central islets",
+    "33c930ca": "C0-B8 debris - Featherstone Islands, small island, buried rocket debris",
+    "1abd7a14": "C0-B8 fairing - Featherstone Islands, west shore of the large eastern island",
+    "9f32a78b": "C0-B8 engine - west Moreau, the buried rocket engine by MacAlister Gold Mine",
+    "aa224684": "Fossilized footprints - southwest Moreau, footprints in the rock under the bridge",
+    "e4426386": "Spanish ruins - west Mount Kalaga National Park by Moreau, scan the tower from below",
+    "c89c99a8": "Lovers' lookout - southwest Mount Kalaga National Park, wooden arch on the cliff edge",
+    "616ff684": "Fairy trail - southwest Lummox County, the small red house between two forest arches",
+    "42970923": "Mysterious goo - southeast Lummox County by Lake Tallaloko, green slime under the stairs to the sewer",
+    "82d3b74a": "Pet cemetery - south Grayson, headstones by SR-73"
+  }
+}

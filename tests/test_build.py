@@ -146,5 +146,24 @@ class SeoTests(unittest.TestCase):
             self.assertIn('rel="canonical"', seo.topic_page(t, data, build.SITE_URL, build.render_hint))
 
 
+class EnglishTests(unittest.TestCase):
+    def test_everything_translated_and_no_cyrillic(self) -> None:
+        import i18n
+        import seo
+        data = build.load_data()
+        self.assertEqual(i18n.problems(data), [])
+        d = i18n.localize(data)
+        pages = [build.render_html(d), build.render_modern(d), build.render_modern(d, print_mode=True)]
+        pages += [seo.topic_page_en(t, data, d, build.SITE_URL, build.render_hint) for t in seo.TOPICS]
+        for page in map(i18n.ui, pages):
+            self.assertNotRegex(page, "[А-Яа-яЁё]")
+
+    def test_changed_russian_text_marks_translation_stale(self) -> None:
+        import i18n
+        data = build.load_data()
+        data["entries"][0]["hint"] += " Новое."
+        self.assertEqual(len(i18n.problems(data)), 1)
+
+
 if __name__ == "__main__":
     unittest.main()

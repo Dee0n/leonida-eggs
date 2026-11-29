@@ -1496,6 +1496,8 @@ def cmd_check(args: argparse.Namespace) -> int:
         print(f"НЕ ПРОЧИТАТЬ {DATA}: {exc}", file=sys.stderr)
         return 2
     errors, warnings = validate(data, strict=args.strict)
+    import i18n
+    (errors if args.strict else warnings).extend(i18n.problems(data))
     for w in warnings:
         print(f"ПРЕДУПРЕЖДЕНИЕ: {w}")
     for e in errors:
@@ -1553,8 +1555,8 @@ def write_seo(data: dict) -> None:
 
     index, modern = SITE / "index.html", SITE / "modern.html"
     title = "LEONIDA: пасхалки и секреты GTA 6, современный вид"
-    index.write_text(seo.main_page(index.read_text(encoding="utf-8"), data, SITE_URL), encoding="utf-8")
-    modern.write_text(seo.with_head(modern.read_text(encoding="utf-8"), title, seo.head(
+    index.write_text(seo.switch(seo.main_page(index.read_text(encoding="utf-8"), data, SITE_URL), "English", "en/"), encoding="utf-8")
+    modern.write_text(seo.with_head(seo.switch(modern.read_text(encoding="utf-8"), "English", "en/"), title, seo.head(
         SITE_URL, title, "Пасхалки, машины, читы и точки WAiNK в GTA 6. Без спойлеров.", SITE_URL)), encoding="utf-8")
     for name in ("print.html", "print-modern.html"):
         f = SITE / name
@@ -1565,6 +1567,39 @@ def write_seo(data: dict) -> None:
     (SITE / "sitemap.xml").write_text(seo.sitemap(data, SITE_URL), encoding="utf-8")
     for f in (ROOT / "assets").iterdir():
         shutil.copy2(f, SITE / f.name)
+    write_en(data)
+
+
+def write_en(data: dict) -> None:
+    """Английская версия в docs/en: index.html - современный вид, old.html - старый."""
+    import i18n
+    import seo
+
+    out = SITE / "en"
+    out.mkdir(exist_ok=True)
+    d = i18n.localize(data)
+    issues = f"{REPO_URL}/issues"
+    links = {"Главная": "./", "Наверх": "#", "Коды": "#cheats", "Пасхалки": "#keys", "Читы": "#cheats", "Машины": "#cars",
+             "Ultimate": "#ultimate", "Кнопки": "#controls", "WAiNK": "#waink", "Версия для печати": "print.html", "Файлы": "print.html",
+             "Форум": issues, "Гостевая книга": issues, "Обсудить на форуме": issues, "Прислать пасхалку": f"{issues}/new", "GitHub": REPO_URL}
+    desc = (f"{len(d['entries'])} GTA 6 tips: easter eggs, rare cars, cheat codes, WAiNK scans. Where to go and what to press, no spoilers.")
+    url = SITE_URL + "en/"
+    tags = seo.head(url, seo.EN_TITLE, desc, SITE_URL, "en_US") + seo.alt(SITE_URL, url)
+    modern = i18n.ui(render_modern(d, links=dict(links, **{"Печать": "print.html", "PDF": "leonida_easter_eggs_en.pdf"}), img_prefix="../", need_credit=True))
+    modern = seo.once(modern, 'href="index.html">Old-school view', 'href="old.html">Old-school view')
+    (out / "index.html").write_text(seo.with_head(seo.switch(modern, "RU", "../modern.html"), seo.EN_TITLE, tags), encoding="utf-8")
+    old = i18n.ui(render_html(d, links=dict(links, **{"Главная": "old.html", "Современная версия": "./"}), img_prefix="../", need_credit=True))
+    foot = '<tr><td colspan="2" class="foot">'
+    old = seo.once(old, foot, f"{foot}Separate pages: {seo.topic_links(True)}<br><br>")
+    (out / "old.html").write_text(seo.with_head(seo.switch(old, "RU", "../index.html"), seo.EN_TITLE,
+                                                seo.head(url, seo.EN_TITLE, desc, SITE_URL, "en_US")), encoding="utf-8")
+    pm = out / "print.html"
+    pm.write_text(seo.with_head(i18n.ui(render_modern(d, img_prefix="../", need_credit=True, print_mode=True, footer_url=url)),
+                                "Print version - LEONIDA", '<meta name="robots" content="noindex, follow">'), encoding="utf-8")
+    make_pdf(pm, out / "leonida_easter_eggs_en.pdf")
+    for topic in seo.TOPICS:
+        page = i18n.ui(seo.topic_page_en(topic, data, d, SITE_URL, render_hint))
+        (out / f"{seo.EN[topic[0]][0]}.html").write_text(page, encoding="utf-8")
 
 
 def cmd_site(args: argparse.Namespace) -> int:
