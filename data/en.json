@@ -1244,6 +1244,12 @@
       "title": "Hellscape filter: red and orange world in a heat haze",
       "hint": "↓ ↓ ↑ → → ↑ ← ← ← ←. Unlock: steal 100 police cars.",
       "ru": "18612719"
+    },
+    "farm-fix-return": {
+      "title": "Leonard County: back to Farm Fix",
+      "hint": "Finish the whole McKittrick chain and let Kyle live in the Buddy...? mission. Then go back on your own to the Farm Fix Meth Lab north of Belville, where you picked up the chemicals: there is no marker. Large building left of the gate, head for the stairs. Nothing there? Leave and return in a day or two. Safe in the upstairs office: 2121.",
+      "note": "after the Buddy...? mission",
+      "ru": "9cc5b20f"
     }
   },
   "waink": {

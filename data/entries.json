@@ -906,6 +906,32 @@
       "chapter": 2
     },
     {
+      "id": "farm-fix-return",
+      "section": "north",
+      "title": "Округ Леонард: возвращение на Farm Fix",
+      "hint": "Пройди всю цепочку McKittrick, в миссии Buddy...? оставь Кайла в живых. Потом сам вернись в Farm Fix Meth Lab севернее Белвилла, где брал химикаты: метки не будет. Большое здание слева от ворот, иди к лестнице. Не сработало - уезжай и вернись через день-два. Сейф в кабинете наверху: 2121.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "TechWiser",
+          "url": "https://techwiser.com/should-you-spare-kill-kyle-gta-6/"
+        },
+        {
+          "name": "GTA VI Insider",
+          "url": "https://gtaviinsider.com/gta-6-kyle-location-after-buddy-mission/"
+        },
+        {
+          "name": "GTA6.house",
+          "url": "https://gta6.house/library/locations/fix-farm-meth-lab"
+        }
+      ],
+      "added": "2026-11-29",
+      "added_by": "claude",
+      "chapter": 3,
+      "chapter_note": "после миссии Buddy...?",
+      "note": "Находка владельца. Условие и место: TechWiser и GTA VI Insider. Код: GTA VI Insider и GTA6.house. В игре не проверялось."
+    },
+    {
       "id": "tootsie",
       "section": "north",
       "title": "Амброзия: фермер у дороги к западу",
