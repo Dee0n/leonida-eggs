@@ -3,7 +3,7 @@
     "title": "ЛЕОНИДА",
     "subtitle": "ЛИСТОК ПАСХАЛОК",
     "issue": 1,
-    "date": "2026-11-28",
+    "date": "2026-11-29",
     "game": "Grand Theft Auto VI",
     "intro": "Здесь собраны пасхалки GTA 6: где каждая находится и что там нужно сделать. Что именно вы там увидите, не пишем, чтобы не спойлерить. Районы названы по-русски. Улицы, магазины и вывески оставлены по-английски."
   },
@@ -523,19 +523,26 @@
     {
       "id": "marbelle",
       "section": "city",
-      "title": "Отель Marbelle: отсылка к Silent Hill",
-      "hint": "Южнее района Кросстаун. Поднимись на крышу.",
-      "confidence": "single",
+      "title": "Кросстаун: заброшенный отель Marbelle",
+      "hint": "Вайс-Сити, юг района Кросстаун. Фасад заколочен, заходи сзади и поднимайся по лестнице на крышу: там листок с кодом. Сейф в подвале: 955214.",
+      "confidence": "confirmed",
       "sources": [
         {
           "name": "Beebom",
           "url": "https://beebom.com/gta-6-easter-eggs/"
+        },
+        {
+          "name": "GTAside",
+          "url": "https://gtaside.com/tips/gta6/easter-eggs/"
+        },
+        {
+          "name": "GTABase",
+          "url": "https://www.gtabase.com/gta-6/map/?feature=easter-eggs"
         }
       ],
       "added": "2026-11-24",
       "added_by": "lead",
       "image": "images/marbelle.jpg",
-      "kind": "poi",
       "image_source": {
         "name": "Beebom",
         "url": "https://beebom.com/gta-6-easter-eggs/"
@@ -718,6 +725,31 @@
       },
       "chapter": 2,
       "chapter_note": "ночью около 02:00"
+    },
+    {
+      "id": "alien-lab",
+      "section": "north",
+      "title": "Хэмлет: закрытый объект South Point Airfield",
+      "hint": "Сначала пройди запись про машину на обочине и спи тем же героем до странного сна. Код сна у каждого свой: посчитай чёрточки над кейпадом. Потом к югу от Хэмлета, восточнее мотеля Manatee: тарань ворота, двойные двери, вниз по лестнице, введи свой код. На пульте жми 4-3-4-3-1. Молоко из левой комнаты - в машину в правой, в среднюю не ходи.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "ShowGamer",
+          "url": "https://showgamer.com/en/guides/8017-kak-nayti-inoplanetyan-v-gta-6-kod-ot-zony-51-i-spasenie-prishelca"
+        },
+        {
+          "name": "Game8",
+          "url": "https://game8.co/games/GTA-6/archives/638651"
+        },
+        {
+          "name": "GamesRadar+",
+          "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-alien-mission-abduction/"
+        }
+      ],
+      "chapter": 2,
+      "chapter_note": "после машины на обочине в округе Келли",
+      "added": "2026-11-29",
+      "added_by": "claude-daily"
     },
     {
       "id": "trilogy-house",
@@ -1645,11 +1677,15 @@
       "section": "cheats",
       "title": "Опьянение",
       "hint": "↑ ← → ↑ ↑ ← → ↑ ← →. Открыть: потрать $2500 на алкоголь.",
-      "confidence": "single",
+      "confidence": "confirmed",
       "sources": [
         {
           "name": "GamesRadar+",
           "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/"
+        },
+        {
+          "name": "Dexerto",
+          "url": "https://www.dexerto.com/wikis/gta-6/cheat-codes/"
         }
       ],
       "added": "2026-11-25",
@@ -2650,6 +2686,74 @@
       "chapter_note": "после открытия мастерской Мозеса"
     },
     {
+      "id": "capri-patrol",
+      "section": "city",
+      "title": "Капри: полицейский патруль на улицах",
+      "hint": "Глава 2, после миссии Coffee Break. Найди в Капри уличного барабанщика с двумя копами или просто патруль. Заговори и дразни копов, пока не пригрозят. Потом ходи по Капри до следующего патруля и сдайся.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "Game8",
+          "url": "https://game8.co/games/GTA-6/archives/640531"
+        }
+      ],
+      "chapter": 2,
+      "chapter_note": "после миссии Coffee Break",
+      "added": "2026-11-29",
+      "added_by": "claude-daily"
+    },
+    {
+      "id": "capri-tent",
+      "section": "city",
+      "kind": "poi",
+      "title": "Дом под тентом дезинсекции в Капри: «Во все тяжкие»",
+      "hint": "Юго-восток Капри, восточнее стадиона и южнее Tortoise Lake. Дом под зелёно-жёлтым тентом, рядом фургон Bugstars. Под тент можно зайти сзади, но внутри теряешь здоровье.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "Game8",
+          "url": "https://game8.co/games/GTA-6/archives/640922"
+        },
+        {
+          "name": "GTABase",
+          "url": "https://www.gtabase.com/gta-6/map/?feature=easter-eggs"
+        }
+      ],
+      "added": "2026-11-29",
+      "added_by": "claude-daily"
+    },
+    {
+      "id": "bayside-night",
+      "section": "city",
+      "title": "Бэйсайд: ночной перекрёсток у Jack of Hearts",
+      "hint": "Вайс-Сити, Бэйсайд, чуть восточнее клуба Jack of Hearts, ночью, на машине. Бывает не каждую ночь. Увидишь толпу копов вокруг одного прохожего - подъезжай, крестовина вверх, Offer Ride. Дальше вези, куда скажет.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "Game8",
+          "url": "https://game8.co/games/GTA-6/archives/640192"
+        }
+      ],
+      "added": "2026-11-29",
+      "added_by": "claude-daily"
+    },
+    {
+      "id": "fake-tunnel",
+      "section": "city",
+      "kind": "poi",
+      "title": "Нарисованный туннель в Decor District: Looney Tunes",
+      "hint": "Вайс-Сити, Decor District, стена сбоку от эстакады на выезде в округ Леонард. Туннель нарисован: не влетай на скорости.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "Game8",
+          "url": "https://game8.co/games/GTA-6/archives/640028"
+        }
+      ],
+      "added": "2026-11-29",
+      "added_by": "claude-daily"
+    },
+    {
       "id": "kalaga-keypad",
       "section": "north",
       "title": "Гора Калага: вышка и домик с кодом",
@@ -2787,11 +2891,15 @@
       "section": "cars",
       "title": "Красный Emerus (McLaren) на острове Веспуччи",
       "hint": "Остров Веспуччи: у ворот охрана. Обойди ворота, перелезь через живую изгородь и зайди в гараж-патио.",
-      "confidence": "single",
+      "confidence": "confirmed",
       "sources": [
         {
           "name": "DETONATED",
           "url": "https://detonated.com/gta-6-best-car-locations/"
+        },
+        {
+          "name": "gameta.gg",
+          "url": "https://gameta.gg/gta6/vehicles/royal-ruby-emerus/"
         }
       ],
       "added": "2026-11-27",
@@ -2817,11 +2925,15 @@
       "section": "cars",
       "title": "Фиолетовый суперкар на острове Ваксман",
       "hint": "Остров Ваксман, к востоку от Вайс-Сити: локация преступления Chatfield Storage and Logistics. Машина внутри.",
-      "confidence": "single",
+      "confidence": "confirmed",
       "sources": [
         {
           "name": "DETONATED",
           "url": "https://detonated.com/gta-6-best-car-locations/"
+        },
+        {
+          "name": "gameta.gg",
+          "url": "https://gameta.gg/gta6/vehicles/purple-drank-emerus/"
         }
       ],
       "added": "2026-11-27",
@@ -2832,11 +2944,15 @@
       "section": "cars",
       "title": "Дрифтовая Elegy (Skyline) на Gellhorn Speedway",
       "hint": "Гараж на Gellhorn Speedway: боковая дверь, пройди через офисы в гараж. Регистрация у Moses стоит $14 000.",
-      "confidence": "single",
+      "confidence": "confirmed",
       "sources": [
         {
           "name": "DETONATED",
           "url": "https://detonated.com/gta-6-best-car-locations/"
+        },
+        {
+          "name": "gameta.gg",
+          "url": "https://gameta.gg/gta6/vehicles/drifter-elegy/"
         }
       ],
       "added": "2026-11-27",
@@ -2862,11 +2978,15 @@
       "section": "cars",
       "title": "Леопардовый суперкар на острове Старфиш",
       "hint": "Остров Старфиш, дом в правой верхней части острова: машина перед домом. В правом гараже обычно ещё два Lamborghini.",
-      "confidence": "single",
+      "confidence": "confirmed",
       "sources": [
         {
           "name": "DETONATED",
           "url": "https://detonated.com/gta-6-best-car-locations/"
+        },
+        {
+          "name": "gameta.gg",
+          "url": "https://gameta.gg/gta6/vehicles/big-cat-furia/"
         }
       ],
       "added": "2026-11-27",
@@ -3072,6 +3192,51 @@
       "note": "Источники расходятся в месте: DETONATED - север от Порт-Геллхорна, LeonidaPlayers - Грейсон."
     },
     {
+      "id": "car-vamos-grayson",
+      "section": "cars",
+      "title": "'74 Declasse Vamos в гараже у Грейсона",
+      "hint": "Юго-запад округа Ламмокс, одинокий дом в Грейсоне, ночью внутри бывает хозяин. Гараж рядом с домом, код 2727 (он же на стенах в коридоре). Сначала открой большие ворота, потом заводи.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "Game8",
+          "url": "https://game8.co/games/GTA-6/archives/639323"
+        }
+      ],
+      "added": "2026-11-29",
+      "added_by": "claude-daily"
+    },
+    {
+      "id": "car-vamos-martha",
+      "section": "cars",
+      "title": "Ржавый '74 Vamos Марты в сарае в Bonanza",
+      "hint": "Район Bonanza, заброшенный сарай. Находка открывает чит на фильтр Cataclysm.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "gameta.gg",
+          "url": "https://gameta.gg/gta6/vehicles/marthas-vamos/"
+        }
+      ],
+      "added": "2026-11-29",
+      "added_by": "claude-daily"
+    },
+    {
+      "id": "car-love-fist",
+      "section": "cars",
+      "title": "'74 Bravado Youga Love Fist в аэропорту VCIA",
+      "hint": "Аэропорт Вайс-Сити (VCIA), один из ангаров: фургон стоит внутри.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "gameta.gg",
+          "url": "https://gameta.gg/gta6/vehicles/love-fist-youga/"
+        }
+      ],
+      "added": "2026-11-29",
+      "added_by": "claude-daily"
+    },
+    {
       "id": "car-gold-rolls",
       "section": "cars",
       "title": "Золотой Rolls-Royce на студии San4San",
@@ -3106,11 +3271,15 @@
       "section": "cars",
       "title": "Buccaneer на базе M7 севернее Миллпорта",
       "hint": "Самый север карты, база M7 к северу от Миллпорта. Зелёно-чёрная машина в задней части у здания.",
-      "confidence": "single",
+      "confidence": "confirmed",
       "sources": [
         {
           "name": "DETONATED",
           "url": "https://detonated.com/gta-6-best-car-locations/"
+        },
+        {
+          "name": "gameta.gg",
+          "url": "https://gameta.gg/gta6/vehicles/verdant-buccaneer/"
         }
       ],
       "added": "2026-11-27",
@@ -3120,12 +3289,16 @@
       "id": "car-pink-porsche",
       "section": "cars",
       "title": "Розовый Porsche по паролю из Pink Book",
-      "hint": "Только в главе 3. В квартире в Бэйсайде возьми Pink Book со стола, осмотри фото собаки у кухни, на ноутбуке пароль Muffins - Queen - 15. В сообщениях неизвестного контакта код от гаража и метка на карте.",
-      "confidence": "single",
+      "hint": "Только в главе 3. В квартире в Бэйсайде возьми Pink Book со стола, осмотри фото собаки у кухни, на ноутбуке пароль Muffins - Queen - 15. Гараж на Del Rio Boulevard, с другой стороны от Aunt Zola's Soul Food в Ла-Перль: 92665.",
+      "confidence": "confirmed",
       "sources": [
         {
           "name": "DETONATED",
           "url": "https://detonated.com/gta-6-best-car-locations/"
+        },
+        {
+          "name": "Game8",
+          "url": "https://game8.co/games/GTA-6/archives/639051"
         }
       ],
       "added": "2026-11-27",
@@ -3278,11 +3451,15 @@
       "section": "cars",
       "title": "Золотой Infernus Gold Rope в Амброзии",
       "hint": "Амброзия, Reservoir St, дом у воды: машина под навесом крыльца. Сигналка и продвинутый трекер, нужен Key Cloner.",
-      "confidence": "single",
+      "confidence": "confirmed",
       "sources": [
         {
           "name": "LeonidaPlayers",
           "url": "https://leonidaplayers.com/guides/gta-6-standout-vehicles-rare-car-locations-list"
+        },
+        {
+          "name": "gameta.gg",
+          "url": "https://gameta.gg/gta6/vehicles/gold-rope-infernus/"
         }
       ],
       "added": "2026-11-29",
@@ -3294,11 +3471,15 @@
       "section": "cars",
       "title": "Зелёный Pfister Comet Class Act на юго-западе острова Старфиш",
       "hint": "Юго-запад острова Старфиш, подъездная дорожка особняка. Заходи через ворота пешком. Нужен Key Cloner.",
-      "confidence": "single",
+      "confidence": "confirmed",
       "sources": [
         {
           "name": "LeonidaPlayers",
           "url": "https://leonidaplayers.com/guides/gta-6-standout-vehicles-rare-car-locations-list"
+        },
+        {
+          "name": "gameta.gg",
+          "url": "https://gameta.gg/gta6/vehicles/class-act-comet/"
         }
       ],
       "added": "2026-11-29",
@@ -3478,11 +3659,15 @@
       "section": "cars",
       "title": "Nagasaki Hung Carbos RS на дереве в Белвилле",
       "hint": "Северо-запад Белвилла, дерево у железной дороги: мотоцикл висит на ветках. Сбей или залезь.",
-      "confidence": "single",
+      "confidence": "confirmed",
       "sources": [
         {
           "name": "LeonidaPlayers",
           "url": "https://leonidaplayers.com/guides/gta-6-standout-vehicles-rare-car-locations-list"
+        },
+        {
+          "name": "gameta.gg",
+          "url": "https://gameta.gg/gta6/vehicles/hung-carbon-rs/"
         }
       ],
       "added": "2026-11-29",
@@ -3493,11 +3678,15 @@
       "section": "cars",
       "title": "Vapid Beer Monster Marshall на крыше Mud Club",
       "hint": "Северо-восток Фрогсуотер, бар Thrillbilly Mud Club: монстр-трак стоит на крыше.",
-      "confidence": "single",
+      "confidence": "confirmed",
       "sources": [
         {
           "name": "LeonidaPlayers",
           "url": "https://leonidaplayers.com/guides/gta-6-standout-vehicles-rare-car-locations-list"
+        },
+        {
+          "name": "gameta.gg",
+          "url": "https://gameta.gg/gta6/vehicles/beer-monster-marshall/"
         }
       ],
       "added": "2026-11-29",
