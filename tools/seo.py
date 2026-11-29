@@ -6,7 +6,7 @@ import re
 
 esc = html.escape
 CONF = {"confirmed": "подтверждено", "single": "один источник", "rumor": "слух"}
-MAIN_TITLE = "Пасхалки и читы GTA 6: коды, машины, секреты - листок LEONIDA"
+MAIN_TITLE = "Пасхалки ГТА 6 (GTA 6): где найти, читы, машины, секреты - LEONIDA"
 
 
 def _sec(*ids):
@@ -24,22 +24,22 @@ def _donk(e):
 PLACES = ("keys", "city", "north", "water", "phone")
 # файл, заголовок, описание, отбор записей (None - чек-лист WAiNK)
 TOPICS = [
-    ("pashalki", "Пасхалки GTA 6: где найти", "Где искать пасхалки GTA 6 и что нажать: место, условия, коды. Без спойлеров.",
+    ("pashalki", "Пасхалки ГТА 6 (GTA 6): где найти", "Где искать пасхалки ГТА 6 и что нажать: место, условия, коды. Без спойлеров.",
      lambda e: e["section"] in PLACES and e.get("kind") != "poi" and not e["id"].startswith(("tyrone-", "tommy-"))),
-    ("otsylki", "Отсылки в GTA 6: куда прийти и посмотреть", "Отсылки GTA 6 к фильмам, сериалам и прошлым играм: точные места.",
+    ("otsylki", "Отсылки в GTA 6: куда прийти и посмотреть", "Отсылки ГТА 6 к фильмам, сериалам и прошлым играм: точные места.",
      lambda e: e["section"] in PLACES and e.get("kind") == "poi"),
-    ("spisok-rendi", "Список Рэнди в GTA 6: где найти все машины", "Randy's Wish List в GTA 6: места машин, Key Cloner, код, запасные точки.", _randy),
-    ("mashiny", "Редкие машины GTA 6: где взять", "Спрятанные и редкие машины GTA 6: место, трекер, Key Cloner и как оставить себе.",
+    ("spisok-rendi", "Список Рэнди в GTA 6: где найти все машины", "Randy's Wish List в GTA 6: места машин в ГТА 6, Key Cloner, код, запасные точки.", _randy),
+    ("mashiny", "Редкие машины GTA 6: где взять", "Спрятанные и редкие машины ГТА 6: место, трекер, Key Cloner и как оставить себе.",
      lambda e: e["section"] == "cars" and not _randy(e) and not _donk(e)),
-    ("donki", "Донки в GTA 6: где найти", "Где стоят донки в GTA 6: машины на огромных дисках, районы и условия.", _donk),
-    ("laboratorii-tayrona", "Лаборатории Тайрона в GTA 6 (Kitty Litter): где все", "Все лаборатории Kitty Litter для Тайрона в GTA 6: районы, входы, код.",
+    ("donki", "Донки в GTA 6: где найти", "Где стоят донки в ГТА 6: машины на огромных дисках, районы и условия.", _donk),
+    ("laboratorii-tayrona", "Лаборатории Тайрона в GTA 6 (Kitty Litter): где все", "Все лаборатории Kitty Litter для Тайрона в ГТА 6: районы, входы, код.",
      lambda e: e["id"].startswith("tyrone-")),
-    ("podstantsii", "Подстанции LPL и радиовышка в GTA 6: порядок и кнопки", "Радиовышка в Ки-Ленто и подстанции LPL в GTA 6: порядок действий и кнопки PS5 и Xbox.",
+    ("podstantsii", "Подстанции LPL и радиовышка в GTA 6: порядок и кнопки", "Радиовышка в Ки-Ленто и подстанции LPL в ГТА 6: порядок действий и кнопки PS5 и Xbox.",
      lambda e: e["id"].startswith("tommy-")),
-    ("waink", "WAiNK в GTA 6: все точки для сканирования", "Список диковин WAiNK в GTA 6: что и где сканировать телефоном.", None),
-    ("chity", "Читы GTA 6: коды для PS5 и Xbox", "Чит-коды GTA 6 стрелками и как открыть каждый.", _sec("cheats")),
-    ("bonusy-ultimate", "Бонусы GTA 6 Ultimate Edition: где что лежит", "Где забрать вещи из GTA 6 Ultimate Edition: магазины, машины, катер.", _sec("ultimate")),
-    ("upravlenie", "Управление GTA 6: неочевидные кнопки", "Неочевидные кнопки и приёмы управления в GTA 6.", _sec("controls")),
+    ("waink", "WAiNK в GTA 6: все точки для сканирования", "Список диковин WAiNK в ГТА 6: что и где сканировать телефоном.", None),
+    ("chity", "Читы ГТА 6 (GTA 6): коды для PS5 и Xbox", "Чит-коды ГТА 6 стрелками и как открыть каждый.", _sec("cheats")),
+    ("bonusy-ultimate", "Бонусы GTA 6 Ultimate Edition: где что лежит", "Где забрать вещи из ГТА 6 Ultimate Edition: магазины, машины, катер.", _sec("ultimate")),
+    ("upravlenie", "Управление GTA 6: неочевидные кнопки", "Неочевидные кнопки и приёмы управления в ГТА 6.", _sec("controls")),
 ]
 
 CSS = """body{margin:0;background:#6d8fb5;font:16px/1.5 Verdana,Tahoma,Arial,sans-serif;color:#111}
@@ -111,7 +111,7 @@ def switch(page: str, label: str, href: str) -> str:
 
 
 def main_page(page: str, data: dict, base: str) -> str:
-    desc = (f"{len(data['entries'])} подсказок по GTA 6 на русском: пасхалки, редкие машины, чит-коды, WAiNK. "
+    desc = (f"{len(data['entries'])} подсказок по ГТА 6 (GTA 6) на русском: пасхалки, редкие машины, чит-коды, WAiNK. "
             "Куда идти и что нажать, без спойлеров.")
     page = with_head(page, MAIN_TITLE, head(base, MAIN_TITLE, desc, base) + alt(base, base + "en/"))
     mark = '<tr><td colspan="2" class="foot">'

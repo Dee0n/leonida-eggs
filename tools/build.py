@@ -489,7 +489,7 @@ def render_html(data: dict, links: dict | None = None, img_prefix: str = "../",
     add(f"<title>{esc(title)}</title>\n{THEME_JS}<style>{SITE_CSS}{BTN_CSS}</style>\n</head>\n<body>\n<a name=\"top\"></a>\n")
     add('<table class="main"><tr><td colspan="2" class="top">'
         '<div class="logo">LEONIDA<span>-CHEATS</span> <small>.narod.ru</small></div>'
-        '<div class="slogan">Коды, секреты и пасхалки к GTA VI. Без спойлеров.</div></td></tr>\n')
+        '<div class="slogan">Коды, секреты и пасхалки к ГТА 6. Без спойлеров.</div></td></tr>\n')
     nav = [lnk("Главная"), lnk("Пасхалки"), lnk("Машины"), lnk("Ultimate", "Бонусы Ultimate"), lnk("Читы"), lnk("Кнопки", "Управление"), lnk("Версия для печати"),
            lnk("Файлы", "Скачать PDF"), lnk("Форум"), lnk("Гостевая книга")]
     nav.insert(5, '<a href="#" data-mopen>Мои отметки</a>')

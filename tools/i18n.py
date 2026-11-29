@@ -32,7 +32,7 @@ POLLS = {
 }
 # строки интерфейса, замена идёт от длинных к коротким
 UI = {
-    "Коды, секреты и пасхалки к GTA VI. Без спойлеров.": "GTA VI cheats, secrets and easter eggs. No spoilers.",
+    "Коды, секреты и пасхалки к ГТА 6. Без спойлеров.": "GTA VI cheats, secrets and easter eggs. No spoilers.",
     "Коды и пасхалки к игре": "Cheats and easter eggs for", "Коды к игре": "Cheats for",
     "LEONIDA: пасхалки, коды и секреты": "LEONIDA: easter eggs, cheats and secrets of",
     "Главная": "Home", "Пасхалки GTA 6": "GTA 6 Easter Eggs", "Пасхалки": "Easter eggs", "Машины": "Cars", "Бонусы Ultimate": "Ultimate bonuses",
