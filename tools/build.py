@@ -535,7 +535,7 @@ def render_html(data: dict, links: dict | None = None, img_prefix: str = "../",
             f'Адрес сайта:<br>&raquo; <a href="{esc(SITE_URL)}">{esc(SITE_URL.replace("https://", ""))}</a></div></div>\n')
     polls_path = ROOT / "data" / "polls.json"
     polls = json.loads(polls_path.read_text(encoding="utf-8")) if polls_path.is_file() else []
-    for k, poll in enumerate(polls[:2]):
+    for k, poll in enumerate(polls):
         pid = esc(poll["id"])
         opts = "".join(f'<label class="po"><input type="radio" name="p-{pid}" value="{n}"> {esc(o)}</label>'
                        for n, o in enumerate(poll["options"]))

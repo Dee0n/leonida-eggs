@@ -5,6 +5,7 @@ from __future__ import annotations
 
 import copy
 import sys
+import json
 import unittest
 from pathlib import Path
 
@@ -123,6 +124,15 @@ class MarksTests(unittest.TestCase):
                     self.assertNotIn(f'data-mark="{e["id"]}"', page)
                 else:
                     self.assertIn(f'data-mark="{e["id"]}"', page)
+
+
+class PollsTests(unittest.TestCase):
+    def test_both_views_show_every_poll(self) -> None:
+        data = build.load_data()
+        polls = json.loads((build.ROOT / "data" / "polls.json").read_text(encoding="utf-8"))
+        for page in (build.render_html(data), build.render_modern(data)):
+            for poll in polls:
+                self.assertIn(f'data-poll="{poll["id"]}"', page)
 
 
 if __name__ == "__main__":
