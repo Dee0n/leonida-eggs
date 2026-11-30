@@ -146,6 +146,40 @@ class SeoTests(unittest.TestCase):
             self.assertIn('rel="canonical"', seo.topic_page(t, data, build.SITE_URL, build.render_hint))
 
 
+class GamesTests(unittest.TestCase):
+    def setUp(self) -> None:
+        self.games = build.load_games()
+
+    def test_every_game_is_valid_and_ids_do_not_clash(self) -> None:
+        for data in self.games:
+            self.assertEqual(build.validate(data, strict=True)[0], [])
+        self.assertEqual(build.shared_ids(self.games), [])
+
+    def test_second_game_renders_everywhere_without_gta6(self) -> None:
+        data = self.games[1]
+        pages = [build.render_html(data), build.render_modern(data), build.render_modern(data, print_mode=True), build.render_print_html(data)]
+        for page in pages:
+            for e in data["entries"]:
+                self.assertIn(build.iconize(build.esc(e["title"])), page)
+            for alien in ("GTA 6", "ГТА 6", "data-poll=\"", "Бонусы Ultimate", "#chapters"):
+                self.assertNotIn(alien, page)
+
+    def test_menu_links_between_games(self) -> None:
+        for data in self.games:
+            for render in (build.render_html, build.render_modern):
+                self.assertIn('href="other/"', render(data, links={"Другая игра": ("Другая", "other/")}))
+
+    def test_pad_codes_match_between_platforms(self) -> None:
+        pad = {"Крест": "A", "Круг": "B", "Квадрат": "X", "Треугольник": "Y", "L1": "LB", "R1": "RB", "L2": "LT", "R2": "RT"}
+        n = 0
+        for e in self.games[1]["entries"]:
+            if e["hint"].startswith("PS: "):
+                ps, xbox = e["hint"][4:].split(". Xbox: ")
+                self.assertEqual([pad.get(x, x) for x in ps.split()], xbox.split(". ПК")[0].split(), e["id"])
+                n += 1
+        self.assertEqual(n, 31)
+
+
 class EnglishTests(unittest.TestCase):
     def test_everything_translated_and_no_cyrillic(self) -> None:
         import i18n

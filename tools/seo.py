@@ -172,6 +172,6 @@ def topic_page_en(topic: tuple, data_ru: dict, data: dict, base: str, render_hin
 
 
 def sitemap(data: dict, base: str) -> str:
-    urls = [base] + [f"{base}{t[0]}.html" for t in TOPICS] + [base + "en/"] + [f"{base}en/{EN[t[0]][0]}.html" for t in TOPICS]
+    urls = [base] + [f"{base}{t[0]}.html" for t in TOPICS] + [base + "gta5/", base + "en/"] + [f"{base}en/{EN[t[0]][0]}.html" for t in TOPICS]
     return ('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
             + "".join(f"<url><loc>{esc(u)}</loc><lastmod>{data['meta']['date']}</lastmod></url>\n" for u in urls) + "</urlset>\n")

@@ -1,0 +1,2048 @@
+{
+  "meta": {
+    "title": "ЛОС-САНТОС",
+    "subtitle": "ЛИСТОК ПАСХАЛОК",
+    "issue": 1,
+    "date": "2026-11-30",
+    "game": "Grand Theft Auto V",
+    "intro": "Здесь собраны пасхалки и чит-коды GTA 5, сюжетный режим: где каждая находится и что там нужно сделать. Что именно вы там увидите, не пишем, чтобы не спойлерить. Названия на карте оставлены по-английски."
+  },
+  "sections": [
+    {
+      "id": "missions",
+      "title": "I. Миссии: не пропусти"
+    },
+    {
+      "id": "ls",
+      "title": "II. Лос-Сантос"
+    },
+    {
+      "id": "blaine",
+      "title": "III. Округ Блейн и горы"
+    },
+    {
+      "id": "sea",
+      "title": "IV. Море"
+    },
+    {
+      "id": "refs",
+      "title": "V. Отсылки"
+    },
+    {
+      "id": "cheats",
+      "title": "VI. Чит-коды: консоли, ПК, телефон"
+    }
+  ],
+  "checklists": {},
+  "entries": [
+    {
+      "id": "v-prologue-bridge",
+      "section": "missions",
+      "title": "Пролог: река под железнодорожным мостом",
+      "hint": "Миссия Prologue, по дороге к переезду. Съедь вправо с холма, по замёрзшей реке до моста, выйди из машины и смотри под ноги. Быстро: если надолго уйти с маршрута, миссия провалится.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "GamesRadar+",
+          "url": "https://www.gamesradar.com/gta-5-easter-eggs/"
+        },
+        {
+          "name": "Grand Theft Wiki",
+          "url": "https://www.grandtheftwiki.com/Secrets_in_GTA_V"
+        },
+        {
+          "name": "Mundobytes",
+          "url": "https://mundobytes.com/en/Easter-eggs-hidden-in-GTA-V/"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-predator-scope",
+      "section": "missions",
+      "title": "Миссия Predator: тепловой прицел",
+      "hint": "Играешь за Майкла, снайперская винтовка с тепловизором в вертолёте. Не торопись: проверь пятно справа внизу, в лесу. Видно всего несколько секунд.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "GamesRadar+",
+          "url": "https://www.gamesradar.com/gta-5-easter-eggs/"
+        },
+        {
+          "name": "Grand Theft Wiki",
+          "url": "https://www.grandtheftwiki.com/Secrets_in_GTA_V"
+        },
+        {
+          "name": "IGN",
+          "url": "https://www.ign.com/wikis/gta-5/Easter_Eggs"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-deep-inside-wall",
+      "section": "missions",
+      "title": "Гараж для машин Девина: дальняя стена",
+      "hint": "После того как сдашь машины Девину, осмотри заднюю стену гаража: там надпись краской, которую видно в ультрафиолете.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "Grand Theft Wiki",
+          "url": "https://www.grandtheftwiki.com/Secrets_in_GTA_V"
+        },
+        {
+          "name": "Mundobytes",
+          "url": "https://mundobytes.com/en/Easter-eggs-hidden-in-GTA-V/"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude",
+      "note": "В какой миссии это видно, источники расходятся: IGN называет Deep Inside, Grand Theft Wiki - I Fought the Law."
+    },
+    {
+      "id": "v-lamesa-cold",
+      "section": "ls",
+      "title": "Ла-Меса: холодильный склад",
+      "hint": "Район La Mesa, холодильный склад. Найди приоткрытую дверь и расстреляй коробки за ней.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "GamesRadar+",
+          "url": "https://www.gamesradar.com/gta-5-easter-eggs/"
+        },
+        {
+          "name": "Mundobytes",
+          "url": "https://mundobytes.com/en/Easter-eggs-hidden-in-GTA-V/"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-richman-party",
+      "section": "ls",
+      "title": "Ричман: особняк ночью",
+      "hint": "Район Richman, большой особняк на северо-западе города. Заходи через ворота ночью и обойди дом сзади.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "GamesRadar+",
+          "url": "https://www.gamesradar.com/gta-5-easter-eggs/"
+        },
+        {
+          "name": "gamepressure",
+          "url": "https://www.gamepressure.com/gtav/easter-eggs-map/zb5679"
+        },
+        {
+          "name": "IGN",
+          "url": "https://www.ign.com/wikis/gta-5/Easter_Eggs"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-vinewood-juice",
+      "section": "ls",
+      "title": "Вайнвуд-Хиллз: киоск с соком",
+      "hint": "Холмы Vinewood Hills, киоск с большим апельсином на крыше. Выстрели в апельсин или толкни его. Второй такой киоск: угол East Joshua Road и Senora Freeway.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "Grand Theft Wiki",
+          "url": "https://www.grandtheftwiki.com/Secrets_in_GTA_V"
+        },
+        {
+          "name": "Mundobytes",
+          "url": "https://mundobytes.com/en/Easter-eggs-hidden-in-GTA-V/"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-dial-up",
+      "section": "ls",
+      "title": "Телефон: номер 948-555-0100",
+      "hint": "Достань телефон, открой контакты и набери 948-555-0100. Послушай.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "Grand Theft Wiki",
+          "url": "https://www.grandtheftwiki.com/Secrets_in_GTA_V"
+        },
+        {
+          "name": "gamepressure",
+          "url": "https://www.gamepressure.com/gtav/easter-eggs-map/zb5679"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-vespucci-guard",
+      "section": "ls",
+      "title": "Веспуччи-Бич: южная вышка спасателей",
+      "hint": "Пляж Vespucci Beach, самый южный пост спасателей. Посмотри, кто там стоит.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "Grand Theft Wiki",
+          "url": "https://www.grandtheftwiki.com/Secrets_in_GTA_V"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-gordo-2300",
+      "section": "blaine",
+      "title": "Гора Гордо: вершина с 23:00 до полуночи",
+      "hint": "Mount Gordo, восточная вершина, севернее маяка. Будь там с 23:00 до 00:00 и смотри издалека: близко не подходи.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "GamesRadar+",
+          "url": "https://www.gamesradar.com/gta-5-easter-eggs/"
+        },
+        {
+          "name": "Grand Theft Wiki",
+          "url": "https://www.grandtheftwiki.com/Secrets_in_GTA_V"
+        },
+        {
+          "name": "IGN",
+          "url": "https://www.ign.com/wikis/gta-5/Easter_Eggs"
+        },
+        {
+          "name": "gamepressure",
+          "url": "https://www.gamepressure.com/gtav/easter-eggs-map/zb5679"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-chiliad-mural",
+      "section": "blaine",
+      "title": "Гора Чилиад: станция канатной дороги",
+      "hint": "Вершина Mount Chiliad, верхняя станция канатной дороги. Осмотри стены внутри, потом заднюю сторону смотровой площадки.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "GamesRadar+",
+          "url": "https://www.gamesradar.com/gta-5-easter-eggs/"
+        },
+        {
+          "name": "IGN",
+          "url": "https://www.ign.com/wikis/gta-5/Easter_Eggs"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-chiliad-0300",
+      "section": "blaine",
+      "title": "Гора Чилиад: смотровая в 3:00 (после 100%)",
+      "hint": "Нужно 100% прохождения. Смотровая площадка на вершине Mount Chiliad, 3:00 ночи, дождь или гроза. Погоду можно сменить читом. Смотри на юг.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "gamepressure",
+          "url": "https://www.gamepressure.com/gtav/easter-eggs-map/zb5679"
+        },
+        {
+          "name": "Grand Theft Wiki, UFOs",
+          "url": "https://www.grandtheftwiki.com/UFOs_in_GTA_V"
+        },
+        {
+          "name": "IGN, UFOs",
+          "url": "https://www.ign.com/wikis/gta-5/UFOs"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-zancudo-sky",
+      "section": "blaine",
+      "title": "Форт-Занкудо: небо над базой (после 100%)",
+      "hint": "Нужно 100% прохождения. Лети над базой Fort Zancudo на вертолёте, примерно на две трети предельной высоты или чуть выше. Ориентир в 3:00 ночи: зелёный луч на крыше бункера. Сохранись заранее.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "Grand Theft Wiki, UFOs",
+          "url": "https://www.grandtheftwiki.com/UFOs_in_GTA_V"
+        },
+        {
+          "name": "IGN, UFOs",
+          "url": "https://www.ign.com/wikis/gta-5/UFOs"
+        },
+        {
+          "name": "gamepressure",
+          "url": "https://www.gamepressure.com/gtav/easter-eggs-map/zb5679"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-hippy-sky",
+      "section": "blaine",
+      "title": "Лагерь хиппи у Сэнди-Шорс: небо (после 100%)",
+      "hint": "Нужно 100% прохождения. Лагерь хиппи с рисунками у Sandy Shores: поднимись над ним на вертолёте так высоко, как сможешь.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "Grand Theft Wiki, UFOs",
+          "url": "https://www.grandtheftwiki.com/UFOs_in_GTA_V"
+        },
+        {
+          "name": "IGN, UFOs",
+          "url": "https://www.ign.com/wikis/gta-5/UFOs"
+        },
+        {
+          "name": "gamepressure",
+          "url": "https://www.gamepressure.com/gtav/easter-eggs-map/zb5679"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-cliff-1900",
+      "section": "blaine",
+      "title": "Обрыв у аэродрома Сэнди-Шорс: 19:00-20:00",
+      "hint": "С 19:00 до 20:00 облети на вертолёте горы у аэродрома Sandy Shores. Нужно именно быть в воздухе: с земли событие не запустится.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "Grand Theft Wiki",
+          "url": "https://www.grandtheftwiki.com/Secrets_in_GTA_V"
+        },
+        {
+          "name": "gamepressure",
+          "url": "https://www.gamepressure.com/gtav/easter-eggs-map/zb5679"
+        },
+        {
+          "name": "IGN, References",
+          "url": "https://www.ign.com/wikis/gta-5/References_to_Movies,_TV,_Games_and_Pop_Culture"
+        },
+        {
+          "name": "Mundobytes",
+          "url": "https://mundobytes.com/en/Easter-eggs-hidden-in-GTA-V/"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude",
+      "note": "С земли: gamepressure и Grand Theft Wiki пишут, что не запускается."
+    },
+    {
+      "id": "v-case-25000",
+      "section": "blaine",
+      "title": "Заповедник Чилиад: разбитые машины у грунтовки",
+      "hint": "Chiliad Mountain State Wilderness, случайное событие северо-восточнее моста шоссе, в конце грунтовки. Осмотри машины и спустись вниз по склону. Перед этим сохранись.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "GamesRadar+",
+          "url": "https://www.gamesradar.com/gta-5-easter-eggs/"
+        },
+        {
+          "name": "Grand Theft Wiki",
+          "url": "https://www.grandtheftwiki.com/Secrets_in_GTA_V"
+        },
+        {
+          "name": "IGN, References",
+          "url": "https://www.ign.com/wikis/gta-5/References_to_Movies,_TV,_Games_and_Pop_Culture"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-eight-rocks",
+      "section": "blaine",
+      "title": "Сэнди-Шорс: надписи на камнях",
+      "hint": "Пустыня у Sandy Shores: ищи на камнях восьмёрки и стих из восьми строк.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "Grand Theft Wiki",
+          "url": "https://www.grandtheftwiki.com/Secrets_in_GTA_V"
+        },
+        {
+          "name": "gamepressure",
+          "url": "https://www.gamepressure.com/gtav/easter-eggs-map/zb5679"
+        },
+        {
+          "name": "IGN",
+          "url": "https://www.ign.com/wikis/gta-5/Easter_Eggs"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-cell-9a",
+      "section": "blaine",
+      "title": "След восьмёрок: тюремная камера",
+      "hint": "Надписи с восьмёркой разбросаны по карте, цепочка ведёт в тюрьму, камера 9A. Посмотри на стены.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "Mundobytes",
+          "url": "https://mundobytes.com/en/Easter-eggs-hidden-in-GTA-V/"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude",
+      "note": "Цепочку через тюрьму упоминает и IGN, но камеру называет только Mundobytes."
+    },
+    {
+      "id": "v-alamo-house",
+      "section": "blaine",
+      "title": "Аламо-Си, северный берег: ветхий дом",
+      "hint": "Северный берег Alamo Sea, севернее самого западного причала. Дом, у которого женщина сидит, а мужчина рядом. На радаре он отмечен как друг. Подойди.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "Grand Theft Wiki",
+          "url": "https://www.grandtheftwiki.com/Secrets_in_GTA_V"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-golden-peyote",
+      "section": "blaine",
+      "title": "Каньон Рэтон и Аламо-Си: золотой пейот",
+      "hint": "Нужны 100%, все 27 пейотов и миссия The Last One, где того, за кем гонишься, нельзя убивать. Потом с 5:00 до 8:30, в туман или снег, ищи у Raton Canyon и Alamo Sea. Точка своя на каждый день недели, собирай по порядку с воскресенья.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "IGN, Golden Peyote",
+          "url": "https://www.ign.com/wikis/gta-5/Sasquatch_Easter_Egg"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude",
+      "note": "Условия у IGN названы приблизительными. Карты точек по дням есть на странице."
+    },
+    {
+      "id": "v-sea-paleto",
+      "section": "sea",
+      "title": "Дно к северо-востоку от Палето-Бэй",
+      "hint": "Pacific Ocean, северо-восточнее Paleto Bay, дно. Нужна субмарина. 100% не требуется.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "Grand Theft Wiki",
+          "url": "https://www.grandtheftwiki.com/Secrets_in_GTA_V"
+        },
+        {
+          "name": "Grand Theft Wiki, UFOs",
+          "url": "https://www.grandtheftwiki.com/UFOs_in_GTA_V"
+        },
+        {
+          "name": "GamesRadar+",
+          "url": "https://www.gamesradar.com/gta-5-easter-eggs/"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-sea-jet",
+      "section": "sea",
+      "title": "Дно у полуострова Палето-Форест",
+      "hint": "Северо-восточнее полуострова Paleto Forest, недалеко от точки прыжков с парашютом. Нужна субмарина.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "Grand Theft Wiki",
+          "url": "https://www.grandtheftwiki.com/Secrets_in_GTA_V"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude",
+      "note": "gamepressure тоже упоминает это место, но без координат."
+    },
+    {
+      "id": "v-sea-hatch",
+      "section": "sea",
+      "title": "Дно у хребта Сан-Шански",
+      "hint": "Дальний восток карты, море у San Chianski Mountain Range. Плыви с аквалангом или на субмарине и смотри издалека: подойдёшь вплотную - погибнешь.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "Grand Theft Wiki",
+          "url": "https://www.grandtheftwiki.com/Secrets_in_GTA_V"
+        },
+        {
+          "name": "IGN, References",
+          "url": "https://www.ign.com/wikis/gta-5/References_to_Movies,_TV,_Games_and_Pop_Culture"
+        },
+        {
+          "name": "gamepressure",
+          "url": "https://www.gamepressure.com/gtav/easter-eggs-map/zb5679"
+        },
+        {
+          "name": "Mundobytes",
+          "url": "https://mundobytes.com/en/Easter-eggs-hidden-in-GTA-V/"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-sea-tank",
+      "section": "sea",
+      "title": "Дно у Humane Labs",
+      "hint": "Берег у Humane Labs & Research, среди обломков под водой. Нужен акваланг.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "Grand Theft Wiki",
+          "url": "https://www.grandtheftwiki.com/Secrets_in_GTA_V"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-sea-bones",
+      "section": "sea",
+      "title": "Дно у Чумаша",
+      "hint": "Западный берег, южнее Chumash. Нырни и ищи на дне.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "IGN",
+          "url": "https://www.ign.com/wikis/gta-5/Easter_Eggs"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude",
+      "note": "GamesRadar помещает похожую находку у восточного края карты."
+    },
+    {
+      "id": "v-michael-niko",
+      "section": "refs",
+      "title": "Дом Майкла: страница Нико Беллика из GTA IV",
+      "hint": "Дом Майкла, ноутбук Джимми на обеденном столе. Сядет за него не всегда, загляни несколько раз.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "Grand Theft Wiki",
+          "url": "https://www.grandtheftwiki.com/Secrets_in_GTA_V"
+        },
+        {
+          "name": "IGN, Cameos",
+          "url": "https://www.ign.com/wikis/gta-5/Cameos"
+        },
+        {
+          "name": "Sportskeeda",
+          "url": "https://www.sportskeeda.com/gta/10-easter-eggs-gta-5-story-mode-ufos-max-payne-3"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude",
+      "kind": "poi"
+    },
+    {
+      "id": "v-yellow-jack",
+      "section": "refs",
+      "title": "Бар Yellow Jack Inn: купюры с обложки San Andreas",
+      "hint": "Бар у Sandy Shores, где играют в дартс. Купюры на стене за стойкой.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "Grand Theft Wiki",
+          "url": "https://www.grandtheftwiki.com/Secrets_in_GTA_V"
+        },
+        {
+          "name": "IGN, References",
+          "url": "https://www.ign.com/wikis/gta-5/References_to_Movies,_TV,_Games_and_Pop_Culture"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude",
+      "kind": "poi"
+    },
+    {
+      "id": "v-welcome-back",
+      "section": "refs",
+      "title": "Чемберлен-Хиллз: граффити для игроков San Andreas",
+      "hint": "Chamberlain Hills, недалеко от дома Франклина. Большое граффити Welcome Back на стене дома.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "Grand Theft Wiki",
+          "url": "https://www.grandtheftwiki.com/Secrets_in_GTA_V"
+        },
+        {
+          "name": "gamepressure",
+          "url": "https://www.gamepressure.com/gtav/easter-eggs-map/zb5679"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude",
+      "kind": "poi"
+    },
+    {
+      "id": "v-grove-bmx",
+      "section": "refs",
+      "title": "Гроув-стрит: троица на BMX из San Andreas",
+      "hint": "Миссия Hood Safari. На последнем повороте перед Grove Street смотри на велосипедистов навстречу. Держись маршрута.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "Grand Theft Wiki",
+          "url": "https://www.grandtheftwiki.com/Secrets_in_GTA_V"
+        },
+        {
+          "name": "gamepressure",
+          "url": "https://www.gamepressure.com/gtav/easter-eggs-map/zb5679"
+        },
+        {
+          "name": "Sportskeeda",
+          "url": "https://www.sportskeeda.com/gta/10-easter-eggs-gta-5-story-mode-ufos-max-payne-3"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude",
+      "kind": "poi"
+    },
+    {
+      "id": "v-better-cj",
+      "section": "refs",
+      "title": "Миссия Derailed: задание про CJ из San Andreas",
+      "hint": "Миссия Derailed. После прохождения открой список дополнительных условий: там есть Better than CJ.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "Grand Theft Wiki",
+          "url": "https://www.grandtheftwiki.com/Secrets_in_GTA_V"
+        },
+        {
+          "name": "IGN, References",
+          "url": "https://www.ign.com/wikis/gta-5/References_to_Movies,_TV,_Games_and_Pop_Culture"
+        },
+        {
+          "name": "gamepressure",
+          "url": "https://www.gamepressure.com/gtav/easter-eggs-map/zb5679"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude",
+      "kind": "poi"
+    },
+    {
+      "id": "v-lester-cj",
+      "section": "refs",
+      "title": "Дом Лестера: книга с CJ на обложке",
+      "hint": "Дом Лестера, книжная полка. Книга Surveillance.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "IGN, Cameos",
+          "url": "https://www.ign.com/wikis/gta-5/Cameos"
+        },
+        {
+          "name": "Sportskeeda",
+          "url": "https://www.sportskeeda.com/gta/10-easter-eggs-gta-5-story-mode-ufos-max-payne-3"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude",
+      "kind": "poi"
+    },
+    {
+      "id": "v-oh-records",
+      "section": "refs",
+      "title": "Дом Франклина: пластинки OG Loc и Madd Dogg из San Andreas",
+      "hint": "Дом в Vinewood Hills, 3671 Whispymound Drive. Золотые пластинки на стене и диск на диджейском столе.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "Grand Theft Wiki",
+          "url": "https://www.grandtheftwiki.com/Secrets_in_GTA_V"
+        },
+        {
+          "name": "IGN, References",
+          "url": "https://www.ign.com/wikis/gta-5/References_to_Movies,_TV,_Games_and_Pop_Culture"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude",
+      "kind": "poi"
+    },
+    {
+      "id": "v-donald-love",
+      "section": "refs",
+      "title": "Дом Франклина: книга с Дональдом Лавом из GTA III",
+      "hint": "3671 Whispymound Drive, стеллаж с магнитолой, вторая ячейка снизу.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "Grand Theft Wiki",
+          "url": "https://www.grandtheftwiki.com/Secrets_in_GTA_V"
+        },
+        {
+          "name": "Mundobytes",
+          "url": "https://mundobytes.com/en/Easter-eggs-hidden-in-GTA-V/"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude",
+      "kind": "poi"
+    },
+    {
+      "id": "v-red-dead-book",
+      "section": "refs",
+      "title": "Дом Франклина: книга Red Dead Дж. Марстона",
+      "hint": "3671 Whispymound Drive, книжная полка в гостиной. Синяя книга.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "GamesRadar+",
+          "url": "https://www.gamesradar.com/gta-5-easter-eggs/"
+        },
+        {
+          "name": "IGN, References",
+          "url": "https://www.ign.com/wikis/gta-5/References_to_Movies,_TV,_Games_and_Pop_Culture"
+        },
+        {
+          "name": "Grand Theft Wiki",
+          "url": "https://www.grandtheftwiki.com/Secrets_in_GTA_V"
+        },
+        {
+          "name": "gamepressure",
+          "url": "https://www.gamepressure.com/gtav/easter-eggs-map/zb5679"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude",
+      "kind": "poi"
+    },
+    {
+      "id": "v-marston-wall",
+      "section": "refs",
+      "title": "Граффити под шоссе: Джон Марстон на коне",
+      "hint": "Стены под эстакадой на границе Strawberry и Pillbox Hill. Ищи силуэт всадника ночью под луной.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "Grand Theft Wiki",
+          "url": "https://www.grandtheftwiki.com/Secrets_in_GTA_V"
+        },
+        {
+          "name": "Mundobytes",
+          "url": "https://mundobytes.com/en/Easter-eggs-hidden-in-GTA-V/"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude",
+      "kind": "poi",
+      "note": "Grand Theft Wiki пишет Strawberry, Mundobytes - Pillbox Hill: районы соседние."
+    },
+    {
+      "id": "v-rdr-streets",
+      "section": "refs",
+      "title": "Сэнди-Шорс: улицы из Red Dead Redemption",
+      "hint": "Sandy Shores, таблички Cholla Springs Avenue и Armadillo Avenue.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "Grand Theft Wiki",
+          "url": "https://www.grandtheftwiki.com/Secrets_in_GTA_V"
+        },
+        {
+          "name": "IGN, References",
+          "url": "https://www.ign.com/wikis/gta-5/References_to_Movies,_TV,_Games_and_Pop_Culture"
+        },
+        {
+          "name": "gamepressure",
+          "url": "https://www.gamepressure.com/gtav/easter-eggs-map/zb5679"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude",
+      "kind": "poi"
+    },
+    {
+      "id": "v-octopus",
+      "section": "refs",
+      "title": "Остров Элизиан: корабль-брат Platypus из GTA IV",
+      "hint": "Elysian Island, складской район, причал. Название на борту: Octopus.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "IGN, References",
+          "url": "https://www.ign.com/wikis/gta-5/References_to_Movies,_TV,_Games_and_Pop_Culture"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude",
+      "kind": "poi"
+    },
+    {
+      "id": "v-liberty-gps",
+      "section": "refs",
+      "title": "Катер Speeder: карта Либерти-Сити",
+      "hint": "Сядь в катер Speeder и посмотри на экран навигатора.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "Grand Theft Wiki",
+          "url": "https://www.grandtheftwiki.com/Secrets_in_GTA_V"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude",
+      "kind": "poi"
+    },
+    {
+      "id": "v-gta1-graffiti",
+      "section": "refs",
+      "title": "Low Power Street: логотип в стиле GTA 1",
+      "hint": "Low Power Street, стена рядом с тоннелем.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "Grand Theft Wiki",
+          "url": "https://www.grandtheftwiki.com/Secrets_in_GTA_V"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude",
+      "kind": "poi"
+    },
+    {
+      "id": "v-vc-towels",
+      "section": "refs",
+      "title": "Веспуччи-Бич: полотенца I love VC",
+      "hint": "Пляж Vespucci Beach, полотенца у воды.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "Grand Theft Wiki",
+          "url": "https://www.grandtheftwiki.com/Secrets_in_GTA_V"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude",
+      "kind": "poi"
+    },
+    {
+      "id": "v-manhunt-mask",
+      "section": "refs",
+      "title": "Магазин масок: свинья из Manhunt",
+      "hint": "Vespucci Movie Masks на Vespucci Beach. Посмотри маски на продажу.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "Grand Theft Wiki",
+          "url": "https://www.grandtheftwiki.com/Secrets_in_GTA_V"
+        },
+        {
+          "name": "IGN, References",
+          "url": "https://www.ign.com/wikis/gta-5/References_to_Movies,_TV,_Games_and_Pop_Culture"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude",
+      "kind": "poi"
+    },
+    {
+      "id": "v-max-payne-shirt",
+      "section": "refs",
+      "title": "Suburban: рубашка Макса Пэйна",
+      "hint": "Магазин Suburban, стойка с рубашками. Гавайская рубашка с попугаями, на Майкла.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "Grand Theft Wiki",
+          "url": "https://www.grandtheftwiki.com/Secrets_in_GTA_V"
+        },
+        {
+          "name": "IGN, References",
+          "url": "https://www.ign.com/wikis/gta-5/References_to_Movies,_TV,_Games_and_Pop_Culture"
+        },
+        {
+          "name": "gamepressure",
+          "url": "https://www.gamepressure.com/gtav/easter-eggs-map/zb5679"
+        },
+        {
+          "name": "Mundobytes",
+          "url": "https://mundobytes.com/en/Easter-eggs-hidden-in-GTA-V/"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude",
+      "kind": "poi"
+    },
+    {
+      "id": "v-bully-hopkins",
+      "section": "refs",
+      "title": "Vanilla Unicorn: свитер Хопкинса из Bully",
+      "hint": "Клуб Vanilla Unicorn. Среди посетителей иногда попадается человек в фиолетовом свитере с фамилией на спине.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "Grand Theft Wiki",
+          "url": "https://www.grandtheftwiki.com/Secrets_in_GTA_V"
+        },
+        {
+          "name": "Mundobytes",
+          "url": "https://mundobytes.com/en/Easter-eggs-hidden-in-GTA-V/"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude",
+      "kind": "poi"
+    },
+    {
+      "id": "v-bttf-121",
+      "section": "refs",
+      "title": "Электрощитки: 1.21 GW из «Назад в будущее»",
+      "hint": "Щиток у спутниковой вышки в Sandy Shores, оранжевая наклейка. Такие есть и на других подстанциях.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "GamesRadar+",
+          "url": "https://www.gamesradar.com/gta-5-easter-eggs/"
+        },
+        {
+          "name": "Grand Theft Wiki",
+          "url": "https://www.grandtheftwiki.com/Secrets_in_GTA_V"
+        },
+        {
+          "name": "gamepressure",
+          "url": "https://www.gamepressure.com/gtav/easter-eggs-map/zb5679"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude",
+      "kind": "poi"
+    },
+    {
+      "id": "v-halo-walk",
+      "section": "refs",
+      "title": "Аллея славы: Мастер Чиф из Halo",
+      "hint": "Vinewood, улица у китайского театра. Уличные артисты в зелёной броне.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "GamesRadar+",
+          "url": "https://www.gamesradar.com/gta-5-easter-eggs/"
+        },
+        {
+          "name": "IGN, References",
+          "url": "https://www.ign.com/wikis/gta-5/References_to_Movies,_TV,_Games_and_Pop_Culture"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude",
+      "kind": "poi"
+    },
+    {
+      "id": "v-drive-jacket",
+      "section": "refs",
+      "title": "Магазин в Грейпсиде: куртка из «Драйва»",
+      "hint": "Discount Store в Grapeseed, куртки в левом дальнем углу. Белая куртка с крабом на спине.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "IGN, References",
+          "url": "https://www.ign.com/wikis/gta-5/References_to_Movies,_TV,_Games_and_Pop_Culture"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude",
+      "kind": "poi",
+      "note": "Куртку упоминают и Grand Theft Wiki, и Mundobytes, но магазин описывают иначе: рядом с домом Тревора."
+    },
+    {
+      "id": "v-jb700",
+      "section": "refs",
+      "title": "Legendary Motorsport: машина Джеймса Бонда",
+      "hint": "После миссии Deep Inside зайди с телефона на сайт Legendary Motorsport. Модель JB 700.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "GamesRadar+",
+          "url": "https://www.gamesradar.com/gta-5-easter-eggs/"
+        },
+        {
+          "name": "IGN, References",
+          "url": "https://www.ign.com/wikis/gta-5/References_to_Movies,_TV,_Games_and_Pop_Culture"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude",
+      "kind": "poi"
+    },
+    {
+      "id": "v-fujiwara",
+      "section": "refs",
+      "title": "Los Santos Customs: диски из Initial D",
+      "hint": "Мастерская, колёса, раздел Tuner. Диски Fujiwara.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "Grand Theft Wiki",
+          "url": "https://www.grandtheftwiki.com/Secrets_in_GTA_V"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude",
+      "kind": "poi"
+    },
+    {
+      "id": "v-claptrap",
+      "section": "refs",
+      "title": "Палето-Бэй: Клэптрэп из Borderlands",
+      "hint": "Paleto Bay, свалка у стройплощадки. Раскрашенная машина, похожая на робота.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "Grand Theft Wiki",
+          "url": "https://www.grandtheftwiki.com/Secrets_in_GTA_V"
+        },
+        {
+          "name": "IGN, References",
+          "url": "https://www.ign.com/wikis/gta-5/References_to_Movies,_TV,_Games_and_Pop_Culture"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude",
+      "kind": "poi"
+    },
+    {
+      "id": "v-beam-me",
+      "section": "refs",
+      "title": "Скейт-парк Сэнди-Шорс: фраза из Star Trek",
+      "hint": "Скейт-парк в Sandy Shores, надпись на рампе.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "IGN, References",
+          "url": "https://www.ign.com/wikis/gta-5/References_to_Movies,_TV,_Games_and_Pop_Culture"
+        },
+        {
+          "name": "gamepressure",
+          "url": "https://www.gamepressure.com/gtav/easter-eggs-map/zb5679"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude",
+      "kind": "poi"
+    },
+    {
+      "id": "v-bishops",
+      "section": "refs",
+      "title": "Bishop's WTF: музей с отсылкой к Ripley's и «Чужим»",
+      "hint": "Vinewood, музей Bishop's WTF. Посмотри на фасад.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "IGN, References",
+          "url": "https://www.ign.com/wikis/gta-5/References_to_Movies,_TV,_Games_and_Pop_Culture"
+        },
+        {
+          "name": "Grand Theft Wiki",
+          "url": "https://www.grandtheftwiki.com/Secrets_in_GTA_V"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude",
+      "kind": "poi"
+    },
+    {
+      "id": "v-car-tune",
+      "section": "refs",
+      "title": "Car Tune Network: намёк на Cartoon Network",
+      "hint": "Автомастерская рядом с клубом Vanilla Unicorn. Вывеска.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "Grand Theft Wiki",
+          "url": "https://www.grandtheftwiki.com/Secrets_in_GTA_V"
+        },
+        {
+          "name": "gamepressure",
+          "url": "https://www.gamepressure.com/gtav/easter-eggs-map/zb5679"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude",
+      "kind": "poi"
+    },
+    {
+      "id": "v-nyan",
+      "section": "refs",
+      "title": "Чемберлен-Хиллз: граффити Nyan Cat",
+      "hint": "Переулок в районе Strawberry и Chamberlain Hills, недалеко от граффити Welcome Back.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "Grand Theft Wiki",
+          "url": "https://www.grandtheftwiki.com/Secrets_in_GTA_V"
+        },
+        {
+          "name": "gamepressure",
+          "url": "https://www.gamepressure.com/gtav/easter-eggs-map/zb5679"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude",
+      "kind": "poi"
+    },
+    {
+      "id": "v-jackie-brown",
+      "section": "refs",
+      "title": "Квартира Флойда: «Джеки Браун» Тарантино",
+      "hint": "Квартира у Vespucci Beach, второй этаж. Осмотри кухню, особенно снимки на колонне.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "Grand Theft Wiki",
+          "url": "https://www.grandtheftwiki.com/Secrets_in_GTA_V"
+        },
+        {
+          "name": "IGN, References",
+          "url": "https://www.ign.com/wikis/gta-5/References_to_Movies,_TV,_Games_and_Pop_Culture"
+        },
+        {
+          "name": "gamepressure",
+          "url": "https://www.gamepressure.com/gtav/easter-eggs-map/zb5679"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude",
+      "kind": "poi"
+    },
+    {
+      "id": "v-lester-figures",
+      "section": "refs",
+      "title": "Дом Лестера: фигурки Halo и DC",
+      "hint": "Спальня Лестера, полка справа от выхода.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "Grand Theft Wiki",
+          "url": "https://www.grandtheftwiki.com/Secrets_in_GTA_V"
+        },
+        {
+          "name": "gamepressure",
+          "url": "https://www.gamepressure.com/gtav/easter-eggs-map/zb5679"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude",
+      "kind": "poi"
+    },
+    {
+      "id": "v-bugs-death",
+      "section": "refs",
+      "title": "Фургон дезинсекторов: «Приключения Флика»",
+      "hint": "Ограбление ювелирного, тихий вариант. Прочти надпись на борту фургона.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "IGN, References",
+          "url": "https://www.ign.com/wikis/gta-5/References_to_Movies,_TV,_Games_and_Pop_Culture"
+        },
+        {
+          "name": "gamepressure",
+          "url": "https://www.gamepressure.com/gtav/easter-eggs-map/zb5679"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude",
+      "kind": "poi"
+    },
+    {
+      "id": "v-crash-tour",
+      "section": "refs",
+      "title": "Автобусный тур: «Инопланетное вторжение: Битва за Лос-Анджелес»",
+      "hint": "Vinewood Tour, экскурсионный автобус. Слушай экскурсовода у мэрии, ближе к концу маршрута.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "Grand Theft Wiki",
+          "url": "https://www.grandtheftwiki.com/Secrets_in_GTA_V"
+        },
+        {
+          "name": "IGN, References",
+          "url": "https://www.ign.com/wikis/gta-5/References_to_Movies,_TV,_Games_and_Pop_Culture"
+        },
+        {
+          "name": "gamepressure",
+          "url": "https://www.gamepressure.com/gtav/easter-eggs-map/zb5679"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude",
+      "kind": "poi"
+    },
+    {
+      "id": "v-cheat-how",
+      "section": "cheats",
+      "title": "Как вводить коды",
+      "hint": "Только в сюжетном режиме, не на паузе. Консоли: набери кнопки подряд и быстро, телефон убери. ПК: клавиша ~, слово, Enter. Любая платформа: телефон, контакты, набор номера. Трофеи отключаются до перезагрузки сохранения, так что сохранись заранее.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "IGN, Cheats",
+          "url": "https://www.ign.com/wikis/gta-5/All_GTA_5_Cheat_Codes_and_Secrets_For_PC_and_Console"
+        },
+        {
+          "name": "PC Gamer",
+          "url": "https://www.pcgamer.com/gta-5-cheats/"
+        },
+        {
+          "name": "GamesRadar+, Cheats",
+          "url": "https://www.gamesradar.com/gta-5-cheats/"
+        },
+        {
+          "name": "Grand Theft Wiki, Cheats",
+          "url": "https://www.grandtheftwiki.com/Cheats_in_GTA_V"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-cheat-no-money",
+      "section": "cheats",
+      "title": "Чит на деньги",
+      "hint": "Его нет: ни IGN, ни GamesRadar, ни PC Gamer такого кода не знают. Видео с кодом на деньги не верь.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "IGN, Cheats",
+          "url": "https://www.ign.com/wikis/gta-5/All_GTA_5_Cheat_Codes_and_Secrets_For_PC_and_Console"
+        },
+        {
+          "name": "GamesRadar+, Cheats",
+          "url": "https://www.gamesradar.com/gta-5-cheats/"
+        },
+        {
+          "name": "PC Gamer",
+          "url": "https://www.pcgamer.com/gta-5-cheats/"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-cheat-turtle",
+      "section": "cheats",
+      "title": "Здоровье и броня на максимум",
+      "hint": "PS: Круг L1 Треугольник R2 Крест Квадрат Круг → Квадрат L1 L1 L1. Xbox: B LB Y RT A X B → X LB LB LB. ПК: TURTLE. Телефон: 1-999-887-853.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "IGN, Cheats",
+          "url": "https://www.ign.com/wikis/gta-5/All_GTA_5_Cheat_Codes_and_Secrets_For_PC_and_Console"
+        },
+        {
+          "name": "PC Gamer",
+          "url": "https://www.pcgamer.com/gta-5-cheats/"
+        },
+        {
+          "name": "GamesRadar+, Cheats",
+          "url": "https://www.gamesradar.com/gta-5-cheats/"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-cheat-toolup",
+      "section": "cheats",
+      "title": "Оружие и патроны",
+      "hint": "PS: Треугольник R2 ← L1 Крест → Треугольник ↓ Квадрат L1 L1 L1. Xbox: Y RT ← LB A → Y ↓ X LB LB LB. ПК: TOOLUP. Телефон: 1-999-866-587.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "IGN, Cheats",
+          "url": "https://www.ign.com/wikis/gta-5/All_GTA_5_Cheat_Codes_and_Secrets_For_PC_and_Console"
+        },
+        {
+          "name": "PC Gamer",
+          "url": "https://www.pcgamer.com/gta-5-cheats/"
+        },
+        {
+          "name": "GamesRadar+, Cheats",
+          "url": "https://www.gamesradar.com/gta-5-cheats/"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-cheat-painkiller",
+      "section": "cheats",
+      "title": "Неуязвимость на 5 минут",
+      "hint": "PS: → Крест → ← → R1 → ← Крест Треугольник. Xbox: → A → ← → RB → ← A Y. ПК: PAINKILLER. Телефон: 1-999-7246-545-537.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "IGN, Cheats",
+          "url": "https://www.ign.com/wikis/gta-5/All_GTA_5_Cheat_Codes_and_Secrets_For_PC_and_Console"
+        },
+        {
+          "name": "PC Gamer",
+          "url": "https://www.pcgamer.com/gta-5-cheats/"
+        },
+        {
+          "name": "GamesRadar+, Cheats",
+          "url": "https://www.gamesradar.com/gta-5-cheats/"
+        },
+        {
+          "name": "Grand Theft Wiki, Cheats",
+          "url": "https://www.grandtheftwiki.com/Cheats_in_GTA_V"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-cheat-powerup",
+      "section": "cheats",
+      "title": "Восстановить спецспособность",
+      "hint": "PS: Крест Крест Квадрат R1 L1 Крест → ← Крест. Xbox: A A X RB LB A → ← A. ПК: POWERUP. Телефон: 1-999-769-3787.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "IGN, Cheats",
+          "url": "https://www.ign.com/wikis/gta-5/All_GTA_5_Cheat_Codes_and_Secrets_For_PC_and_Console"
+        },
+        {
+          "name": "PC Gamer",
+          "url": "https://www.pcgamer.com/gta-5-cheats/"
+        },
+        {
+          "name": "GamesRadar+, Cheats",
+          "url": "https://www.gamesradar.com/gta-5-cheats/"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-cheat-lawyerup",
+      "section": "cheats",
+      "title": "Розыск: минус звезда",
+      "hint": "PS: R1 R1 Круг R2 → ← → ← → ←. Xbox: RB RB B RT → ← → ← → ←. ПК: LAWYERUP. Телефон: 1-999-5299-3787.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "IGN, Cheats",
+          "url": "https://www.ign.com/wikis/gta-5/All_GTA_5_Cheat_Codes_and_Secrets_For_PC_and_Console"
+        },
+        {
+          "name": "PC Gamer",
+          "url": "https://www.pcgamer.com/gta-5-cheats/"
+        },
+        {
+          "name": "GamesRadar+, Cheats",
+          "url": "https://www.gamesradar.com/gta-5-cheats/"
+        },
+        {
+          "name": "Grand Theft Wiki, Cheats",
+          "url": "https://www.grandtheftwiki.com/Cheats_in_GTA_V"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-cheat-fugitive",
+      "section": "cheats",
+      "title": "Розыск: плюс звезда",
+      "hint": "PS: R1 R1 Круг R2 ← → ← → ← →. Xbox: RB RB B RT ← → ← → ← →. ПК: FUGITIVE. Телефон: 1-999-3844-8483.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "IGN, Cheats",
+          "url": "https://www.ign.com/wikis/gta-5/All_GTA_5_Cheat_Codes_and_Secrets_For_PC_and_Console"
+        },
+        {
+          "name": "PC Gamer",
+          "url": "https://www.pcgamer.com/gta-5-cheats/"
+        },
+        {
+          "name": "GamesRadar+, Cheats",
+          "url": "https://www.gamesradar.com/gta-5-cheats/"
+        },
+        {
+          "name": "Grand Theft Wiki, Cheats",
+          "url": "https://www.grandtheftwiki.com/Cheats_in_GTA_V"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-cheat-skydive",
+      "section": "cheats",
+      "title": "Парашют",
+      "hint": "PS: ← → L1 L2 R1 R2 R2 ← ← → L1. Xbox: ← → LB LT RB RT RT ← ← → LB. ПК: SKYDIVE. Телефон: 1-999-759-3483.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "IGN, Cheats",
+          "url": "https://www.ign.com/wikis/gta-5/All_GTA_5_Cheat_Codes_and_Secrets_For_PC_and_Console"
+        },
+        {
+          "name": "PC Gamer",
+          "url": "https://www.pcgamer.com/gta-5-cheats/"
+        },
+        {
+          "name": "GamesRadar+, Cheats",
+          "url": "https://www.gamesradar.com/gta-5-cheats/"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-cheat-hoptoit",
+      "section": "cheats",
+      "title": "Суперпрыжок",
+      "hint": "PS: ← ← Треугольник Треугольник → → ← → Квадрат R1 R2. Xbox: ← ← Y Y → → ← → X RB RT. ПК: HOPTOIT. Телефон: 1-999-467-8648.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "IGN, Cheats",
+          "url": "https://www.ign.com/wikis/gta-5/All_GTA_5_Cheat_Codes_and_Secrets_For_PC_and_Console"
+        },
+        {
+          "name": "PC Gamer",
+          "url": "https://www.pcgamer.com/gta-5-cheats/"
+        },
+        {
+          "name": "GamesRadar+, Cheats",
+          "url": "https://www.gamesradar.com/gta-5-cheats/"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-cheat-catchme",
+      "section": "cheats",
+      "title": "Быстрый бег",
+      "hint": "PS: Треугольник ← → → L2 L1 Квадрат. Xbox: Y ← → → LT LB X. ПК: CATCHME. Телефон: 1-999-2288-463.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "IGN, Cheats",
+          "url": "https://www.ign.com/wikis/gta-5/All_GTA_5_Cheat_Codes_and_Secrets_For_PC_and_Console"
+        },
+        {
+          "name": "PC Gamer",
+          "url": "https://www.pcgamer.com/gta-5-cheats/"
+        },
+        {
+          "name": "GamesRadar+, Cheats",
+          "url": "https://www.gamesradar.com/gta-5-cheats/"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-cheat-gotgills",
+      "section": "cheats",
+      "title": "Быстрое плавание",
+      "hint": "PS: ← ← L1 → → R2 ← L2 →. Xbox: ← ← LB → → RT ← LT →. ПК: GOTGILLS. Телефон: 1-999-4684-4557.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "IGN, Cheats",
+          "url": "https://www.ign.com/wikis/gta-5/All_GTA_5_Cheat_Codes_and_Secrets_For_PC_and_Console"
+        },
+        {
+          "name": "PC Gamer",
+          "url": "https://www.pcgamer.com/gta-5-cheats/"
+        },
+        {
+          "name": "GamesRadar+, Cheats",
+          "url": "https://www.gamesradar.com/gta-5-cheats/"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-cheat-highex",
+      "section": "cheats",
+      "title": "Взрывные патроны",
+      "hint": "PS: → Квадрат Крест ← R1 R2 ← → → L1 L1 L1. Xbox: → X A ← RB RT ← → → LB LB LB. ПК: HIGHEX. Телефон: 1-999-444-439.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "IGN, Cheats",
+          "url": "https://www.ign.com/wikis/gta-5/All_GTA_5_Cheat_Codes_and_Secrets_For_PC_and_Console"
+        },
+        {
+          "name": "PC Gamer",
+          "url": "https://www.pcgamer.com/gta-5-cheats/"
+        },
+        {
+          "name": "GamesRadar+, Cheats",
+          "url": "https://www.gamesradar.com/gta-5-cheats/"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-cheat-incendiary",
+      "section": "cheats",
+      "title": "Огненные патроны",
+      "hint": "PS: L1 R1 Квадрат R1 ← R2 R1 ← Квадрат → L1 L1. Xbox: LB RB X RB ← RT RB ← X → LB LB. ПК: INCENDIARY. Телефон: 1-999-462-363-4279.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "IGN, Cheats",
+          "url": "https://www.ign.com/wikis/gta-5/All_GTA_5_Cheat_Codes_and_Secrets_For_PC_and_Console"
+        },
+        {
+          "name": "PC Gamer",
+          "url": "https://www.pcgamer.com/gta-5-cheats/"
+        },
+        {
+          "name": "GamesRadar+, Cheats",
+          "url": "https://www.gamesradar.com/gta-5-cheats/"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-cheat-hothands",
+      "section": "cheats",
+      "title": "Взрывные удары",
+      "hint": "PS: → ← Крест Треугольник R1 Круг Круг Круг L2. Xbox: → ← A Y RB B B B LT. ПК: HOTHANDS. Телефон: 1-999-4684-2637.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "IGN, Cheats",
+          "url": "https://www.ign.com/wikis/gta-5/All_GTA_5_Cheat_Codes_and_Secrets_For_PC_and_Console"
+        },
+        {
+          "name": "PC Gamer",
+          "url": "https://www.pcgamer.com/gta-5-cheats/"
+        },
+        {
+          "name": "GamesRadar+, Cheats",
+          "url": "https://www.gamesradar.com/gta-5-cheats/"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-cheat-deadeye",
+      "section": "cheats",
+      "title": "Замедление при прицеливании",
+      "hint": "PS: Квадрат L2 R1 Треугольник ← Квадрат L2 → Крест. Xbox: X LT RB Y ← X LT → A. ПК: DEADEYE. Телефон: 1-999-3323-393.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "IGN, Cheats",
+          "url": "https://www.ign.com/wikis/gta-5/All_GTA_5_Cheat_Codes_and_Secrets_For_PC_and_Console"
+        },
+        {
+          "name": "PC Gamer",
+          "url": "https://www.pcgamer.com/gta-5-cheats/"
+        },
+        {
+          "name": "GamesRadar+, Cheats",
+          "url": "https://www.gamesradar.com/gta-5-cheats/"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-cheat-slowmo",
+      "section": "cheats",
+      "title": "Замедление времени (до 3 раз)",
+      "hint": "PS: Треугольник ← → → Квадрат R2 R1. Xbox: Y ← → → X RT RB. ПК: SLOWMO. Телефон: 1-999-756-966.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "IGN, Cheats",
+          "url": "https://www.ign.com/wikis/gta-5/All_GTA_5_Cheat_Codes_and_Secrets_For_PC_and_Console"
+        },
+        {
+          "name": "PC Gamer",
+          "url": "https://www.pcgamer.com/gta-5-cheats/"
+        },
+        {
+          "name": "GamesRadar+, Cheats",
+          "url": "https://www.gamesradar.com/gta-5-cheats/"
+        },
+        {
+          "name": "Grand Theft Wiki, Cheats",
+          "url": "https://www.grandtheftwiki.com/Cheats_in_GTA_V"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-cheat-floater",
+      "section": "cheats",
+      "title": "Лунная гравитация",
+      "hint": "PS: ← ← L1 R1 L1 → ← L1 ←. Xbox: ← ← LB RB LB → ← LB ←. ПК: FLOATER. Телефон: 1-999-356-2837.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "IGN, Cheats",
+          "url": "https://www.ign.com/wikis/gta-5/All_GTA_5_Cheat_Codes_and_Secrets_For_PC_and_Console"
+        },
+        {
+          "name": "PC Gamer",
+          "url": "https://www.pcgamer.com/gta-5-cheats/"
+        },
+        {
+          "name": "GamesRadar+, Cheats",
+          "url": "https://www.gamesradar.com/gta-5-cheats/"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-cheat-skyfall",
+      "section": "cheats",
+      "title": "Падение с неба",
+      "hint": "PS: L1 L2 R1 R2 ← → ← → L1 L2 R1 R2 ← → ← →. Xbox: LB LT RB RT ← → ← → LB LT RB RT ← → ← →. ПК: SKYFALL. Телефон: 1-999-759-3255.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "IGN, Cheats",
+          "url": "https://www.ign.com/wikis/gta-5/All_GTA_5_Cheat_Codes_and_Secrets_For_PC_and_Console"
+        },
+        {
+          "name": "GamesRadar+, Cheats",
+          "url": "https://www.gamesradar.com/gta-5-cheats/"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-cheat-liquor",
+      "section": "cheats",
+      "title": "Пьяный режим",
+      "hint": "PS: Треугольник → → ← → Квадрат Круг ←. Xbox: Y → → ← → X B ←. ПК: LIQUOR. Телефон: 1-999-547-861.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "IGN, Cheats",
+          "url": "https://www.ign.com/wikis/gta-5/All_GTA_5_Cheat_Codes_and_Secrets_For_PC_and_Console"
+        },
+        {
+          "name": "PC Gamer",
+          "url": "https://www.pcgamer.com/gta-5-cheats/"
+        },
+        {
+          "name": "GamesRadar+, Cheats",
+          "url": "https://www.gamesradar.com/gta-5-cheats/"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-cheat-makeitrain",
+      "section": "cheats",
+      "title": "Сменить погоду",
+      "hint": "PS: R2 Крест L1 L1 L2 L2 L2 Квадрат. Xbox: RT A LB LB LT LT LT X. ПК: MAKEITRAIN. Телефон: 1-999-625-348-7246.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "IGN, Cheats",
+          "url": "https://www.ign.com/wikis/gta-5/All_GTA_5_Cheat_Codes_and_Secrets_For_PC_and_Console"
+        },
+        {
+          "name": "PC Gamer",
+          "url": "https://www.pcgamer.com/gta-5-cheats/"
+        },
+        {
+          "name": "GamesRadar+, Cheats",
+          "url": "https://www.gamesradar.com/gta-5-cheats/"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-cheat-snowday",
+      "section": "cheats",
+      "title": "Скользкие машины",
+      "hint": "PS: Треугольник R1 R1 ← R1 L1 R2 L1. Xbox: Y RB RB ← RB LB RT LB. ПК: SNOWDAY. Телефон: 1-999-7669-329.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "IGN, Cheats",
+          "url": "https://www.ign.com/wikis/gta-5/All_GTA_5_Cheat_Codes_and_Secrets_For_PC_and_Console"
+        },
+        {
+          "name": "PC Gamer",
+          "url": "https://www.pcgamer.com/gta-5-cheats/"
+        },
+        {
+          "name": "GamesRadar+, Cheats",
+          "url": "https://www.gamesradar.com/gta-5-cheats/"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-cheat-buzzoff",
+      "section": "cheats",
+      "title": "Вертолёт Buzzard",
+      "hint": "PS: Круг Круг L1 Круг Круг Круг L1 L2 R1 Треугольник Круг Треугольник. Xbox: B B LB B B B LB LT RB Y B Y. ПК: BUZZOFF. Телефон: 1-999-2899-633.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "IGN, Cheats",
+          "url": "https://www.ign.com/wikis/gta-5/All_GTA_5_Cheat_Codes_and_Secrets_For_PC_and_Console"
+        },
+        {
+          "name": "PC Gamer",
+          "url": "https://www.pcgamer.com/gta-5-cheats/"
+        },
+        {
+          "name": "GamesRadar+, Cheats",
+          "url": "https://www.gamesradar.com/gta-5-cheats/"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-cheat-comet",
+      "section": "cheats",
+      "title": "Машина Comet",
+      "hint": "PS: R1 Круг R2 → L1 L2 Крест Крест Квадрат R1. Xbox: RB B RT → LB LT A A X RB. ПК: COMET. Телефон: 1-999-266-38.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "IGN, Cheats",
+          "url": "https://www.ign.com/wikis/gta-5/All_GTA_5_Cheat_Codes_and_Secrets_For_PC_and_Console"
+        },
+        {
+          "name": "PC Gamer",
+          "url": "https://www.pcgamer.com/gta-5-cheats/"
+        },
+        {
+          "name": "GamesRadar+, Cheats",
+          "url": "https://www.gamesradar.com/gta-5-cheats/"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-cheat-rapidgt",
+      "section": "cheats",
+      "title": "Машина Rapid GT",
+      "hint": "PS: R2 R2 L1 Круг → L1 R1 → ← Круг R2. Xbox: RT RT LB B → LB RB → ← B RT. ПК: RAPIDGT. Телефон: 1-999-727-4348.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "PC Gamer",
+          "url": "https://www.pcgamer.com/gta-5-cheats/"
+        },
+        {
+          "name": "GamesRadar+, Cheats",
+          "url": "https://www.gamesradar.com/gta-5-cheats/"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude",
+      "note": "У IGN в коде пропущена первая кнопка R2/RT."
+    },
+    {
+      "id": "v-cheat-vinewood",
+      "section": "cheats",
+      "title": "Лимузин Stretch",
+      "hint": "PS: R2 → L2 ← ← R1 L1 Круг →. Xbox: RT → LT ← ← RB LB B →. ПК: VINEWOOD. Телефон: 1-999-8463-9663.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "IGN, Cheats",
+          "url": "https://www.ign.com/wikis/gta-5/All_GTA_5_Cheat_Codes_and_Secrets_For_PC_and_Console"
+        },
+        {
+          "name": "PC Gamer",
+          "url": "https://www.pcgamer.com/gta-5-cheats/"
+        },
+        {
+          "name": "GamesRadar+, Cheats",
+          "url": "https://www.gamesradar.com/gta-5-cheats/"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-cheat-trashed",
+      "section": "cheats",
+      "title": "Мусоровоз Trashmaster",
+      "hint": "PS: Круг R1 Круг R1 ← ← R1 L1 Круг →. Xbox: B RB B RB ← ← RB LB B →. ПК: TRASHED. Телефон: 1-999-8727-433.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "IGN, Cheats",
+          "url": "https://www.ign.com/wikis/gta-5/All_GTA_5_Cheat_Codes_and_Secrets_For_PC_and_Console"
+        },
+        {
+          "name": "PC Gamer",
+          "url": "https://www.pcgamer.com/gta-5-cheats/"
+        },
+        {
+          "name": "GamesRadar+, Cheats",
+          "url": "https://www.gamesradar.com/gta-5-cheats/"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-cheat-holein1",
+      "section": "cheats",
+      "title": "Гольф-кар Caddy",
+      "hint": "PS: Круг L1 ← R1 L2 Крест R1 L1 Круг Крест. Xbox: B LB ← RB LT A RB LB B A. ПК: HOLEIN1. Телефон: 1-999-4653-461.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "IGN, Cheats",
+          "url": "https://www.ign.com/wikis/gta-5/All_GTA_5_Cheat_Codes_and_Secrets_For_PC_and_Console"
+        },
+        {
+          "name": "PC Gamer",
+          "url": "https://www.pcgamer.com/gta-5-cheats/"
+        },
+        {
+          "name": "GamesRadar+, Cheats",
+          "url": "https://www.gamesradar.com/gta-5-cheats/"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-cheat-rocket",
+      "section": "cheats",
+      "title": "Мотоцикл PCJ-600",
+      "hint": "PS: R1 → ← → R2 ← → Квадрат → L2 L1 L1. Xbox: RB → ← → RT ← → X → LT LB LB. ПК: ROCKET. Телефон: 1-999-762-538.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "IGN, Cheats",
+          "url": "https://www.ign.com/wikis/gta-5/All_GTA_5_Cheat_Codes_and_Secrets_For_PC_and_Console"
+        },
+        {
+          "name": "PC Gamer",
+          "url": "https://www.pcgamer.com/gta-5-cheats/"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude",
+      "note": "У GamesRadar+ коды PCJ и Sanchez перепутаны местами."
+    },
+    {
+      "id": "v-cheat-offroad",
+      "section": "cheats",
+      "title": "Мотоцикл Sanchez",
+      "hint": "PS: Круг Крест L1 Круг Круг L1 Круг R1 R2 L2 L1 L1. Xbox: B A LB B B LB B RB RT LT LB LB. ПК: OFFROAD. Телефон: 1-999-633-7623.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "IGN, Cheats",
+          "url": "https://www.ign.com/wikis/gta-5/All_GTA_5_Cheat_Codes_and_Secrets_For_PC_and_Console"
+        },
+        {
+          "name": "PC Gamer",
+          "url": "https://www.pcgamer.com/gta-5-cheats/"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude",
+      "note": "У GamesRadar+ коды PCJ и Sanchez перепутаны местами."
+    },
+    {
+      "id": "v-cheat-bandit",
+      "section": "cheats",
+      "title": "Велосипед BMX",
+      "hint": "PS: ← ← → → ← → Квадрат Круг Треугольник R1 R2. Xbox: ← ← → → ← → X B Y RB RT. ПК: BANDIT. Телефон: 1-999-226-348.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "IGN, Cheats",
+          "url": "https://www.ign.com/wikis/gta-5/All_GTA_5_Cheat_Codes_and_Secrets_For_PC_and_Console"
+        },
+        {
+          "name": "PC Gamer",
+          "url": "https://www.pcgamer.com/gta-5-cheats/"
+        },
+        {
+          "name": "GamesRadar+, Cheats",
+          "url": "https://www.gamesradar.com/gta-5-cheats/"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-cheat-barnstorm",
+      "section": "cheats",
+      "title": "Самолёт Mallard",
+      "hint": "PS: Круг → L1 L2 ← R1 L1 L1 ← ← Крест Треугольник. Xbox: B → LB LT ← RB LB LB ← ← A Y. ПК: BARNSTORM. Телефон: 1-999-227-678-676.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "IGN, Cheats",
+          "url": "https://www.ign.com/wikis/gta-5/All_GTA_5_Cheat_Codes_and_Secrets_For_PC_and_Console"
+        },
+        {
+          "name": "PC Gamer",
+          "url": "https://www.pcgamer.com/gta-5-cheats/"
+        },
+        {
+          "name": "GamesRadar+, Cheats",
+          "url": "https://www.gamesradar.com/gta-5-cheats/"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-cheat-flyspray",
+      "section": "cheats",
+      "title": "Самолёт Duster",
+      "hint": "PS: → ← R1 R1 R1 ← Треугольник Треугольник Крест Круг L1 L1. Xbox: → ← RB RB RB ← Y Y A B LB LB. ПК: FLYSPRAY. Телефон: 1-999-3597-7729.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "IGN, Cheats",
+          "url": "https://www.ign.com/wikis/gta-5/All_GTA_5_Cheat_Codes_and_Secrets_For_PC_and_Console"
+        },
+        {
+          "name": "PC Gamer",
+          "url": "https://www.pcgamer.com/gta-5-cheats/"
+        },
+        {
+          "name": "GamesRadar+, Cheats",
+          "url": "https://www.gamesradar.com/gta-5-cheats/"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-cheat-deathcar",
+      "section": "cheats",
+      "title": "Машина Duke O'Death",
+      "hint": "ПК: DEATHCAR. Телефон: 1-999-3328-4227. На геймпаде кода нет. Сначала пройди: случайное событие Duel.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "PC Gamer",
+          "url": "https://www.pcgamer.com/gta-5-cheats/"
+        },
+        {
+          "name": "GamesRadar+, Cheats",
+          "url": "https://www.gamesradar.com/gta-5-cheats/"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-cheat-bubbles",
+      "section": "cheats",
+      "title": "Субмарина Kraken",
+      "hint": "ПК: BUBBLES. Телефон: 1-999-282-2537. На геймпаде кода нет. Сначала пройди: Wildlife Photography Challenge.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "PC Gamer",
+          "url": "https://www.pcgamer.com/gta-5-cheats/"
+        },
+        {
+          "name": "GamesRadar+, Cheats",
+          "url": "https://www.gamesradar.com/gta-5-cheats/"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-cheat-extinct",
+      "section": "cheats",
+      "title": "Гидросамолёт Dodo",
+      "hint": "ПК: EXTINCT. Телефон: 1-999-398-4628. На геймпаде кода нет. Сначала пройди: случайное событие Sea Plane.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "PC Gamer",
+          "url": "https://www.pcgamer.com/gta-5-cheats/"
+        },
+        {
+          "name": "GamesRadar+, Cheats",
+          "url": "https://www.gamesradar.com/gta-5-cheats/"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-cheat-jrtalent",
+      "section": "cheats",
+      "title": "Режим режиссёра",
+      "hint": "ПК: JRTALENT. Телефон: 1-999-5782-5368.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "GamesRadar+, Cheats",
+          "url": "https://www.gamesradar.com/gta-5-cheats/"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-cheat-emp",
+      "section": "cheats",
+      "title": "Чёрный телефон",
+      "hint": "Только телефон: 1-999-367-3767. Рядом будет взрыв.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "GamesRadar+, Cheats",
+          "url": "https://www.gamesradar.com/gta-5-cheats/"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    }
+  ]
+}

@@ -22,6 +22,32 @@ ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data" / "entries.json"
 OUT = ROOT / "out"
 
+# Игры листка: у каждой свой файл данных и своя папка на сайте. Первая лежит в корне docs/.
+# Номера записей (id) общие на весь сайт: по ним хранятся отметки «найдено».
+GAMES = {
+    "Grand Theft Auto VI": {"key": "gta6", "data": DATA, "short": "GTA 6", "ru": "ГТА 6", "file": "GTA%20VI",
+                            "platforms": "PS5 / Xbox Series", "dir": "", "out": "leonida_easter_eggs"},
+    "Grand Theft Auto V": {"key": "gta5", "data": ROOT / "data" / "gta5.json", "short": "GTA 5", "ru": "ГТА 5", "file": "GTA%20V",
+                           "platforms": "PS3 / PS4 / PS5 / Xbox / PC", "dir": "gta5", "out": "gta5_easter_eggs"},
+}
+
+
+def game_of(data: dict) -> dict:
+    """Настройки игры по meta.game."""
+    return GAMES[data["meta"]["game"]]
+
+
+def has_section(data: dict, sid: str) -> bool:
+    return any(s["id"] == sid for s in data["sections"])
+
+
+def load_polls(data: dict) -> list:
+    """Опросы есть только у GTA 6: вопросы в них про неё."""
+    path = ROOT / "data" / "polls.json"
+    if game_of(data)["key"] != "gta6" or not path.is_file():
+        return []
+    return json.loads(path.read_text(encoding="utf-8"))
+
 CONFIDENCE_TAGS = {"confirmed": "●", "single": "○", "rumor": "◇"}
 KINDS = ("egg", "poi")
 POI_TITLE = "Отсылки: прийти и посмотреть"
@@ -182,6 +208,8 @@ def validate(data: dict, strict: bool = False) -> tuple[list[str], list[str]]:
     for key in ("title", "subtitle", "issue", "date", "game", "intro"):
         if key not in meta:
             errors.append(f"meta: нет поля {key}")
+    if meta.get("game") not in GAMES:
+        errors.append(f"meta.game: неизвестная игра {meta.get('game')!r}, см. GAMES в tools/build.py")
     if not isinstance(meta.get("issue"), int):
         errors.append("meta.issue: должно быть целым числом")
 
@@ -489,10 +517,17 @@ def render_html(data: dict, links: dict | None = None, img_prefix: str = "../",
     add(f"<title>{esc(title)}</title>\n{THEME_JS}<style>{SITE_CSS}{BTN_CSS}</style>\n</head>\n<body>\n<a name=\"top\"></a>\n")
     add('<table class="main"><tr><td colspan="2" class="top">'
         '<div class="logo">LEONIDA<span>-CHEATS</span> <small>.narod.ru</small></div>'
-        '<div class="slogan">Коды, секреты и пасхалки к ГТА 6. Без спойлеров.</div></td></tr>\n')
-    nav = [lnk("Главная"), lnk("Пасхалки"), lnk("Машины"), lnk("Ultimate", "Бонусы Ultimate"), lnk("Читы"), lnk("Кнопки", "Управление"), lnk("Версия для печати"),
-           lnk("Файлы", "Скачать PDF"), lnk("Форум"), lnk("Гостевая книга")]
-    nav.insert(5, '<a href="#" data-mopen>Мои отметки</a>')
+        '<div class="slogan">Коды, секреты и пасхалки к ' + game_of(data)["ru"] + '. Без спойлеров.</div></td></tr>\n')
+    nav = [lnk("Главная"), lnk("Пасхалки")]
+    nav += [lnk(n, t) for n, t, sid in (("Машины", None, "cars"), ("Ultimate", "Бонусы Ultimate", "ultimate"), ("Читы", None, "cheats"))
+            if has_section(data, sid)]
+    nav.append('<a href="#" data-mopen>Мои отметки</a>')
+    if has_section(data, "controls"):
+        nav.append(lnk("Кнопки", "Управление"))
+    nav += [lnk("Версия для печати"), lnk("Файлы", "Скачать PDF"), lnk("Форум"), lnk("Гостевая книга")]
+    if links.get("Другая игра"):
+        text, href = links["Другая игра"]
+        nav.insert(1, f'<a href="{esc(href)}" style="color:#ffcc00">{esc(text)}</a>')
     if links.get("Современная версия"):
         nav.append(f'<a href="{esc(links["Современная версия"])}" style="color:#ffcc00">Современная версия &raquo;</a>')
     add('<tr><td colspan="2" class="navbar">' + "<span>|</span>".join(nav) + "</td></tr>\n")
@@ -514,7 +549,8 @@ def render_html(data: dict, links: dict | None = None, img_prefix: str = "../",
     add('<div class="box marks"><div class="bt">Мои отметки</div><div class="bb">Найдено: <b data-mcount>0</b>'
         '<label><input type="checkbox" data-mhide> Спрятать найденное</label>'
         '<a href="#" data-mopen>Сохранить и перенести &raquo;</a></div></div>\n')
-    add('<div class="box secs"><div class="bt">Разделы</div><div class="bb"><div class="si"><span class="ar">&raquo;</span> <a href="#chapters">По главам</a></div>')
+    add('<div class="box secs"><div class="bt">Разделы</div><div class="bb">'
+        + ('<div class="si"><span class="ar">&raquo;</span> <a href="#chapters">По главам</a></div>' if chapter_groups(data) else ""))
     for sec in data["sections"]:
         if sec.get("type") == "checklist":
             n = len(data["checklists"].get(sec["id"], []))
@@ -533,8 +569,7 @@ def render_html(data: dict, links: dict | None = None, img_prefix: str = "../",
         add('<div class="box"><div class="bt">Проект на GitHub</div><div class="bb">'
             f'Исходники, данные и история правок:<br>&raquo; <a href="{esc(links["GitHub"])}">{esc(links["GitHub"].replace("https://", ""))}</a><br>'
             f'Адрес сайта:<br>&raquo; <a href="{esc(SITE_URL)}">{esc(SITE_URL.replace("https://", ""))}</a></div></div>\n')
-    polls_path = ROOT / "data" / "polls.json"
-    polls = json.loads(polls_path.read_text(encoding="utf-8")) if polls_path.is_file() else []
+    polls = load_polls(data)
     for k, poll in enumerate(polls):
         pid = esc(poll["id"])
         opts = "".join(f'<label class="po"><input type="radio" name="p-{pid}" value="{n}"> {esc(o)}</label>'
@@ -547,7 +582,7 @@ def render_html(data: dict, links: dict | None = None, img_prefix: str = "../",
     pool = [[e["id"], e["title"]] for _n, e in numbered if e["section"] != "controls"]
     pool_js = json.dumps(pool, ensure_ascii=False).replace("</", "<\\/")
     add('<div class="box"><div class="bt">Случайная пасхалка</div><div class="bb" id="rnd">'
-        '<a href="#keys">Обнови страницу</a></div></div>\n')
+        f'<a href="#{esc(data["sections"][0]["id"])}">Обнови страницу</a></div></div>\n')
     add(f'<span class="cnt c1"><b>{len(numbered):06d}</b>записей</span> '
         f'<span class="cnt c2"><b>LEONIDA</b>TOP 100</span> '
         f'<span class="cnt c1" id="stars"><b>&#9733; ...</b>на GitHub</span> '
@@ -557,7 +592,7 @@ def render_html(data: dict, links: dict | None = None, img_prefix: str = "../",
 
     # content
     add('<td class="content">\n')
-    add(f'<div class="crumbs">{lnk("Главная")} &raquo; {lnk("Коды")} &raquo; PS5 / Xbox Series &raquo; '
+    add(f'<div class="crumbs">{lnk("Главная")} &raquo; {lnk("Коды")} &raquo; {game_of(data)["platforms"]} &raquo; '
         f'<b>{esc(meta["game"])}</b></div>\n')
     add(f"<h1>Коды и пасхалки к игре {esc(meta['game'])}</h1>\n")
     pr = f' | {lnk("Версия для печати", "[Версия для печати]")}' if links.get("Версия для печати") else ""
@@ -782,7 +817,7 @@ GFONTS = ('<link rel="preconnect" href="https://fonts.googleapis.com"><link rel=
           '&display=swap&subset=cyrillic" rel="stylesheet">\n')
 
 MODERN_CSS = """
-  /* меню паузы GTA 6: карта-вода фоном, тёмные панели, выбранная строка инвертируется, подсказки кнопок внизу */
+  /* меню паузы: карта-вода фоном, тёмные панели, выбранная строка инвертируется, подсказки кнопок внизу */
   :root { --water: #1d5674; --water2: #153f57; --panel: rgba(11, 17, 32, .9); --panel2: rgba(22, 30, 52, .92); --line: rgba(255,255,255,.12);
           --text: #f2f4f8; --mute: #9aa6b8; --sel: #ffffff; --seltext: #0d1220; --pink: #ff4f9a; --ok: #46c27a; --warn: #f0b23a;
           --ui: "PT Sans Narrow", "Arial Narrow", Arial, sans-serif; --body: "PT Sans", Arial, sans-serif; color-scheme: dark; }
@@ -1010,7 +1045,7 @@ def render_modern(data: dict, links: dict | None = None, img_prefix: str = "../"
     if print_mode:
         css = MODERN_PRINT_CSS.replace('"__FOOT__"', css_string(footer_url or f"LEONIDA · {meta['game']}"))
         add(f"<title>{esc(title)}</title>\n{GFONTS}<style>{css}{BTN_CSS}</style>\n</head>\n<body>\n")
-        add(f'<div class="hud"><div class="r1"><h1>Пасхалки GTA 6</h1>'
+        add(f'<div class="hud"><div class="r1"><h1>Пасхалки {game_of(data)["short"]}</h1>'
             f'<span class="meta">Выпуск №{meta["issue"]} · {d}.{m}.{y} · <b>{len(numbered)} записей</b></span></div>'
             '<div class="tabs">' + "".join(f"<span>{esc(name[s_['id']])}</span>" for s_ in secs) + "</div></div>\n")
         add(f'<p class="lead">{esc(meta["intro"])}</p>\n')
@@ -1053,13 +1088,13 @@ def render_modern(data: dict, links: dict | None = None, img_prefix: str = "../"
     for _n, e in numbered:
         counts[kind_of(e)] += 1
     groups = chapter_groups(data)
-    polls_path = ROOT / "data" / "polls.json"
-    polls = json.loads(polls_path.read_text(encoding="utf-8")) if polls_path.is_file() else []
+    polls = load_polls(data)
     waink = [s_ for s_ in secs if s_.get("type") == "checklist"]
     tabs = [("egg", "Пасхалки", counts["egg"]), ("poi", "Отсылки", counts["poi"]), ("cars", "Машины", counts["cars"]), ("ultimate", "Бонусы Ultimate", counts["ultimate"]),
             ("cheats", "Читы", counts["cheats"]),
             ("controls", "Управление", counts["controls"]), ("waink", "Сканы WAiNK", sum(len(data["checklists"][w["id"]]) for w in waink)),
             ("chapters", "По главам", len(groups)), ("polls", "Опросы", len(polls))]
+    tabs = [t for t in tabs if t[2]]
 
     items: list[str] = []
     dets: list[str] = []
@@ -1122,9 +1157,12 @@ def render_modern(data: dict, links: dict | None = None, img_prefix: str = "../"
                     + ('<div class="poll rnd"><div class="bt">Случайная пасхалка</div><b id="rnd"></b></div>' if pi == 0 else "")
                     + '</article>')
 
+    other = ""
+    if links.get("Другая игра"):
+        other = f'<a class="game" href="{esc(links["Другая игра"][1])}">{esc(links["Другая игра"][0])}</a>'
     add('<div class="app">')
-    add(f'<header class="hud"><div class="l">Пасхалки GTA 6<small>выпуск №{meta["issue"]}, {d}.{m}.{y}</small></div>'
-        f'<div class="r"><span class="cnt">{len(numbered)} записей</span>'
+    add(f'<header class="hud"><div class="l">Пасхалки {game_of(data)["short"]}<small>выпуск №{meta["issue"]}, {d}.{m}.{y}</small></div>'
+        f'<div class="r"><span class="cnt">{len(numbered)} записей</span>{other}'
         f'<a class="opt" href="{esc(links.get("Печать", "#"))}">Печать</a><a class="opt" href="{esc(links.get("PDF", "#"))}">PDF</a>'
         f'<a class="opt" href="{esc(links.get("Прислать пасхалку", "#"))}">Прислать свою</a>'
         '<a href="#" data-mopen>Отметки</a><a href="index.html">Старый вид</a></div></header>\n')
@@ -1313,6 +1351,7 @@ def _xb_draw(text: str) -> str:
 def iconize(escaped: str) -> str:
     """Кнопки геймпада в уже экранированном тексте -> значки. В данных и txt они остаются словами."""
     escaped = escaped.replace(". Xbox:", ".<br>Xbox:").replace(". На каждой подстанции", ".<br>На каждой подстанции")
+    escaped = escaped.replace(". ПК:", ".<br>ПК:").replace(". Телефон:", ".<br>Телефон:")
     escaped = _xb_mark(escaped)
     escaped = BTN_RE.sub(lambda m: f'<span class="btn {BTN_ICONS[m.group(1)][0]}" title="{m.group(1)}">'
                                    f'{BTN_ICONS[m.group(1)][1]}</span>', escaped)
@@ -1367,7 +1406,7 @@ def render_print_html(data: dict, images: bool = True, links: dict | None = None
         by_section.setdefault(e["section"], []).append((num, e))
 
     page_title = f"Коды к игре {meta['game']} :: LEONIDA-CHEATS.narod.ru"
-    file_name = f"GTA%20VI%20-%20kody%20{meta['issue']}.htm"
+    file_name = f"{game_of(data)['file']}%20-%20kody%20{meta['issue']}.htm"
     y, m, d = str(meta["date"]).split("-")
     css = (
         PRINT_CSS.replace('"__TITLE__"', css_string(page_title))
@@ -1381,11 +1420,12 @@ def render_print_html(data: dict, images: bool = True, links: dict | None = None
     add('<!DOCTYPE html>\n<html lang="ru">\n<head>\n<meta charset="utf-8">\n')
     add(f"<title>{esc(page_title)}</title>\n")
     add("<style>" + css + BTN_CSS + "</style>\n</head>\n<body>\n")
-    nav = ["Главная", "Пасхалки", "Машины", "Читы", "Кнопки", "WAiNK", "Файлы", "Форум", "Гостевая книга"]
+    nav = ["Главная", "Пасхалки"] + [n for n, sid in (("Машины", "cars"), ("Читы", "cheats"), ("Кнопки", "controls"), ("WAiNK", "waink"))
+                                     if has_section(data, sid)] + ["Файлы", "Форум", "Гостевая книга"]
     add('<table class="site"><tr><td class="logo">LEONIDA<i>-CHEATS</i><small>.narod.ru</small></td>'
         '<td class="slogan">коды, секреты, пасхалки, прохождения</td></tr></table>\n')
     add('<div class="nav">' + " | ".join(lnk(n) for n in nav) + "</div>\n")
-    add(f'<div class="crumbs">{lnk("Главная")} &raquo; {lnk("Пасхалки")} &raquo; PS5 / Xbox Series &raquo; '
+    add(f'<div class="crumbs">{lnk("Главная")} &raquo; {lnk("Пасхалки")} &raquo; {game_of(data)["platforms"]} &raquo; '
         f'<b>{esc(meta["game"])}</b></div>\n')
     add(f"<h1>Коды и пасхалки к игре {esc(meta['game'])}</h1>\n")
     add(f'<div class="info">Добавлено: {d}.{m}.{y} | Выпуск №{meta["issue"]} | Записей: {len(numbered)}</div>\n')
@@ -1489,57 +1529,80 @@ def render_txt(data: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def load_games() -> list[dict] | None:
+    out = []
+    for g in GAMES.values():
+        try:
+            out.append(load_data(g["data"]))
+        except (OSError, json.JSONDecodeError) as exc:
+            print(f"НЕ ПРОЧИТАТЬ {g['data']}: {exc}", file=sys.stderr)
+            return None
+    return out
+
+
+def shared_ids(games: list[dict]) -> list[str]:
+    """Одинаковые id в разных играх: отметка в одной поставилась бы и в другой."""
+    seen: set[str] = set()
+    dup = []
+    for data in games:
+        ids = {e.get("id") for e in data.get("entries", [])}
+        dup += sorted(str(x) for x in ids & seen)
+        seen |= ids
+    return [f"id {x} есть в двух играх, нужен свой" for x in dup]
+
+
 def cmd_check(args: argparse.Namespace) -> int:
-    try:
-        data = load_data()
-    except (OSError, json.JSONDecodeError) as exc:
-        print(f"НЕ ПРОЧИТАТЬ {DATA}: {exc}", file=sys.stderr)
+    games = load_games()
+    if games is None:
         return 2
-    errors, warnings = validate(data, strict=args.strict)
     import i18n
-    (errors if args.strict else warnings).extend(i18n.problems(data))
-    for w in warnings:
-        print(f"ПРЕДУПРЕЖДЕНИЕ: {w}")
-    for e in errors:
-        print(f"ОШИБКА: {e}", file=sys.stderr)
-    total = len(numbered_entries(data))
-    print(f"Записей: {total}. Ошибок: {len(errors)}. Предупреждений: {len(warnings)}.")
-    return 1 if errors else 0
+    failed = 0
+    for data in games:
+        errors, warnings = validate(data, strict=args.strict)
+        if data is games[0]:
+            (errors if args.strict else warnings).extend(i18n.problems(data))
+        else:
+            errors += shared_ids(games)
+        for w in warnings:
+            print(f"ПРЕДУПРЕЖДЕНИЕ: {w}")
+        for e in errors:
+            print(f"ОШИБКА: {e}", file=sys.stderr)
+        failed += len(errors)
+        print(f"{data['meta'].get('game', '?')}. Записей: {len(numbered_entries(data))}. Ошибок: {len(errors)}. Предупреждений: {len(warnings)}.")
+    return 1 if failed else 0
 
 
 def cmd_build(args: argparse.Namespace) -> int:
-    try:
-        data = load_data()
-    except (OSError, json.JSONDecodeError) as exc:
-        print(f"НЕ ПРОЧИТАТЬ {DATA}: {exc}", file=sys.stderr)
+    games = load_games()
+    if games is None:
         return 2
-    errors, warnings = validate(data, strict=args.strict)
-    for w in warnings:
-        print(f"ПРЕДУПРЕЖДЕНИЕ: {w}")
-    if errors:
-        for e in errors:
-            print(f"ОШИБКА: {e}", file=sys.stderr)
-        print("Сборка остановлена: сначала исправь данные.", file=sys.stderr)
-        return 1
+    for data in games:
+        errors, warnings = validate(data, strict=args.strict)
+        for w in warnings:
+            print(f"ПРЕДУПРЕЖДЕНИЕ: {w}")
+        if errors:
+            for e in errors:
+                print(f"ОШИБКА: {e}", file=sys.stderr)
+            print("Сборка остановлена: сначала исправь данные.", file=sys.stderr)
+            return 1
 
     out_dir = Path(args.out) if args.out else OUT
     out_dir.mkdir(parents=True, exist_ok=True)
-    issue = data["meta"]["issue"]
-    html_path = out_dir / f"leonida_easter_eggs_{issue}.html"
-    txt_path = out_dir / f"leonida_easter_eggs_{issue}.txt"
-    print_path = out_dir / f"leonida_easter_eggs_{issue}_print.html"
-    html_path.write_text(render_html(data), encoding="utf-8")
-    txt_path.write_text(render_txt(data), encoding="utf-8")
-    print_path.write_text(render_print_html(data), encoding="utf-8")
-    print(f"Готово: {html_path}")
-    print(f"Готово: {txt_path}")
-    print(f"Готово: {print_path}")
-    pdf_path = print_path.with_suffix(".pdf")
-    if make_pdf(print_path, pdf_path):
-        print(f"Готово: {pdf_path}")
-    else:
-        print("PDF не собран. HTML для печати готов.")
-    print(f"Записей: {len(numbered_entries(data))}.")
+    for data in games:
+        name = f"{game_of(data)['out']}_{data['meta']['issue']}"
+        html_path, txt_path = out_dir / f"{name}.html", out_dir / f"{name}.txt"
+        print_path = out_dir / f"{name}_print.html"
+        html_path.write_text(render_html(data), encoding="utf-8")
+        txt_path.write_text(render_txt(data), encoding="utf-8")
+        print_path.write_text(render_print_html(data), encoding="utf-8")
+        for p in (html_path, txt_path, print_path):
+            print(f"Готово: {p}")
+        pdf_path = print_path.with_suffix(".pdf")
+        if make_pdf(print_path, pdf_path):
+            print(f"Готово: {pdf_path}")
+        else:
+            print("PDF не собран. HTML для печати готов.")
+        print(f"{data['meta']['game']}. Записей: {len(numbered_entries(data))}.")
     return 0
 
 
@@ -1556,7 +1619,7 @@ def write_seo(data: dict) -> None:
     index, modern = SITE / "index.html", SITE / "modern.html"
     title = "LEONIDA: пасхалки и секреты GTA 6, современный вид"
     index.write_text(seo.switch(seo.main_page(index.read_text(encoding="utf-8"), data, SITE_URL), "English", "en/"), encoding="utf-8")
-    modern.write_text(seo.with_head(seo.switch(modern.read_text(encoding="utf-8"), "English", "en/"), title, seo.head(
+    modern.write_text(seo.with_head(seo.switch(modern.read_text(encoding="utf-8"), "EN", "en/"), title, seo.head(
         SITE_URL, title, "Пасхалки, машины, читы и точки WAiNK в GTA 6. Без спойлеров.", SITE_URL)), encoding="utf-8")
     for name in ("print.html", "print-modern.html"):
         f = SITE / name
@@ -1602,10 +1665,53 @@ def write_en(data: dict) -> None:
         (out / f"{seo.EN[topic[0]][0]}.html").write_text(page, encoding="utf-8")
 
 
+def write_game(data: dict) -> None:
+    """Страницы второй игры: своя папка в docs/, оба вида, печать, PDF и txt."""
+    import seo
+
+    g = game_of(data)
+    out = SITE / g["dir"]
+    out.mkdir(exist_ok=True)
+    url, base = f"{SITE_URL}{g['dir']}/", game_of(load_data())
+    first = data["sections"][0]["id"]
+    issues = f"{REPO_URL}/issues"
+    links = {"Главная": "./", "Наверх": "#", "Коды": "#cheats", "Пасхалки": f"#{first}", "Читы": "#cheats", "Версия для печати": "print.html",
+             "Файлы": f"{g['out']}.pdf", "Форум": issues, "Гостевая книга": issues, "Обсудить на форуме": issues,
+             "Прислать пасхалку": f"{issues}/new", "GitHub": REPO_URL}
+    n = len(data["entries"])
+    title = f"Пасхалки {g['ru']} ({g['short']}) и чит-коды: где найти, что нажать - LEONIDA"
+    desc = f"{n} подсказок по {g['ru']} ({g['short']}) на русском: пасхалки, отсылки, чит-коды для PlayStation, Xbox и ПК. Без спойлеров."
+    noindex = '<meta name="robots" content="noindex, follow">'
+
+    def save(name: str, page: str, head_title: str, tags: str) -> Path:
+        path = out / name
+        path.write_text(seo.with_head(page, head_title, tags), encoding="utf-8")
+        return path
+
+    head = seo.head(url, title, desc, SITE_URL)
+    save("index.html", render_html(data, links=dict(links, **{"Современная версия": "modern.html", "Другая игра": (base["short"], "../")}),
+                                   img_prefix="../", need_credit=True), title, head)
+    save("modern.html", render_modern(data, links=dict(links, **{"Печать": "print-modern.html", "PDF": f"{g['out']}_modern.pdf",
+                                                               "Другая игра": (base["short"], "../modern.html")}),
+                                      img_prefix="../", need_credit=True), title, head)
+    plinks = {k: ("index.html" + v if v.startswith("#") else "index.html" if v == "./" else v) for k, v in links.items()}
+    plinks["Наверх"] = "#"
+    pages = (("print.html", render_print_html(data, links=plinks, img_prefix="../", need_credit=True, footer_url=url + "print.html"), f"{g['out']}.pdf"),
+             ("print-modern.html", render_modern(data, img_prefix="../", need_credit=True, print_mode=True, footer_url=url + "modern.html"), f"{g['out']}_modern.pdf"))
+    for name, page, pdf in pages:
+        path = save(name, page, f"{g['short']}: версия для печати - LEONIDA", noindex)
+        print(f"Готово: {out / pdf}" if make_pdf(path, out / pdf) else f"PDF не собран: {pdf}")
+    (out / f"{g['out']}.txt").write_text(render_txt(data), encoding="utf-8")
+    print(f"Готово: {out / 'index.html'}")
+
+
 def cmd_site(args: argparse.Namespace) -> int:
     """Публичная версия для GitHub Pages: docs/index.html и PDF без картинок."""
-    data = load_data()
-    errors, warnings = validate(data)
+    games = load_games()
+    if games is None:
+        return 2
+    data, others = games[0], games[1:]
+    errors = [e for g in games for e in validate(g)[0]] + shared_ids(games)
     if errors:
         for e in errors:
             print(f"ОШИБКА: {e}", file=sys.stderr)
@@ -1647,8 +1753,8 @@ def cmd_site(args: argparse.Namespace) -> int:
     print_links["Наверх"] = "#"
     print_page.write_text(render_print_html(data, links=print_links, img_prefix="", need_credit=True,
                                             footer_url=SITE_URL + "print.html"), encoding="utf-8")
-    site_links = dict(links, **{"Версия для печати": "print.html", "Современная версия": "modern.html"})
-    modern_links = dict(links, **{"Печать": "print-modern.html", "PDF": "leonida_easter_eggs_modern.pdf"})
+    site_links = dict(links, **{"Версия для печати": "print.html", "Современная версия": "modern.html", "Другая игра": (game_of(others[0])["short"], "gta5/")})
+    modern_links = dict(links, **{"Другая игра": (game_of(others[0])["short"], "gta5/modern.html"), "Печать": "print-modern.html", "PDF": "leonida_easter_eggs_modern.pdf"})
     (SITE / "modern.html").write_text(render_modern(data, links=modern_links, img_prefix="", need_credit=True), encoding="utf-8")
     pm = SITE / "print-modern.html"
     pm.write_text(render_modern(data, img_prefix="", need_credit=True, print_mode=True,
@@ -1658,6 +1764,8 @@ def cmd_site(args: argparse.Namespace) -> int:
     index.write_text(render_html(data, links=site_links, img_prefix="", need_credit=True), encoding="utf-8")
     print(f"Готово: {print_page}")
     write_seo(data)
+    for other in others:
+        write_game(other)
     (SITE / "leonida_easter_eggs.txt").write_text(render_txt(data), encoding="utf-8")
     (SITE / ".nojekyll").write_text("", encoding="utf-8")
     print(f"Готово: {index}")
