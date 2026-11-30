@@ -69,7 +69,7 @@ function mergeMarks(a, b) {
 
 async function marks(req, env) {
   const text = await req.text();
-  if (text.length > 40000) return json(req, { error: "too big" }, 413);
+  if (text.length > 120000) return json(req, { error: "too big" }, 413);
   let body;
   try { body = JSON.parse(text); } catch { return json(req, { error: "bad json" }, 400); }
   const incoming = cleanMarks(body && body.marks);
