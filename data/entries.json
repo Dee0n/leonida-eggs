@@ -3,7 +3,7 @@
     "title": "ЛЕОНИДА",
     "subtitle": "ЛИСТОК ПАСХАЛОК",
     "issue": 1,
-    "date": "2026-11-29",
+    "date": "2026-11-30",
     "game": "Grand Theft Auto VI",
     "intro": "Здесь собраны пасхалки GTA 6: где каждая находится и что там нужно сделать. Что именно вы там увидите, не пишем, чтобы не спойлерить. Районы названы по-русски. Улицы, магазины и вывески оставлены по-английски."
   },
@@ -456,6 +456,22 @@
       "added_by": "claude-daily"
     },
     {
+      "id": "keylento-garage",
+      "section": "keys",
+      "title": "Гараж у дома Джейсона: «Декстер»",
+      "hint": "Ки-Ленто, гараж у дома Джейсона. Подойди за Джейсона или Люсию и подними белую дверь. Осмотри столы.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "Dexter Daily",
+          "url": "https://www.dexterdaily.com/2026/11/gta-6-dexter-kill-room-easter-egg.html"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude-daily",
+      "kind": "poi"
+    },
+    {
       "id": "dexter",
       "section": "city",
       "title": "Квартира Декстера Моргана: Trinity Apartments",
@@ -594,11 +610,15 @@
       "section": "city",
       "title": "Вайс-Бич: пассажир в сером костюме",
       "hint": "Катайся за Джейсона по Вайс-Бич. Если в машину сядет мужчина в сером костюме и очках, вези куда скажет.",
-      "confidence": "single",
+      "confidence": "confirmed",
       "sources": [
         {
           "name": "Beebom",
           "url": "https://beebom.com/gta-6-easter-eggs/"
+        },
+        {
+          "name": "FandomWire",
+          "url": "https://fandomwire.com/gta-6-how-to-find-tom-cruise-collateral-npc/"
         }
       ],
       "added": "2026-11-24",
@@ -808,11 +828,15 @@
       "section": "north",
       "title": "Порт-Геллхорн, Orchard Avenue: шляпа Артура Моргана из RDR 2",
       "hint": "Юг Порт-Геллхорна, Orchard Avenue, у Dirt Merchants. Синий дом с забором, белый диван. Глава 2.",
-      "confidence": "single",
+      "confidence": "confirmed",
       "sources": [
         {
           "name": "Beebom",
           "url": "https://beebom.com/gta-6-easter-eggs/"
+        },
+        {
+          "name": "GameRant",
+          "url": "https://gamerant.com/gta-6-arthur-morgan-hat-location/"
         }
       ],
       "added": "2026-11-24",
@@ -829,11 +853,15 @@
       "section": "north",
       "title": "Округ Леонард, мини-гольф на Valentine Drive: Артур Морган из RDR 2",
       "hint": "Округ Леонард, рядом с картингом Hot Skidz. Пройди по деревянному настилу, смотри под ноги.",
-      "confidence": "single",
+      "confidence": "confirmed",
       "sources": [
         {
           "name": "Beebom",
           "url": "https://beebom.com/gta-6-easter-eggs/"
+        },
+        {
+          "name": "GameRant",
+          "url": "https://gamerant.com/gta-6-where-find-tiny-arthur-morgan-riding-dog-chihuahua-easter-egg/"
         }
       ],
       "added": "2026-11-24",
@@ -960,11 +988,15 @@
       "section": "north",
       "title": "Остров Хайд: южный край",
       "hint": "У Moreau River, округ Ламмокс. Просто доберись туда.",
-      "confidence": "single",
+      "confidence": "confirmed",
       "sources": [
         {
           "name": "Beebom",
           "url": "https://beebom.com/gta-6-easter-eggs/"
+        },
+        {
+          "name": "GameRant",
+          "url": "https://gamerant.com/gta-6-island-poacher-location-saw-hunger-games-easter-egg/"
         }
       ],
       "added": "2026-11-24",
@@ -979,12 +1011,16 @@
       "id": "tallaloko",
       "section": "north",
       "title": "Миллпорт: берег озера Таллалоко",
-      "hint": "Севернее Миллпорта, округ Ламмокс. Найди коробку с глазами.",
-      "confidence": "single",
+      "hint": "Севернее Миллпорта, округ Ламмокс, раскоп справа от озера. Открытый контейнер с правой стороны площадки: найди на столе коробку с глазами и нажми на неё. Можно сразу после пролога.",
+      "confidence": "confirmed",
       "sources": [
         {
           "name": "Beebom",
           "url": "https://beebom.com/gta-6-easter-eggs/"
+        },
+        {
+          "name": "GameRant",
+          "url": "https://gamerant.com/gta-6-where-to-find-the-backrooms-dimension/"
         }
       ],
       "added": "2026-11-24",
@@ -4161,6 +4197,25 @@
       "added_by": "lead"
     },
     {
+      "id": "gloriana-dive",
+      "section": "water",
+      "title": "Gloriana Key: глубина к юго-востоку",
+      "hint": "Вода юго-восточнее Gloriana Key, над местом стоит катер с дайверами. Возьми акваланг, ныряй у катера и плыви прямо ко дну.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "GameRant",
+          "url": "https://gamerant.com/gta-6-kraken-location-easter-egg/"
+        },
+        {
+          "name": "GTA Vice Guides",
+          "url": "https://gtaviceguides.com/guides/gta-6-kraken-easter-egg/"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude-daily"
+    },
+    {
       "id": "mcclane",
       "section": "north",
       "title": "Хэмлет, вентиляция McClane: отсылка к «Крепкому орешку»",
@@ -4196,6 +4251,118 @@
       "added_by": "claude",
       "chapter": 3,
       "chapter_note": "после миссии Here, Kitty Kitty"
+    },
+    {
+      "id": "gellhorn-posters",
+      "section": "north",
+      "title": "Порт-Геллхорн: плакаты в мотеле Starlet",
+      "hint": "Плакат на ресепшене мотеля Starlet, потом склад через дорогу от гаража Moses: лаз сбоку, осмотри фото. Точки: свалка восточнее Pay 'n' Spray, розовая машина PRTYGRL; трейлер под водонапорной башней на севере, доска в полу; машина в озерце у Wild Hog Point. После каждой звони в Tip Line. Финал - когда доступны и Джейсон, и Люсия.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "KeenGamer",
+          "url": "https://www.keengamer.com/articles/guides/gta-6-all-missing-persons-locations-and-serial-killer-walkthrough/"
+        },
+        {
+          "name": "The Big Lead",
+          "url": "https://www.thebiglead.com/gta-6-missing-people-guide-port-gellhorn-poster/"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude-daily",
+      "chapter": 2
+    },
+    {
+      "id": "tallaloko-cabin",
+      "section": "north",
+      "title": "Озеро Таллалоко: запертая комната в доме на западном берегу",
+      "hint": "Сначала прочитай и сними на телефон два письма: в затонувшей лаборатории юго-западнее военной базы (акваланг у Кентона, вход снизу) и на компьютере в Poppers, залив Уотсон, чёрный ход. Потом дом на западном берегу озера, второй этаж, кейпад: 7304.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "GameRant",
+          "url": "https://gamerant.com/gta-6-four-horsemen-ritual-room-code-location/"
+        },
+        {
+          "name": "Leonida Players",
+          "url": "https://leonidaplayers.com/guides/gta-6-four-horses-mystery-code-7304-tallaloko-cabin-secret-room-knife"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude-daily"
+    },
+    {
+      "id": "belville-cane",
+      "section": "north",
+      "title": "Белвилл: тростниковые поля ночью",
+      "hint": "Округ Леонард, тростник севернее Белвилла, между Амброзией и Уэйнинг-Сэндс. Ночью, около 03:30. Встань на грунтовке у поля, возьми фонарик, заходи вглубь и иди на звук.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "Leonida Players",
+          "url": "https://leonidaplayers.com/guides/gta-6-in-the-tall-grass-easter-egg-cane-fields-belville-night"
+        },
+        {
+          "name": "Middle East Gamer",
+          "url": "https://www.middleeastgamer.com/gta-6-in-the-tall-grass-easter-egg/"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude-daily"
+    },
+    {
+      "id": "big-day-115",
+      "section": "north",
+      "title": "Амброзия: номер 115 в мотеле Big Day",
+      "hint": "Мотель Big Day на US-35, сразу к северу от Амброзии, номер 115. Осмотри тумбочку. Сейф: 4242.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "Leonida Players",
+          "url": "https://leonidaplayers.com/guides/gta-6-big-day-motel-room-115-switch-pistol-safe-code-shiesty-mask"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude-daily"
+    },
+    {
+      "id": "cherry-popper",
+      "section": "north",
+      "title": "Грассриверс: фургон Cherry Popper, марка из Vice City",
+      "hint": "Угол Sweetbay Road и Seabell Avenue, днём. Красный фургон на стоянке у здания с огромным рожком. Открой обе задние двери и осмотри кузов. Нет фургона - приезжай днём ещё раз.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "Leonida Players",
+          "url": "https://leonidaplayers.com/guides/gta-6-ice-cream-truck-easter-egg-cherry-popper-t-shirt-grassrivers"
+        },
+        {
+          "name": "EverGet",
+          "url": "https://everget.net/en/posts/gta-6-cherry-popper-ice-cream-truck-and-free-t-shirt-location/"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude-daily"
+    },
+    {
+      "id": "ambrosia-pizza",
+      "section": "north",
+      "title": "Пицца на крыше в Амброзии: «Во все тяжкие»",
+      "hint": "Западный край Амброзии, дорога дугой за Gun Store. Зелёный дом, за ним водонапорная башня. Смотри на левую часть крыши.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "GameRant",
+          "url": "https://gamerant.com/gta-6-where-find-breaking-bad-easter-eggs-location/"
+        },
+        {
+          "name": "gta6wiki.eu",
+          "url": "https://gta6wiki.eu/easter-eggs/"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude-daily",
+      "kind": "poi"
     },
     {
       "id": "weeknd-house",
@@ -4401,6 +4568,37 @@
       "added_by": "claude",
       "chapter": 3,
       "chapter_note": "после миссии Here, Kitty Kitty"
+    },
+    {
+      "id": "decor-shutter",
+      "section": "city",
+      "title": "Decor District: склад на NE 17th Street ночью",
+      "hint": "Вайс-Сити, Decor District, NE 17th Street, у банкомата и автобусной остановки. Ночью и за Джейсона: ставня будет приоткрыта. Пролезь внутрь, осмотри стол. Готовься быстро жать Квадрат/X.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "GameRant",
+          "url": "https://gamerant.com/gta-6-killer-sex-robot-factory-sex-dolls-grand-theft-auto-6/"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude-daily"
+    },
+    {
+      "id": "capri-fountain",
+      "section": "city",
+      "title": "Капри: фонтан на юге города",
+      "hint": "Юг Капри, рядом с Gun Store. С главы 1, как только появится машина. Подойди к фонтану и попей. Повторить можно через несколько игровых дней.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "GameRant",
+          "url": "https://gamerant.com/gta-6-where-find-fountain-of-youth-location/"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude-daily",
+      "chapter": 1
     },
     {
       "id": "ult-enduro-kayak",

@@ -206,8 +206,8 @@
     },
     "tallaloko": {
       "title": "Millport: shore of Lake Tallaloko",
-      "hint": "North of Millport, Lummox County. Find the box with eyes.",
-      "ru": "60b3b63f"
+      "hint": "North of Millport, Lummox County, the excavation site to the right of the lake. Open container on the right side: find the box with eyes on the table and interact with it. Available right after the prologue.",
+      "ru": "967898d5"
     },
     "jacobs": {
       "title": "Millport, Jacob's tavern: a western about New Austin from RDR",
@@ -1250,6 +1250,56 @@
       "hint": "Finish the whole McKittrick chain and let Kyle live in the Buddy...? mission. Then go back on your own to the Farm Fix Meth Lab north of Belville, where you picked up the chemicals: there is no marker. Large building left of the gate, head for the stairs. Nothing there? Leave and return in a day or two. Safe in the upstairs office: 2121.",
       "note": "after the Buddy...? mission",
       "ru": "9cc5b20f"
+    },
+    "gellhorn-posters": {
+      "title": "Port Gellhorn: posters at the Starlet Motel",
+      "hint": "Poster at the Starlet Motel reception, then the warehouse across from Moses' garage: crawl in from the side and look at the photos. The places: junkyard east of Pay 'n' Spray, pink car PRTYGRL; trailer under the water tower in the north, floorboard; car in the pond by Wild Hog Point. Call the Tip Line after each. Do the finale while both Jason and Lucia are available.",
+      "ru": "aa9c962b"
+    },
+    "tallaloko-cabin": {
+      "title": "Lake Tallaloko: locked room in the house on the west shore",
+      "hint": "First read and photograph two emails: in the sunken lab southwest of the military base (scuba gear from Kenton, enter from below) and on the computer at Poppers, Watson Bay, back door. Then the house on the west shore of the lake, upstairs, keypad: 7304.",
+      "ru": "58d76165"
+    },
+    "belville-cane": {
+      "title": "Belville: cane fields at night",
+      "hint": "Leonard County, the cane north of Belville, between Ambrosia and Waning Sands. At night, around 03:30. Park on the dirt track by the field, take a flashlight, walk in deep and follow the sound.",
+      "ru": "844b7f73"
+    },
+    "big-day-115": {
+      "title": "Ambrosia: room 115 at the Big Day Motel",
+      "hint": "Big Day Motel on US-35, just north of Ambrosia, room 115. Check the nightstand. Safe: 4242.",
+      "ru": "e5891f0a"
+    },
+    "cherry-popper": {
+      "title": "Grassrivers: Cherry Popper truck, a brand from Vice City",
+      "hint": "Corner of Sweetbay Road and Seabell Avenue, daytime. Red truck in the lot by the building with the giant cone. Open both rear doors and look inside. No truck: come back another day.",
+      "ru": "387e1af9"
+    },
+    "ambrosia-pizza": {
+      "title": "Pizza on a roof in Ambrosia: Breaking Bad",
+      "hint": "Western edge of Ambrosia, the arched road past the Gun Store. Green house with a water tower behind it. Look at the left side of the roof.",
+      "ru": "9ff8b5a8"
+    },
+    "decor-shutter": {
+      "title": "Decor District: warehouse on NE 17th Street at night",
+      "hint": "Vice City, Decor District, NE 17th Street, by an ATM and a bus stop. At night and as Jason: the shutter is slightly open. Crawl in and check the desk. Be ready to mash {SQ}/X.",
+      "ru": "14bb3180"
+    },
+    "capri-fountain": {
+      "title": "Capri: fountain in the south of town",
+      "hint": "South Capri, near the Gun Store. From Chapter 1, as soon as you have a car. Walk up to the fountain and drink. You can repeat it after a few in-game days.",
+      "ru": "c6fb2a98"
+    },
+    "keylento-garage": {
+      "title": "Garage by Jason's house: Dexter",
+      "hint": "Key Lento, the garage by Jason's house. Walk up as Jason or Lucia and lift the white door. Look at the tables.",
+      "ru": "1c80f856"
+    },
+    "gloriana-dive": {
+      "title": "Gloriana Key: deep water to the southeast",
+      "hint": "The water southeast of Gloriana Key, a boat with divers sits over the spot. Take scuba gear, dive by the boat and swim straight to the bottom.",
+      "ru": "98a094d0"
     }
   },
   "waink": {
