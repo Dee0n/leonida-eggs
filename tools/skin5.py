@@ -33,7 +33,7 @@ MODERN = f"""
   ul.items {{ padding: 0; scrollbar-color: #8a949c transparent; }}
   .grp {{ background: rgba(0,0,0,.82); margin: 0 0 2px; padding: 6px 14px; font: 500 14px var(--ui); text-transform: none; letter-spacing: .01em; color: {M}; }}
   .it {{ background: var(--panel); margin-bottom: 2px; padding: 8px 14px; font: 400 17px/1.3 var(--body); letter-spacing: 0; }}
-  .it:hover {{ background: rgba(0,0,0,.8); }}
+  .it:not(.on):hover {{ background: rgba(0,0,0,.8); }}
   .it .mk {{ border-width: 1px; }}
   .it.on .mk {{ border-color: #555; color: #2d7a2d; }} .it.on.done .k {{ color: #555; }}
   .detail {{ border-top: 4px solid {M}; }}

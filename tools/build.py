@@ -58,11 +58,13 @@ def list_hint(sec: dict) -> str:
 
 
 def load_polls(data: dict) -> list:
-    """Опросы есть только у GTA 6: вопросы в них про неё."""
+    """Опросы этой игры; свои вопросы стоят перед общими для двух игр."""
     path = ROOT / "data" / "polls.json"
-    if game_of(data)["key"] != "gta6" or not path.is_file():
+    if not path.is_file():
         return []
-    return json.loads(path.read_text(encoding="utf-8"))
+    key = game_of(data)["key"]
+    polls = [p for p in json.loads(path.read_text(encoding="utf-8")) if key in p["games"]]
+    return polls if key == "gta6" else sorted(polls, key=lambda p: len(p["games"]))
 
 CONFIDENCE_TAGS = {"confirmed": "●", "single": "○", "rumor": "◇"}
 KINDS = ("egg", "poi")
@@ -1708,7 +1710,7 @@ def write_game(data: dict) -> None:
     url, base = f"{SITE_URL}{g['dir']}/", game_of(load_data())
     first = data["sections"][0]["id"]
     issues = f"{REPO_URL}/issues"
-    links = {"Главная": "./", "Наверх": "#", "Коды": "#cheats", "Пасхалки": f"#{first}", "Читы": "#cheats", "Версия для печати": "print.html",
+    links = {"Главная": "./", "Наверх": "#", "Коды": "#cheats", "Пасхалки": f"#{first}", "Читы": "#cheats", "Машины": "#cars", "Кнопки": "#controls", "Версия для печати": "print.html",
              "Файлы": f"{g['out']}.pdf", "Форум": issues, "Гостевая книга": issues, "Обсудить на форуме": issues,
              "Прислать пасхалку": f"{issues}/new", "GitHub": REPO_URL}
     n = len(data["entries"])

@@ -6,6 +6,7 @@ from __future__ import annotations
 import copy
 import sys
 import json
+import re
 import unittest
 from pathlib import Path
 
@@ -132,7 +133,24 @@ class PollsTests(unittest.TestCase):
         polls = json.loads((build.ROOT / "data" / "polls.json").read_text(encoding="utf-8"))
         for page in (build.render_html(data), build.render_modern(data)):
             for poll in polls:
-                self.assertIn(f'data-poll="{poll["id"]}"', page)
+                (self.assertIn if "gta6" in poll["games"] else self.assertNotIn)(f'data-poll="{poll["id"]}"', page)
+
+    def test_second_game_polls(self) -> None:
+        data = build.load_games()[1]
+        polls = json.loads((build.ROOT / "data" / "polls.json").read_text(encoding="utf-8"))
+        for page in (build.render_html(data), build.render_modern(data)):
+            for poll in polls:
+                (self.assertIn if "gta5" in poll["games"] else self.assertNotIn)(f'data-poll="{poll["id"]}"', page)
+
+    def test_site_has_no_dead_links(self) -> None:
+        for page in sorted((build.ROOT / "docs").rglob("*.html")):
+            text = page.read_text(encoding="utf-8")
+            body = re.sub(r"<script.*?</script>", "", text, flags=re.S)
+            ids = set(re.findall(r'(?:id|name)="([^"]+)"', text)) | {"top", ""}
+            for m in re.finditer(r'<a\b[^>]*href="#([^"]*)"[^>]*>', body):
+                self.assertIn(m[1], ids, page.name)
+                if not m[1] and "print" not in page.name:
+                    self.assertRegex(m[0], "data-mopen|class=", f"{page}: {m[0]}")
 
 
 class SeoTests(unittest.TestCase):
@@ -161,7 +179,7 @@ class GamesTests(unittest.TestCase):
         for page in pages:
             for e in data["entries"]:
                 self.assertIn(build.iconize(build.esc(e["title"])), page)
-            for alien in ("GTA 6", "ГТА 6", "data-poll=\"", "Бонусы Ultimate", "#chapters", "LEONIDA", "narod.ru"):
+            for alien in ("ГТА 6", "data-poll=\"platform", "Бонусы Ultimate", "#chapters", "LEONIDA", "narod.ru"):
                 self.assertNotIn(alien, page)
 
     def test_every_checklist_item_is_shown_and_markable(self) -> None:
