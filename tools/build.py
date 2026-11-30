@@ -18,6 +18,9 @@ import shutil
 import sys
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import skin5  # noqa: E402
+
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data" / "entries.json"
 OUT = ROOT / "out"
@@ -26,9 +29,13 @@ OUT = ROOT / "out"
 # Номера записей (id) общие на весь сайт: по ним хранятся отметки «найдено».
 GAMES = {
     "Grand Theft Auto VI": {"key": "gta6", "data": DATA, "short": "GTA 6", "ru": "ГТА 6", "file": "GTA%20VI",
-                            "platforms": "PS5 / Xbox Series", "dir": "", "out": "leonida_easter_eggs", "lists": "Сканы WAiNK"},
+                            "platforms": "PS5 / Xbox Series", "dir": "", "out": "leonida_easter_eggs", "lists": "Сканы WAiNK",
+                            "brand": "LEONIDA", "host": ".narod.ru", "best": "Internet Explorer 6.0 при разрешении 1024x768",
+                            "cnt": ("1024x768", "IE 6.0"), "color": ("#003366", "#1d5674"), "skin": ("", "", "")},
     "Grand Theft Auto V": {"key": "gta5", "data": ROOT / "data" / "gta5.json", "short": "GTA 5", "ru": "ГТА 5", "file": "GTA%20V",
-                           "platforms": "PS3 / PS4 / PS5 / Xbox / PC", "dir": "gta5", "out": "gta5_easter_eggs", "lists": "Собирательство"},
+                           "platforms": "PS3 / PS4 / PS5 / Xbox / PC", "dir": "gta5", "out": "gta5_easter_eggs", "lists": "Собирательство",
+                           "brand": "LOS SANTOS", "host": ".ucoz.ru", "best": "Google Chrome при разрешении 1920x1080",
+                           "cnt": ("1920x1080", "Full HD"), "color": ("#0c0d0f", "#0c0d0f"), "skin": (skin5.OLD, skin5.MODERN, skin5.MODERN_PRINT)},
 }
 
 
@@ -521,14 +528,14 @@ def render_html(data: dict, links: dict | None = None, img_prefix: str = "../",
         return (f'<div class="th"><a class="zoom" href="{url}" target="_blank"><img src="{url}" alt="" loading="lazy"></a>'
                 f'{cap}(нажми для увеличения)</div>')
 
-    title = f"Коды к игре {meta['game']} :: LEONIDA-CHEATS"
+    title = f"Коды к игре {meta['game']} :: {game_of(data)['brand']}-CHEATS"
     P: list[str] = []
     add = P.append
     add('<!DOCTYPE html>\n<html lang="ru" data-theme="old">\n<head>\n<meta charset="utf-8">\n')
-    add('<meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#003366">')
-    add(f"<title>{esc(title)}</title>\n{THEME_JS}<style>{SITE_CSS}{BTN_CSS}</style>\n</head>\n<body>\n<a name=\"top\"></a>\n")
+    add('<meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="' + game_of(data)["color"][0] + '">')
+    add(f"<title>{esc(title)}</title>\n{THEME_JS}<style>{SITE_CSS}{BTN_CSS}{game_of(data)["skin"][0]}</style>\n</head>\n<body>\n<a name=\"top\"></a>\n")
     add('<table class="main"><tr><td colspan="2" class="top">'
-        '<div class="logo">LEONIDA<span>-CHEATS</span> <small>.narod.ru</small></div>'
+        f'<div class="logo">{game_of(data)["brand"]}<span>-CHEATS</span> <small>{game_of(data)["host"]}</small></div>'
         '<div class="slogan">Коды, секреты и пасхалки к ' + game_of(data)["ru"] + '. Без спойлеров.</div></td></tr>\n')
     nav = [lnk("Главная"), lnk("Пасхалки")]
     nav += [lnk(n, t) for n, t, sid in (("Машины", None, "cars"), ("Ultimate", "Бонусы Ultimate", "ultimate"), ("Читы", None, "cheats"))
@@ -596,9 +603,9 @@ def render_html(data: dict, links: dict | None = None, img_prefix: str = "../",
     add('<div class="box"><div class="bt">Случайная пасхалка</div><div class="bb" id="rnd">'
         f'<a href="#{esc(data["sections"][0]["id"])}">Обнови страницу</a></div></div>\n')
     add(f'<span class="cnt c1"><b>{len(numbered):06d}</b>записей</span> '
-        f'<span class="cnt c2"><b>LEONIDA</b>TOP 100</span> '
+        f'<span class="cnt c2"><b>{game_of(data)["brand"]}</b>TOP 100</span> '
         f'<span class="cnt c1" id="stars"><b>&#9733; ...</b>на GitHub</span> '
-        f'<span class="cnt c2"><b>1024x768</b>IE 6.0</span>\n')
+        f'<span class="cnt c2"><b>{game_of(data)["cnt"][0]}</b>{game_of(data)["cnt"][1]}</span>\n')
     add("<script>var POOL=" + pool_js + ";</script>\n")
     add("</td>\n")
 
@@ -669,9 +676,9 @@ def render_html(data: dict, links: dict | None = None, img_prefix: str = "../",
         add(" | ".join(f'<a href="{esc(u)}">{esc(n)}</a>' for n, u in sources))
         add("</p></details>\n")
     add("</td></tr>\n")
-    add(f'<tr><td colspan="2" class="foot">&copy; 2026 LEONIDA-CHEATS. При копировании материалов ссылка на сайт '
+    add(f'<tr><td colspan="2" class="foot">&copy; 2026 {game_of(data)["brand"]}-CHEATS. При копировании материалов ссылка на сайт '
         f'обязательна.<br>Последнее обновление: {d}.{m}.{y} | {lnk("Прислать пасхалку")} | '
-        f'{lnk("Форум")}<br>Сайт лучше всего смотрится в Internet Explorer 6.0 при разрешении 1024x768</td></tr>\n')
+        f'{lnk("Форум")}<br>Сайт лучше всего смотрится в {game_of(data)["best"]}</td></tr>\n')
     add('<a class="totop" href="#top">&uarr; Меню</a>\n' + OLD_MOBILE_JS + MARKS_JS.replace("__POLLS_API__", POLLS_API))
     add("</table>\n" + POLL_JS.replace("__POLLS_API__", POLLS_API) + "</body>\n</html>\n")
     return "".join(P)
@@ -976,6 +983,7 @@ MODERN_PRINT_CSS = """
   @page { size: A4 portrait; margin: 11mm 11mm 13mm;
     @bottom-left { content: "__FOOT__"; font: 7.5pt "PT Sans", Arial, sans-serif; color: #667; }
     @bottom-right { content: counter(page) " / " counter(pages); font: 700 8pt "PT Sans Narrow", Arial, sans-serif; color: #141a2e; } }
+  html { background: #fff; color-scheme: light; }
   * { box-sizing: border-box; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
   body { margin: 0; font: 8.7pt/1.38 "PT Sans", Arial, sans-serif; color: #141a2e; }
   .hud { background: #141a2e; color: #fff; padding: 3mm 4mm 0; margin-bottom: 3mm; }
@@ -1050,13 +1058,14 @@ def render_modern(data: dict, links: dict | None = None, img_prefix: str = "../"
 
     P: list[str] = []
     add = P.append
-    title = f"LEONIDA: пасхалки, коды и секреты {meta['game']}"
+    title = f"{game_of(data)['brand']}: пасхалки, коды и секреты {meta['game']}"
     add('<!DOCTYPE html>\n<html lang="ru" data-theme="modern">\n<head>\n<meta charset="utf-8">\n'
         '<meta name="viewport" content="width=device-width, initial-scale=1">\n')
 
+    fonts = skin5.FONTS if game_of(data)["skin"][1] else GFONTS
     if print_mode:
-        css = MODERN_PRINT_CSS.replace('"__FOOT__"', css_string(footer_url or f"LEONIDA · {meta['game']}"))
-        add(f"<title>{esc(title)}</title>\n{GFONTS}<style>{css}{BTN_CSS}</style>\n</head>\n<body>\n")
+        css = MODERN_PRINT_CSS.replace('"__FOOT__"', css_string(footer_url or f"{game_of(data)['brand']} · {meta['game']}"))
+        add(f"<title>{esc(title)}</title>\n{fonts}<style>{css}{BTN_CSS}{game_of(data)["skin"][2]}</style>\n</head>\n<body>\n")
         add(f'<div class="hud"><div class="r1"><h1>Пасхалки {game_of(data)["short"]}</h1>'
             f'<span class="meta">Выпуск №{meta["issue"]} · {d}.{m}.{y} · <b>{len(numbered)} записей</b></span></div>'
             '<div class="tabs">' + "".join(f"<span>{esc(name[s_['id']])}</span>" for s_ in secs) + "</div></div>\n")
@@ -1090,8 +1099,8 @@ def render_modern(data: dict, links: dict | None = None, img_prefix: str = "../"
         add("</div>\n</body>\n</html>\n")
         return "".join(P)
 
-    add('<meta name="theme-color" content="#1d5674">\n')
-    add(f"<title>{esc(title)}</title>\n{GFONTS}{THEME_JS}<style>{MODERN_CSS}{BTN_CSS}</style>\n</head>\n<body>\n")
+    add(f'<meta name="theme-color" content="{game_of(data)["color"][1]}">\n')
+    add(f"<title>{esc(title)}</title>\n{fonts}{THEME_JS}<style>{MODERN_CSS}{BTN_CSS}{game_of(data)["skin"][1]}</style>\n</head>\n<body>\n")
 
     def kind_of(e: dict) -> str:
         if e["section"] in ("cheats", "controls", "cars", "ultimate", "weapons", "events"):
@@ -1421,7 +1430,7 @@ def render_print_html(data: dict, images: bool = True, links: dict | None = None
     for num, e in numbered:
         by_section.setdefault(e["section"], []).append((num, e))
 
-    page_title = f"Коды к игре {meta['game']} :: LEONIDA-CHEATS.narod.ru"
+    page_title = f"Коды к игре {meta['game']} :: {game_of(data)['brand']}-CHEATS{game_of(data)['host']}"
     file_name = f"{game_of(data)['file']}%20-%20kody%20{meta['issue']}.htm"
     y, m, d = str(meta["date"]).split("-")
     css = (
@@ -1438,7 +1447,7 @@ def render_print_html(data: dict, images: bool = True, links: dict | None = None
     add("<style>" + css + BTN_CSS + "</style>\n</head>\n<body>\n")
     nav = ["Главная", "Пасхалки"] + [n for n, sid in (("Машины", "cars"), ("Читы", "cheats"), ("Кнопки", "controls"), ("WAiNK", "waink"))
                                      if has_section(data, sid)] + ["Файлы", "Форум", "Гостевая книга"]
-    add('<table class="site"><tr><td class="logo">LEONIDA<i>-CHEATS</i><small>.narod.ru</small></td>'
+    add(f'<table class="site"><tr><td class="logo">{game_of(data)["brand"]}<i>-CHEATS</i><small>{game_of(data)["host"]}</small></td>'
         '<td class="slogan">коды, секреты, пасхалки, прохождения</td></tr></table>\n')
     add('<div class="nav">' + " | ".join(lnk(n) for n in nav) + "</div>\n")
     add(f'<div class="crumbs">{lnk("Главная")} &raquo; {lnk("Пасхалки")} &raquo; {game_of(data)["platforms"]} &raquo; '
@@ -1468,8 +1477,12 @@ def render_print_html(data: dict, images: bool = True, links: dict | None = None
             add(f"<h2>{esc(sec['title'])}</h2>\n")
             if sec.get("hint"):
                 add(f'<p class="legend">{esc(sec["hint"])}</p>\n')
+            if sec.get("hint"):
+                add('<div style="columns:2;column-gap:6mm">')
             for item in items:
                 add(f'<div class="ci">[&nbsp;&nbsp;] {esc(item)}</div>\n')
+            if sec.get("hint"):
+                add("</div>")
             if pic(sec):
                 src = f'{img_prefix}{esc(sec["image"])}'
                 add(f'<div class="mapfig"><a href="{src}" target="_blank"><img class="map" src="{src}" alt=""></a>'
@@ -1500,7 +1513,7 @@ def render_print_html(data: dict, images: bool = True, links: dict | None = None
     add('<div class="clr"></div><hr>\n<div class="bottom">')
     add(f'<p>[ {lnk("Наверх")} ] &nbsp; [ {lnk("Обсудить на форуме")} ] &nbsp; '
         f'[ {lnk("Версия для печати")} ] &nbsp; [ {lnk("Прислать пасхалку")} ]</p>')
-    add(f"<p>&copy; 2026 LEONIDA-CHEATS. Последнее обновление: {d}.{m}.{y}</p></div>\n")
+    add(f"<p>&copy; 2026 {game_of(data)['brand']}-CHEATS. Последнее обновление: {d}.{m}.{y}</p></div>\n")
     add("</body>\n</html>\n")
     return "".join(parts)
 
@@ -1699,7 +1712,7 @@ def write_game(data: dict) -> None:
              "Файлы": f"{g['out']}.pdf", "Форум": issues, "Гостевая книга": issues, "Обсудить на форуме": issues,
              "Прислать пасхалку": f"{issues}/new", "GitHub": REPO_URL}
     n = len(data["entries"])
-    title = f"Пасхалки {g['ru']} ({g['short']}) и чит-коды: где найти, что нажать - LEONIDA"
+    title = f"Пасхалки {g['ru']} ({g['short']}) и чит-коды: где найти, что нажать - {g['brand']}"
     desc = f"{n} подсказок по {g['ru']} ({g['short']}) на русском: пасхалки, машины, чек-листы, чит-коды для PlayStation, Xbox и ПК. Без спойлеров."
     noindex = '<meta name="robots" content="noindex, follow">'
 
@@ -1708,7 +1721,7 @@ def write_game(data: dict) -> None:
         path.write_text(seo.with_head(page, head_title, tags), encoding="utf-8")
         return path
 
-    head = seo.head(url, title, desc, SITE_URL)
+    head = seo.head(url, title, desc, SITE_URL).replace("og.png", "og5.png").replace('content="LEONIDA"', f'content="{g["brand"]}"')
     save("index.html", render_html(data, links=dict(links, **{"Современная версия": "modern.html", "Другая игра": (base["short"], "../")}),
                                    img_prefix="../", need_credit=True), title, head)
     save("modern.html", render_modern(data, links=dict(links, **{"Печать": "print-modern.html", "PDF": f"{g['out']}_modern.pdf",
@@ -1719,7 +1732,7 @@ def write_game(data: dict) -> None:
     pages = (("print.html", render_print_html(data, links=plinks, img_prefix="../", need_credit=True, footer_url=url + "print.html"), f"{g['out']}.pdf"),
              ("print-modern.html", render_modern(data, img_prefix="../", need_credit=True, print_mode=True, footer_url=url + "modern.html"), f"{g['out']}_modern.pdf"))
     for name, page, pdf in pages:
-        path = save(name, page, f"{g['short']}: версия для печати - LEONIDA", noindex)
+        path = save(name, page, f"{g['short']}: версия для печати - {g['brand']}", noindex)
         print(f"Готово: {out / pdf}" if make_pdf(path, out / pdf) else f"PDF не собран: {pdf}")
     (out / f"{g['out']}.txt").write_text(render_txt(data), encoding="utf-8")
     print(f"Готово: {out / 'index.html'}")

@@ -161,7 +161,7 @@ class GamesTests(unittest.TestCase):
         for page in pages:
             for e in data["entries"]:
                 self.assertIn(build.iconize(build.esc(e["title"])), page)
-            for alien in ("GTA 6", "ГТА 6", "data-poll=\"", "Бонусы Ultimate", "#chapters"):
+            for alien in ("GTA 6", "ГТА 6", "data-poll=\"", "Бонусы Ultimate", "#chapters", "LEONIDA", "narod.ru"):
                 self.assertNotIn(alien, page)
 
     def test_every_checklist_item_is_shown_and_markable(self) -> None:
