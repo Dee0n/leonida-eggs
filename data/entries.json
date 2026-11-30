@@ -277,12 +277,7 @@
       ],
       "added": "2026-11-24",
       "added_by": "lead",
-      "kind": "poi",
-      "image": "images/rx-men.jpg",
-      "image_source": {
-        "name": "Beebom",
-        "url": "https://beebom.com/gta-6-easter-eggs/"
-      }
+      "kind": "poi"
     },
     {
       "id": "parrot",
@@ -356,12 +351,7 @@
       ],
       "added": "2026-11-24",
       "added_by": "lead",
-      "chapter": 1,
-      "image": "images/paraglider.jpg",
-      "image_source": {
-        "name": "Beebom",
-        "url": "https://beebom.com/gta-6-easter-eggs/"
-      }
+      "chapter": 1
     },
     {
       "id": "base-jump",
@@ -463,12 +453,7 @@
         }
       ],
       "added": "2026-11-25",
-      "added_by": "claude-daily",
-      "image": "images/capri-warehouse.jpg",
-      "image_source": {
-        "name": "Beebom",
-        "url": "https://beebom.com/gta-6-easter-eggs/"
-      }
+      "added_by": "claude-daily"
     },
     {
       "id": "keylento-garage",
@@ -1076,12 +1061,7 @@
       ],
       "added": "2026-11-24",
       "added_by": "lead",
-      "kind": "poi",
-      "image": "images/pineapple.jpg",
-      "image_source": {
-        "name": "Beebom",
-        "url": "https://beebom.com/gta-6-easter-eggs/"
-      }
+      "kind": "poi"
     },
     {
       "id": "freddie",
@@ -1177,12 +1157,7 @@
         }
       ],
       "added": "2026-11-24",
-      "added_by": "lead",
-      "image": "images/lighthouse.jpg",
-      "image_source": {
-        "name": "Beebom",
-        "url": "https://beebom.com/gta-6-easter-eggs/"
-      }
+      "added_by": "lead"
     },
     {
       "id": "signpost",
@@ -2941,12 +2916,7 @@
         }
       ],
       "added": "2026-11-27",
-      "added_by": "lead",
-      "image": "images/car-bugatti.jpg",
-      "image_source": {
-        "name": "Detonated",
-        "url": "https://detonated.com/gta-6-best-car-locations/"
-      }
+      "added_by": "lead"
     },
     {
       "id": "car-gold-aventador",
@@ -2961,12 +2931,7 @@
         }
       ],
       "added": "2026-11-27",
-      "added_by": "lead",
-      "image": "images/car-gold-aventador.jpg",
-      "image_source": {
-        "name": "Detonated",
-        "url": "https://detonated.com/gta-6-best-car-locations/"
-      }
+      "added_by": "lead"
     },
     {
       "id": "car-itali-rsx",
@@ -2999,12 +2964,7 @@
       "added": "2026-11-27",
       "added_by": "lead",
       "chapter": 3,
-      "chapter_note": "нужен Key Cloner",
-      "image": "images/car-itali-rsx.jpg",
-      "image_source": {
-        "name": "Detonated",
-        "url": "https://detonated.com/gta-6-best-car-locations/"
-      }
+      "chapter_note": "нужен Key Cloner"
     },
     {
       "id": "car-ruby-emerus",
@@ -3023,12 +2983,7 @@
         }
       ],
       "added": "2026-11-27",
-      "added_by": "lead",
-      "image": "images/car-ruby-emerus.jpg",
-      "image_source": {
-        "name": "Detonated",
-        "url": "https://detonated.com/gta-6-best-car-locations/"
-      }
+      "added_by": "lead"
     },
     {
       "id": "car-nitro-muscle",
@@ -3043,12 +2998,7 @@
         }
       ],
       "added": "2026-11-27",
-      "added_by": "lead",
-      "image": "images/car-nitro-muscle.jpg",
-      "image_source": {
-        "name": "Detonated",
-        "url": "https://detonated.com/gta-6-best-car-locations/"
-      }
+      "added_by": "lead"
     },
     {
       "id": "car-purple-mclaren",
@@ -3067,12 +3017,7 @@
         }
       ],
       "added": "2026-11-27",
-      "added_by": "lead",
-      "image": "images/car-purple-mclaren.jpg",
-      "image_source": {
-        "name": "Detonated",
-        "url": "https://detonated.com/gta-6-best-car-locations/"
-      }
+      "added_by": "lead"
     },
     {
       "id": "car-drift-elegy",
@@ -3091,12 +3036,7 @@
         }
       ],
       "added": "2026-11-27",
-      "added_by": "lead",
-      "image": "images/car-drift-elegy.jpg",
-      "image_source": {
-        "name": "Detonated",
-        "url": "https://detonated.com/gta-6-best-car-locations/"
-      }
+      "added_by": "lead"
     },
     {
       "id": "car-gold-torus",
@@ -3111,12 +3051,7 @@
         }
       ],
       "added": "2026-11-27",
-      "added_by": "lead",
-      "image": "images/car-gold-torus.jpg",
-      "image_source": {
-        "name": "Detonated",
-        "url": "https://detonated.com/gta-6-best-car-locations/"
-      }
+      "added_by": "lead"
     },
     {
       "id": "car-leopard",
@@ -3135,12 +3070,7 @@
         }
       ],
       "added": "2026-11-27",
-      "added_by": "lead",
-      "image": "images/car-leopard.jpg",
-      "image_source": {
-        "name": "Detonated",
-        "url": "https://detonated.com/gta-6-best-car-locations/"
-      }
+      "added_by": "lead"
     },
     {
       "id": "car-hogstars",
@@ -3172,12 +3102,7 @@
       "added": "2026-11-27",
       "added_by": "lead",
       "chapter": 3,
-      "chapter_note": "нужен Key Cloner",
-      "image": "images/car-nfs.jpg",
-      "image_source": {
-        "name": "Detonated",
-        "url": "https://detonated.com/gta-6-best-car-locations/"
-      }
+      "chapter_note": "нужен Key Cloner"
     },
     {
       "id": "car-orange-merc",
@@ -3192,12 +3117,7 @@
         }
       ],
       "added": "2026-11-27",
-      "added_by": "lead",
-      "image": "images/car-orange-merc.jpg",
-      "image_source": {
-        "name": "Detonated",
-        "url": "https://detonated.com/gta-6-best-car-locations/"
-      }
+      "added_by": "lead"
     },
     {
       "id": "car-pink-lowrider",
@@ -3212,12 +3132,7 @@
         }
       ],
       "added": "2026-11-27",
-      "added_by": "lead",
-      "image": "images/car-pink-lowrider.jpg",
-      "image_source": {
-        "name": "Detonated",
-        "url": "https://detonated.com/gta-6-best-car-locations/"
-      }
+      "added_by": "lead"
     },
     {
       "id": "car-urus",
@@ -3232,12 +3147,7 @@
         }
       ],
       "added": "2026-11-27",
-      "added_by": "lead",
-      "image": "images/car-urus.jpg",
-      "image_source": {
-        "name": "Detonated",
-        "url": "https://detonated.com/gta-6-best-car-locations/"
-      }
+      "added_by": "lead"
     },
     {
       "id": "car-firebird",
@@ -3252,12 +3162,7 @@
         }
       ],
       "added": "2026-11-27",
-      "added_by": "lead",
-      "image": "images/car-firebird.jpg",
-      "image_source": {
-        "name": "Detonated",
-        "url": "https://detonated.com/gta-6-best-car-locations/"
-      }
+      "added_by": "lead"
     },
     {
       "id": "car-anime-skyline",
@@ -3272,12 +3177,7 @@
         }
       ],
       "added": "2026-11-27",
-      "added_by": "lead",
-      "image": "images/car-anime-skyline.jpg",
-      "image_source": {
-        "name": "Detonated",
-        "url": "https://detonated.com/gta-6-best-car-locations/"
-      }
+      "added_by": "lead"
     },
     {
       "id": "car-kamacho",
@@ -3296,12 +3196,7 @@
         }
       ],
       "added": "2026-11-27",
-      "added_by": "lead",
-      "image": "images/car-kamacho.jpg",
-      "image_source": {
-        "name": "Detonated",
-        "url": "https://detonated.com/gta-6-best-car-locations/"
-      }
+      "added_by": "lead"
     },
     {
       "id": "car-cherry-chino",
@@ -3316,12 +3211,7 @@
         }
       ],
       "added": "2026-11-27",
-      "added_by": "lead",
-      "image": "images/car-cherry-chino.jpg",
-      "image_source": {
-        "name": "Detonated",
-        "url": "https://detonated.com/gta-6-best-car-locations/"
-      }
+      "added_by": "lead"
     },
     {
       "id": "car-avarus",
@@ -3336,12 +3226,7 @@
         }
       ],
       "added": "2026-11-27",
-      "added_by": "lead",
-      "image": "images/car-avarus.jpg",
-      "image_source": {
-        "name": "Detonated",
-        "url": "https://detonated.com/gta-6-best-car-locations/"
-      }
+      "added_by": "lead"
     },
     {
       "id": "car-sandking",
@@ -3356,12 +3241,7 @@
         }
       ],
       "added": "2026-11-27",
-      "added_by": "lead",
-      "image": "images/car-sandking.jpg",
-      "image_source": {
-        "name": "Detonated",
-        "url": "https://detonated.com/gta-6-best-car-locations/"
-      }
+      "added_by": "lead"
     },
     {
       "id": "car-dom-charger",
@@ -3376,12 +3256,7 @@
         }
       ],
       "added": "2026-11-27",
-      "added_by": "lead",
-      "image": "images/car-dom-charger.jpg",
-      "image_source": {
-        "name": "Detonated",
-        "url": "https://detonated.com/gta-6-best-car-locations/"
-      }
+      "added_by": "lead"
     },
     {
       "id": "car-vamos-grayson",
@@ -3441,12 +3316,7 @@
         }
       ],
       "added": "2026-11-27",
-      "added_by": "lead",
-      "image": "images/car-gold-rolls.jpg",
-      "image_source": {
-        "name": "Detonated",
-        "url": "https://detonated.com/gta-6-best-car-locations/"
-      }
+      "added_by": "lead"
     },
     {
       "id": "car-ecto",
@@ -3461,12 +3331,7 @@
         }
       ],
       "added": "2026-11-27",
-      "added_by": "lead",
-      "image": "images/car-ecto.jpg",
-      "image_source": {
-        "name": "Detonated",
-        "url": "https://detonated.com/gta-6-best-car-locations/"
-      }
+      "added_by": "lead"
     },
     {
       "id": "car-buccaneer",
@@ -3485,12 +3350,7 @@
         }
       ],
       "added": "2026-11-27",
-      "added_by": "lead",
-      "image": "images/car-buccaneer.jpg",
-      "image_source": {
-        "name": "Detonated",
-        "url": "https://detonated.com/gta-6-best-car-locations/"
-      }
+      "added_by": "lead"
     },
     {
       "id": "car-pink-porsche",
@@ -3511,12 +3371,7 @@
       "added": "2026-11-27",
       "added_by": "lead",
       "chapter": 3,
-      "chapter_note": "только в главе 3",
-      "image": "images/car-pink-porsche.jpg",
-      "image_source": {
-        "name": "Detonated",
-        "url": "https://detonated.com/gta-6-best-car-locations/"
-      }
+      "chapter_note": "только в главе 3"
     },
     {
       "id": "car-infernus",
@@ -3549,12 +3404,7 @@
       "added": "2026-11-27",
       "added_by": "lead",
       "chapter": 3,
-      "chapter_note": "Randy's Wish List",
-      "image": "images/car-infernus.jpg",
-      "image_source": {
-        "name": "Insider Gaming",
-        "url": "https://insider-gaming.com/where-to-find-all-of-randys-wishlist-supercars-in-gta-6-car-locations-tips/"
-      }
+      "chapter_note": "Randy's Wish List"
     },
     {
       "id": "car-vitello",
@@ -3583,12 +3433,7 @@
       "added": "2026-11-27",
       "added_by": "lead",
       "chapter": 3,
-      "chapter_note": "Randy's Wish List",
-      "image": "images/car-vitello.jpg",
-      "image_source": {
-        "name": "Insider Gaming",
-        "url": "https://insider-gaming.com/where-to-find-all-of-randys-wishlist-supercars-in-gta-6-car-locations-tips/"
-      }
+      "chapter_note": "Randy's Wish List"
     },
     {
       "id": "car-hellfire",
@@ -3613,12 +3458,7 @@
       "added": "2026-11-27",
       "added_by": "lead",
       "chapter": 3,
-      "chapter_note": "Randy's Wish List",
-      "image": "images/car-hellfire.jpg",
-      "image_source": {
-        "name": "Insider Gaming",
-        "url": "https://insider-gaming.com/where-to-find-all-of-randys-wishlist-supercars-in-gta-6-car-locations-tips/"
-      }
+      "chapter_note": "Randy's Wish List"
     },
     {
       "id": "car-penumbra-ff",
@@ -3641,12 +3481,7 @@
         }
       ],
       "added": "2026-11-29",
-      "added_by": "claude",
-      "image": "images/car-penumbra-ff.jpg",
-      "image_source": {
-        "name": "Detonated",
-        "url": "https://detonated.com/gta-6-best-car-locations/"
-      }
+      "added_by": "claude"
     },
     {
       "id": "car-thrax-starfish",
@@ -3685,12 +3520,7 @@
       ],
       "added": "2026-11-29",
       "added_by": "claude",
-      "chapter": 3,
-      "image": "images/car-black-emerus.jpg",
-      "image_source": {
-        "name": "Detonated",
-        "url": "https://detonated.com/gta-6-best-car-locations/"
-      }
+      "chapter": 3
     },
     {
       "id": "car-firebug-dominator",
@@ -3858,12 +3688,7 @@
       ],
       "added": "2026-11-29",
       "added_by": "claude",
-      "chapter": 3,
-      "image": "images/car-randy-tempesta.jpg",
-      "image_source": {
-        "name": "Insider Gaming",
-        "url": "https://insider-gaming.com/where-to-find-all-of-randys-wishlist-supercars-in-gta-6-car-locations-tips/"
-      }
+      "chapter": 3
     },
     {
       "id": "car-randy-paragon",
@@ -3895,12 +3720,7 @@
       ],
       "added": "2026-11-29",
       "added_by": "claude",
-      "chapter": 3,
-      "image": "images/car-randy-paragon.jpg",
-      "image_source": {
-        "name": "Insider Gaming",
-        "url": "https://insider-gaming.com/where-to-find-all-of-randys-wishlist-supercars-in-gta-6-car-locations-tips/"
-      }
+      "chapter": 3
     },
     {
       "id": "car-randy-toros",
@@ -3932,12 +3752,7 @@
       ],
       "added": "2026-11-29",
       "added_by": "claude",
-      "chapter": 3,
-      "image": "images/car-randy-toros.jpg",
-      "image_source": {
-        "name": "Insider Gaming",
-        "url": "https://insider-gaming.com/where-to-find-all-of-randys-wishlist-supercars-in-gta-6-car-locations-tips/"
-      }
+      "chapter": 3
     },
     {
       "id": "car-randy-furia",
@@ -3965,12 +3780,7 @@
       ],
       "added": "2026-11-29",
       "added_by": "claude",
-      "chapter": 3,
-      "image": "images/car-randy-furia.jpg",
-      "image_source": {
-        "name": "Insider Gaming",
-        "url": "https://insider-gaming.com/where-to-find-all-of-randys-wishlist-supercars-in-gta-6-car-locations-tips/"
-      }
+      "chapter": 3
     },
     {
       "id": "car-randy-banshee",
@@ -4027,12 +3837,7 @@
       ],
       "added": "2026-11-29",
       "added_by": "claude",
-      "chapter": 3,
-      "image": "images/car-randy-growler.jpg",
-      "image_source": {
-        "name": "Insider Gaming",
-        "url": "https://insider-gaming.com/where-to-find-all-of-randys-wishlist-supercars-in-gta-6-car-locations-tips/"
-      }
+      "chapter": 3
     },
     {
       "id": "car-randy-jugular",
@@ -4056,12 +3861,7 @@
       ],
       "added": "2026-11-29",
       "added_by": "claude",
-      "chapter": 3,
-      "image": "images/car-randy-jugular.jpg",
-      "image_source": {
-        "name": "PowerPyx",
-        "url": "https://www.powerpyx.com/gta-6-randys-wish-list-car-locations-walkthrough/"
-      }
+      "chapter": 3
     },
     {
       "id": "car-randy-windsor",
@@ -4089,12 +3889,7 @@
       ],
       "added": "2026-11-29",
       "added_by": "claude",
-      "chapter": 3,
-      "image": "images/car-randy-windsor.jpg",
-      "image_source": {
-        "name": "Insider Gaming",
-        "url": "https://insider-gaming.com/where-to-find-all-of-randys-wishlist-supercars-in-gta-6-car-locations-tips/"
-      }
+      "chapter": 3
     },
     {
       "id": "car-randy-jubilee",
@@ -4114,12 +3909,7 @@
       ],
       "added": "2026-11-29",
       "added_by": "claude",
-      "chapter": 3,
-      "image": "images/car-randy-jubilee.jpg",
-      "image_source": {
-        "name": "Insider Gaming",
-        "url": "https://insider-gaming.com/where-to-find-all-of-randys-wishlist-supercars-in-gta-6-car-locations-tips/"
-      }
+      "chapter": 3
     },
     {
       "id": "car-randy-dubsta",
@@ -4139,12 +3929,7 @@
       ],
       "added": "2026-11-29",
       "added_by": "claude",
-      "chapter": 3,
-      "image": "images/car-randy-dubsta.jpg",
-      "image_source": {
-        "name": "PowerPyx",
-        "url": "https://www.powerpyx.com/gta-6-randys-wish-list-car-locations-walkthrough/"
-      }
+      "chapter": 3
     },
     {
       "id": "car-randy-baller",
@@ -4172,12 +3957,7 @@
       ],
       "added": "2026-11-29",
       "added_by": "claude",
-      "chapter": 3,
-      "image": "images/car-randy-baller.jpg",
-      "image_source": {
-        "name": "Insider Gaming",
-        "url": "https://insider-gaming.com/where-to-find-all-of-randys-wishlist-supercars-in-gta-6-car-locations-tips/"
-      }
+      "chapter": 3
     },
     {
       "id": "car-randy-carbonizzare",
@@ -4261,12 +4041,7 @@
       ],
       "added": "2026-11-29",
       "added_by": "claude",
-      "chapter": 3,
-      "image": "images/car-randy-thrax.jpg",
-      "image_source": {
-        "name": "Insider Gaming",
-        "url": "https://insider-gaming.com/where-to-find-all-of-randys-wishlist-supercars-in-gta-6-car-locations-tips/"
-      }
+      "chapter": 3
     },
     {
       "id": "car-coquette-d10",
@@ -4290,12 +4065,7 @@
       ],
       "added": "2026-11-29",
       "added_by": "claude",
-      "chapter": 3,
-      "image": "images/car-coquette-d10.jpg",
-      "image_source": {
-        "name": "Insider Gaming",
-        "url": "https://insider-gaming.com/where-to-find-all-of-randys-wishlist-supercars-in-gta-6-car-locations-tips/"
-      }
+      "chapter": 3
     },
     {
       "id": "car-mamba-gt",
@@ -4319,12 +4089,7 @@
       ],
       "added": "2026-11-29",
       "added_by": "claude",
-      "chapter": 4,
-      "image": "images/car-mamba-gt.jpg",
-      "image_source": {
-        "name": "Insider Gaming",
-        "url": "https://insider-gaming.com/where-to-find-all-of-randys-wishlist-supercars-in-gta-6-car-locations-tips/"
-      }
+      "chapter": 4
     },
     {
       "id": "car-stolen-valor",
@@ -4434,12 +4199,7 @@
         }
       ],
       "added": "2026-11-27",
-      "added_by": "lead",
-      "image": "images/merman.jpg",
-      "image_source": {
-        "name": "Beebom",
-        "url": "https://beebom.com/gta-6-easter-eggs/"
-      }
+      "added_by": "lead"
     },
     {
       "id": "gloriana-dive",
@@ -4474,12 +4234,7 @@
       ],
       "added": "2026-11-27",
       "added_by": "lead",
-      "kind": "poi",
-      "image": "images/mcclane.jpg",
-      "image_source": {
-        "name": "Beebom",
-        "url": "https://beebom.com/gta-6-easter-eggs/"
-      }
+      "kind": "poi"
     },
     {
       "id": "tyrone-spin",
@@ -4633,12 +4388,7 @@
       ],
       "added": "2026-11-27",
       "added_by": "lead",
-      "kind": "poi",
-      "image": "images/weeknd-house.jpg",
-      "image_source": {
-        "name": "Beebom",
-        "url": "https://beebom.com/gta-6-easter-eggs/"
-      }
+      "kind": "poi"
     },
     {
       "id": "tyrone-labs",
