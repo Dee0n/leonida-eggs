@@ -6,7 +6,7 @@
 **Открыть листок:** https://dee0n.github.io/leonida-eggs/ (вид сайта 2005 года, по умолчанию)
 **Современный вид:** https://dee0n.github.io/leonida-eggs/modern.html
 **PDF для печати (A4):** [распечатка в стиле 2005](https://dee0n.github.io/leonida-eggs/leonida_easter_eggs.pdf), [современная](https://dee0n.github.io/leonida-eggs/leonida_easter_eggs_modern.pdf)
-**GTA 5:** [пасхалки и чит-коды](https://dee0n.github.io/leonida-eggs/gta5/), [PDF](https://dee0n.github.io/leonida-eggs/gta5/gta5_easter_eggs.pdf)
+**GTA 5:** [пасхалки, машины, чек-листы и чит-коды](https://dee0n.github.io/leonida-eggs/gta5/), [PDF](https://dee0n.github.io/leonida-eggs/gta5/gta5_easter_eggs.pdf)
 **Нашёл пасхалку:** [прислать](https://github.com/Dee0n/leonida-eggs/issues/new?template=egg.yml)
 
 Метки в листке:

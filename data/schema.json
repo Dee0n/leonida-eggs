@@ -67,6 +67,14 @@
               "checklist"
             ]
           },
+          "hint": {
+            "type": "string",
+            "description": "пояснение над чек-листом"
+          },
+          "sources": {
+            "type": "array",
+            "description": "источники чек-листа: {name, url}"
+          },
           "image": {
             "type": "string",
             "description": "путь к картинке от корня проекта, например images/waink-map.jpg"

@@ -164,6 +164,17 @@ class GamesTests(unittest.TestCase):
             for alien in ("GTA 6", "ГТА 6", "data-poll=\"", "Бонусы Ultimate", "#chapters"):
                 self.assertNotIn(alien, page)
 
+    def test_every_checklist_item_is_shown_and_markable(self) -> None:
+        data = self.games[1]
+        old, modern = build.render_html(data), build.render_modern(data)
+        for sid, items in data["checklists"].items():
+            for page in (old, modern):
+                for i, item in enumerate(items):
+                    self.assertIn(f'data-mark="{sid}-{i}"', page)
+                    self.assertIn(build.esc(item), page)
+            for item in items:
+                self.assertIn(build.esc(item), build.render_print_html(data))
+
     def test_menu_links_between_games(self) -> None:
         for data in self.games:
             for render in (build.render_html, build.render_modern):
@@ -173,7 +184,7 @@ class GamesTests(unittest.TestCase):
         pad = {"Крест": "A", "Круг": "B", "Квадрат": "X", "Треугольник": "Y", "L1": "LB", "R1": "RB", "L2": "LT", "R2": "RT"}
         n = 0
         for e in self.games[1]["entries"]:
-            if e["hint"].startswith("PS: "):
+            if e["section"] == "cheats" and e["hint"].startswith("PS: "):
                 ps, xbox = e["hint"][4:].split(". Xbox: ")
                 self.assertEqual([pad.get(x, x) for x in ps.split()], xbox.split(". ПК")[0].split(), e["id"])
                 n += 1

@@ -26,9 +26,9 @@ OUT = ROOT / "out"
 # Номера записей (id) общие на весь сайт: по ним хранятся отметки «найдено».
 GAMES = {
     "Grand Theft Auto VI": {"key": "gta6", "data": DATA, "short": "GTA 6", "ru": "ГТА 6", "file": "GTA%20VI",
-                            "platforms": "PS5 / Xbox Series", "dir": "", "out": "leonida_easter_eggs"},
+                            "platforms": "PS5 / Xbox Series", "dir": "", "out": "leonida_easter_eggs", "lists": "Сканы WAiNK"},
     "Grand Theft Auto V": {"key": "gta5", "data": ROOT / "data" / "gta5.json", "short": "GTA 5", "ru": "ГТА 5", "file": "GTA%20V",
-                           "platforms": "PS3 / PS4 / PS5 / Xbox / PC", "dir": "gta5", "out": "gta5_easter_eggs"},
+                           "platforms": "PS3 / PS4 / PS5 / Xbox / PC", "dir": "gta5", "out": "gta5_easter_eggs", "lists": "Собирательство"},
 }
 
 
@@ -39,6 +39,15 @@ def game_of(data: dict) -> dict:
 
 def has_section(data: dict, sid: str) -> bool:
     return any(s["id"] == sid for s in data["sections"])
+
+
+WAINK_HINT = "Только пешком: рядом телефон завибрирует. Зажми крестовину вверх, открой WAiNK и наведи камеру. 100 сканов из 108 дают трофей."
+
+
+def list_hint(sec: dict) -> str:
+    """Пояснение над чек-листом и его источники."""
+    src = ", ".join(f'<a href="{esc(s["url"])}">{esc(s["name"])}</a>' for s in sec.get("sources", []))
+    return esc(sec.get("hint", WAINK_HINT)) + (f" Источники: {src}." if src else "")
 
 
 def load_polls(data: dict) -> list:
@@ -291,6 +300,9 @@ def validate(data: dict, strict: bool = False) -> tuple[list[str], list[str]]:
         if sec.get("image") and not (ROOT / sec["image"]).is_file():
             warnings.append(f"sections ({sec.get('id')}): нет файла картинки {sec['image']}, в листок не попадёт")
 
+    for sec in sections:
+        if sec.get("hint") and sec.get("type") == "checklist" and not sec.get("sources"):
+            errors.append(f"sections ({sec.get('id')}): у чек-листа нет sources")
     for sid, items in checklists.items():
         if sid not in section_ids:
             errors.append(f"checklists: секции {sid} нет в sections")
@@ -615,7 +627,7 @@ def render_html(data: dict, links: dict | None = None, img_prefix: str = "../",
                 continue
             add(f'<a name="{sid}"></a><table class="codes" id="{sid}"><tr><th colspan="2" class="sech">'
                 f'{esc(sec["title"])}</th></tr>\n'
-                f'<tr><td colspan="2" class="sub">Только пешком: рядом телефон завибрирует. Зажми крестовину вверх, открой WAiNK и наведи камеру. 100 сканов из 108 дают трофей.</td></tr>\n')
+                f'<tr><td colspan="2" class="sub">{list_hint(sec)}</td></tr>\n')
             for i, item in enumerate(items, 1):
                 add(f'<tr class="r{i % 2}" data-mrow="{sid}-{i - 1}"><td class="ci" style="width:40px">'
                     f'<button type="button" class="mk" role="checkbox" aria-label="Найдено" data-mark="{sid}-{i - 1}"></button></td>'
@@ -647,7 +659,7 @@ def render_html(data: dict, links: dict | None = None, img_prefix: str = "../",
 
     sources: list[tuple[str, str]] = []
     seen: set[str] = set()
-    for e in data["entries"]:
+    for e in data["entries"] + [s for s in data["sections"] if s.get("sources")]:
         for src in e.get("sources", []):
             if src["url"] not in seen:
                 seen.add(src["url"])
@@ -1060,6 +1072,8 @@ def render_modern(data: dict, links: dict | None = None, img_prefix: str = "../"
         for s_ in secs:
             add(f'<h2>{esc(name[s_["id"]])}</h2>\n')
             if s_.get("type") == "checklist":
+                if s_.get("hint"):
+                    add(f'<div class="e">{esc(s_["hint"])}</div>\n')
                 for i, it in enumerate(data["checklists"][s_["id"]], 1):
                     add(f'<div class="ci"><i></i>{i}. {esc(it)}</div>\n')
                 if has_pic(s_):
@@ -1080,19 +1094,19 @@ def render_modern(data: dict, links: dict | None = None, img_prefix: str = "../"
     add(f"<title>{esc(title)}</title>\n{GFONTS}{THEME_JS}<style>{MODERN_CSS}{BTN_CSS}</style>\n</head>\n<body>\n")
 
     def kind_of(e: dict) -> str:
-        if e["section"] in ("cheats", "controls", "cars", "ultimate"):
+        if e["section"] in ("cheats", "controls", "cars", "ultimate", "weapons", "events"):
             return e["section"]
         return "poi" if e.get("kind") == "poi" else "egg"
 
-    counts = {"egg": 0, "poi": 0, "cheats": 0, "controls": 0, "cars": 0, "ultimate": 0}
+    counts = {"egg": 0, "poi": 0, "cheats": 0, "controls": 0, "cars": 0, "ultimate": 0, "weapons": 0, "events": 0}
     for _n, e in numbered:
         counts[kind_of(e)] += 1
     groups = chapter_groups(data)
     polls = load_polls(data)
     waink = [s_ for s_ in secs if s_.get("type") == "checklist"]
     tabs = [("egg", "Пасхалки", counts["egg"]), ("poi", "Отсылки", counts["poi"]), ("cars", "Машины", counts["cars"]), ("ultimate", "Бонусы Ultimate", counts["ultimate"]),
-            ("cheats", "Читы", counts["cheats"]),
-            ("controls", "Управление", counts["controls"]), ("waink", "Сканы WAiNK", sum(len(data["checklists"][w["id"]]) for w in waink)),
+            ("weapons", "Оружие и деньги", counts["weapons"]), ("events", "Встречи", counts["events"]), ("cheats", "Читы", counts["cheats"]),
+            ("controls", "Управление", counts["controls"]), ("waink", game_of(data)["lists"], sum(len(data["checklists"][w["id"]]) for w in waink)),
             ("chapters", "По главам", len(groups)), ("polls", "Опросы", len(polls))]
     tabs = [t for t in tabs if t[2]]
 
@@ -1122,6 +1136,8 @@ def render_modern(data: dict, links: dict | None = None, img_prefix: str = "../"
                         f'{"" if e["section"] in NO_MARK else f"<button type=\"button\" class=\"mkbig\" role=\"checkbox\" data-mark=\"{esc(e['id'])}\"></button>"}{pic(e)}'
                         f'<div class="meta">{conf[e["confidence"]].capitalize()}. Источники: {srcs}</div></article>')
     for w in waink:
+        if len(waink) > 1:
+            items.append(f'<li class="grp" data-tab="waink">{esc(name[w["id"]])}</li>')
         for i2, it in enumerate(data["checklists"][w["id"]]):
             items.append(f'<li class="it" data-mrow="{esc(w["id"])}-{i2}" data-tab="waink" data-t="wk-{esc(w["id"])}" tabindex="-1"><span class="dot"></span>'
                          f'<span class="k">{i2 + 1}. {esc(it)}</span><span></span>'
@@ -1135,7 +1151,7 @@ def render_modern(data: dict, links: dict | None = None, img_prefix: str = "../"
             mp = (f'<div class="shot"><a class="zoom" href="{url}" target="_blank"><img class="map" src="{url}" alt=""></a>'
                   + (f'<div class="cap">Скрин: <a href="{esc(src["url"])}">{esc(src["name"])}</a></div>' if src else "") + "</div>")
         dets.append(f'<article class="det" id="wk-{esc(w["id"])}" hidden><button class="back" type="button"><span class="btn cir">○</span> Назад</button>'
-                    f'<h2>{esc(w["title"])}</h2><div class="where">Только пешком: рядом телефон завибрирует. Зажми крестовину вверх, открой WAiNK и наведи камеру. 100 сканов из 108 дают трофей.</div>'
+                    f'<h2>{esc(w["title"])}</h2><div class="where">{list_hint(w)}</div>'
                     f'<div class="chk">{boxes}</div>{mp}</article>')
     for gi, (cname, gitems) in enumerate(groups):
         items.append(f'<li class="it" data-tab="chapters" data-t="ch-{gi}" tabindex="-1"><span class="dot"></span>'
@@ -1450,6 +1466,8 @@ def render_print_html(data: dict, images: bool = True, links: dict | None = None
             if not items:
                 continue
             add(f"<h2>{esc(sec['title'])}</h2>\n")
+            if sec.get("hint"):
+                add(f'<p class="legend">{esc(sec["hint"])}</p>\n')
             for item in items:
                 add(f'<div class="ci">[&nbsp;&nbsp;] {esc(item)}</div>\n')
             if pic(sec):
@@ -1507,6 +1525,8 @@ def render_txt(data: dict) -> str:
             items = data["checklists"].get(sec["id"], [])
             lines.append("")
             lines.append(sec["title"].upper())
+            if sec.get("hint"):
+                lines.append(f"  {sec['hint']}")
             for i, item in enumerate(items, 1):
                 lines.append(f"  [ ] {i}. {item}")
             continue
@@ -1545,7 +1565,7 @@ def shared_ids(games: list[dict]) -> list[str]:
     seen: set[str] = set()
     dup = []
     for data in games:
-        ids = {e.get("id") for e in data.get("entries", [])}
+        ids = {e.get("id") for e in data.get("entries", [])} | set(data.get("checklists", {}))
         dup += sorted(str(x) for x in ids & seen)
         seen |= ids
     return [f"id {x} есть в двух играх, нужен свой" for x in dup]
@@ -1680,7 +1700,7 @@ def write_game(data: dict) -> None:
              "Прислать пасхалку": f"{issues}/new", "GitHub": REPO_URL}
     n = len(data["entries"])
     title = f"Пасхалки {g['ru']} ({g['short']}) и чит-коды: где найти, что нажать - LEONIDA"
-    desc = f"{n} подсказок по {g['ru']} ({g['short']}) на русском: пасхалки, отсылки, чит-коды для PlayStation, Xbox и ПК. Без спойлеров."
+    desc = f"{n} подсказок по {g['ru']} ({g['short']}) на русском: пасхалки, машины, чек-листы, чит-коды для PlayStation, Xbox и ПК. Без спойлеров."
     noindex = '<meta name="robots" content="noindex, follow">'
 
     def save(name: str, page: str, head_title: str, tags: str) -> Path:

@@ -48,7 +48,7 @@ async function sha256(text) {
 
 // отметки: { "id-записи": [0|1, время] }; при слиянии побеждает более позднее
 const CODE_ABC = "ABCDEFGHJKLMNPQRSTUVWXYZ23456789";
-const MAX_MARKS = 600;
+const MAX_MARKS = 1200;
 
 function cleanMarks(m) {
   const out = {};

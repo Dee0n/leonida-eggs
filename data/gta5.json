@@ -29,11 +29,558 @@
       "title": "V. Отсылки"
     },
     {
+      "id": "cars",
+      "title": "VI. Машины и техника: где взять"
+    },
+    {
+      "id": "weapons",
+      "title": "VII. Оружие, броня, деньги"
+    },
+    {
+      "id": "events",
+      "title": "VIII. Случайные встречи"
+    },
+    {
+      "id": "controls",
+      "title": "IX. Управление: неочевидные кнопки"
+    },
+    {
       "id": "cheats",
-      "title": "VI. Чит-коды: консоли, ПК, телефон"
+      "title": "X. Чит-коды: консоли, ПК, телефон"
+    },
+    {
+      "id": "v-letters",
+      "title": "XI. Обрывки письма (50)",
+      "type": "checklist",
+      "hint": "Открываются после Repossession, собирает любой герой. Когда соберёшь все, Франклин получит миссию.",
+      "sources": [
+        {
+          "name": "Bloxodes",
+          "url": "https://bloxodes.com/wiki/gta-5/letter-scraps"
+        },
+        {
+          "name": "IGN",
+          "url": "https://www.ign.com/wikis/gta-5/Letter_Scraps_1-25"
+        }
+      ]
+    },
+    {
+      "id": "v-parts",
+      "title": "XII. Детали корабля (50)",
+      "type": "checklist",
+      "hint": "Франклин, после встречи с Омегой (Far Out). Светятся зелёным.",
+      "sources": [
+        {
+          "name": "Bloxodes",
+          "url": "https://bloxodes.com/wiki/gta-5/spaceship-parts"
+        },
+        {
+          "name": "IGN",
+          "url": "https://www.ign.com/wikis/gta-5/Spaceship_Parts"
+        }
+      ]
+    },
+    {
+      "id": "v-subs",
+      "title": "XIII. Детали субмарины (30)",
+      "type": "checklist",
+      "hint": "Майкл. Купи Sonar Collections Dock и поговори с Эбигейл. Ищи через приложение Trackify, нужен акваланг.",
+      "sources": [
+        {
+          "name": "Bloxodes",
+          "url": "https://bloxodes.com/wiki/gta-5/submarine-pieces"
+        },
+        {
+          "name": "IGN",
+          "url": "https://www.ign.com/wikis/gta-5/Submarine_Parts"
+        }
+      ]
+    },
+    {
+      "id": "v-waste",
+      "title": "XIV. Радиоактивные отходы (30)",
+      "type": "checklist",
+      "hint": "После ограбления Merryweather купи Sonar Collections Dock. Собирай на субмарине, ищи через Trackify.",
+      "sources": [
+        {
+          "name": "Bloxodes",
+          "url": "https://bloxodes.com/wiki/gta-5/nuclear-waste"
+        },
+        {
+          "name": "IGN",
+          "url": "https://www.ign.com/wikis/gta-5/Nuclear_Waste"
+        }
+      ]
+    },
+    {
+      "id": "v-tracts",
+      "title": "XV. Трактаты Эпсилона (10)",
+      "type": "checklist",
+      "hint": "После цепочки «Эпсилон». Только по порядку: следующий появится после письма от Марни.",
+      "sources": [
+        {
+          "name": "Bloxodes",
+          "url": "https://bloxodes.com/wiki/gta-5/epsilon-tracts"
+        },
+        {
+          "name": "IGN",
+          "url": "https://www.ign.com/wikis/gta-5/All_Epsilon_Tracts_Locations_in_GTA_5"
+        }
+      ]
+    },
+    {
+      "id": "v-cases",
+      "title": "XVI. Кейсы с деньгами (15)",
+      "type": "checklist",
+      "hint": "Одиннадцать на дне, четыре в лагере альтруистов (только Тревор и только один раз). Для 100% не нужны.",
+      "sources": [
+        {
+          "name": "Bloxodes",
+          "url": "https://bloxodes.com/wiki/gta-5/hidden-packages"
+        },
+        {
+          "name": "IGN",
+          "url": "https://www.ign.com/wikis/gta-5/All_Hidden_Packages_Locations_in_GTA_5"
+        }
+      ]
+    },
+    {
+      "id": "v-peyote",
+      "title": "XVII. Пейоты (27)",
+      "type": "checklist",
+      "hint": "Не для PS3 и Xbox 360.",
+      "sources": [
+        {
+          "name": "Bloxodes",
+          "url": "https://bloxodes.com/wiki/gta-5/peyote-plants"
+        },
+        {
+          "name": "IGN",
+          "url": "https://www.ign.com/wikis/gta-5/All_Peyote_Locations_in_GTA_5"
+        }
+      ]
+    },
+    {
+      "id": "v-mosaics",
+      "title": "XVIII. Мозаики с обезьянами (50)",
+      "type": "checklist",
+      "hint": "Не для PS3 и Xbox 360. Каждую сфотографируй на Snapmatic. Для 100% не нужны.",
+      "sources": [
+        {
+          "name": "Bloxodes",
+          "url": "https://bloxodes.com/wiki/gta-5/monkey-mosaics"
+        }
+      ]
+    },
+    {
+      "id": "v-jumps",
+      "title": "XIX. Трюки (50)",
+      "type": "checklist",
+      "hint": "Разгонись и приземлись на колёса. Для 100% хватит 25.",
+      "sources": [
+        {
+          "name": "Bloxodes",
+          "url": "https://bloxodes.com/wiki/gta-5/stunt-jumps"
+        }
+      ]
+    },
+    {
+      "id": "v-bridges",
+      "title": "XX. Полёты под мостами (50)",
+      "type": "checklist",
+      "hint": "Пролети под мостом целиком. Проще на маленьком вертолёте. Для 100% хватит 25.",
+      "sources": [
+        {
+          "name": "Bloxodes",
+          "url": "https://bloxodes.com/wiki/gta-5/under-the-bridge"
+        }
+      ]
     }
   ],
-  "checklists": {},
+  "checklists": {
+    "v-letters": [
+      "Аэропорт - у входа в метро LSIA Terminal 4, New Empire Way",
+      "Аэропорт - крыша ресторана Sightings",
+      "Elysian Island - буксир Olifantus в сухом доке",
+      "Terminal - на контейнере, Buccaneer Way",
+      "Cypress Flats - тоннель под Popular Street",
+      "El Burro Heights - в остове автобуса, Car Scrapyard",
+      "Palomino Highlands - остров юго-восточнее N.O.O.S.E.",
+      "Davis - за домом на Grove Street",
+      "Davis - в контейнере на парковке Davis Mega Mall",
+      "Pillbox Hill - верхняя площадка крана стройки Mile High Club",
+      "La Mesa - мост Vespucci Boulevard у фабрики Darnell Bros.",
+      "Vinewood - начало водоотвода южнее ипподрома",
+      "Vinewood - трибуны ипподрома",
+      "Hawick - рампа скейт-парка над Hawaiian Snow",
+      "Alta - яма на стройке STD Contractors",
+      "West Vinewood - на мангале во дворе мотеля",
+      "Vespucci Canals - тоннель канала под Palomino Avenue",
+      "Vespucci Beach - чаша скейт-парка",
+      "Del Perro - балкон Pearl's Seafood на пирсе",
+      "Backlot City - за кондиционерами павильона 12",
+      "Pacific Bluffs - островок в пруду на кладбище",
+      "Pacific Bluffs - центр лабиринта Kortz Center",
+      "Pacific Bluffs - бар у бассейна Country Club",
+      "Richman Glen - фруктовый лоток у With a Paddle",
+      "Lake Vinewood Estates - игровая под открытым небом",
+      "Vinewood Hills - на букве I знака Vinewood",
+      "Vinewood Hills - киоск Big O севернее обсерватории",
+      "Great Chaparral - вход в заброшенную шахту",
+      "Great Chaparral - за щитом у фермы Ларри Таппера",
+      "Grand Senora Desert - северо-западный угол Redwood Lights Track",
+      "Grand Senora Desert - скалистый остров восточнее Palmer-Taylor",
+      "Восточный берег - внутри Coveted Cove",
+      "Sandy Shores - пустой бассейн Derelict Motel",
+      "Sandy Shores - большая скала южнее аэродрома",
+      "Harmony - верх Stoner Cement Works",
+      "Great Chaparral - кладбище Hill Valley Church",
+      "Lago Zancudo - сухой водосток под мостом Route 68, у Ammu-Nation",
+      "Lago Zancudo - болото у берега напротив Fort Zancudo",
+      "Raton Canyon - высокий утёс над Cassidy Creek",
+      "Alamo Sea - северо-западный берег, севернее лодки",
+      "Galilee - восточная стена Millars Boat Shop",
+      "Grapeseed - теплица Union Grain Farm",
+      "Galilee - восточная сторона маяка El Gordo",
+      "Paleto Bay - ступени туалета Procopio Truck Stop",
+      "Dignity Village - дверной проём рядом с аптечкой",
+      "Paleto Bay - заброшенный дом за Beeker's Garage",
+      "Paleto Bay - терраса дома на Procopio Drive",
+      "Mount Chiliad - верхняя станция канатной дороги",
+      "Paleto Forest - между деревьями севернее лесопилки",
+      "Mount Chiliad - радиоантенна над лагерем альтруистов"
+    ],
+    "v-parts": [
+      "Аэропорт - за самым южным ангаром",
+      "Elysian Island - на трубе между двумя газовыми куполами",
+      "Elysian Island - под водой, юго-восточный угол военного порта",
+      "Cypress Flats - труба на пляже перед рисунком Vagos",
+      "Море восточнее Terminal - средний скалистый островок",
+      "El Burro Heights - зелёный контейнер, Murrieta Oil Field",
+      "Murrieta Heights - мостки плотины на El Rancho Boulevard",
+      "Rancho - Rancho Towers, Dutch London Street",
+      "Strawberry - вертолётная площадка Central Medical Center",
+      "Strawberry - лагерь бездомных под Olympic Freeway",
+      "Textile City - кофейня Bean Machine, Simmet Alley",
+      "Pillbox Hill - Penris Building",
+      "Pillbox Hill - недостроенная станция Pillbox North, у стола с чертежом",
+      "Burton - садик на втором этаже Rockford Plaza",
+      "Burton - пустой бассейн на крыше рядом с Los Santos Customs",
+      "Vespucci Canals - рекламный щит на крыше Liquor Hole",
+      "Backlot City - балкон в декорациях Richards Majestic",
+      "Гольф-клуб - островок в пруду",
+      "Lake Vinewood - под водой у края плотины",
+      "Lake Vinewood - верх водозаборной башни",
+      "Vinewood Hills - крыша обсерватории, у западного купола",
+      "Richman Glen - у дерева и фонтанчика, Parsons Rehabilitation Center",
+      "Tongva Hills - пещера юго-западнее With a Paddle",
+      "Tongva Hills - телескоп на заднем дворе современного дома",
+      "Tongva Hills - Marlowe Vineyards",
+      "Tongva Hills - под водой у водопада",
+      "Grand Senora Desert, запад - заднее крыльцо брошенного дома",
+      "Mount Haan Road - утёс у грунтовки, западнее Stoner Cement Works",
+      "Land Act Dam - под водой под причалом",
+      "Tataviam - трубы севернее Land Act Reservoir",
+      "Tataviam - природная арка на северо-востоке",
+      "Coveted Cove - под водой внутри грота",
+      "Восточнее Redwood Lights Track - двор с баннером Welcome Aliens",
+      "Route 68 - верх лестницы самой северной антенны",
+      "Senora National Park - Tremor's Rock",
+      "Sandy Shores - Beam Me Up, к востоку от города",
+      "Sandy Shores - под водой севернее The Boat House",
+      "Sandy Shores - юго-западнее аэродрома, перед яхтой Marquis",
+      "Zancudo River - северо-восточный конец, у железнодорожного моста",
+      "Zancudo River - под мостом севернее Hill Valley Church",
+      "Mount Josiah - уступ у вершины",
+      "Raton Canyon - под мостом у водопада",
+      "Cassidy Creek Bridge - под опорами, у North Chumash",
+      "Paleto Cove - полуостров севернее Sonar Collections Dock",
+      "Paleto Forest - бетонный водосток",
+      "Paleto Bay - третий этаж башни пожарной части",
+      "Paleto Bay - амбар Donkey Punch Family Farm",
+      "Grapeseed - Braddock Farm, к северу",
+      "Grapeseed - середина коровьей фермы",
+      "Cape Catfish - лодочный сарай"
+    ],
+    "v-subs": [
+      "Западнее Paleto Bay, самолёт FlyUS - между двумя кусками фюзеляжа",
+      "Там же - в нижней части куска фюзеляжа",
+      "Там же - на уступе у оторванного двигателя",
+      "Северо-западнее Fort Zancudo, самолёт - у хвостового двигателя",
+      "Там же - внутри корпуса, рядом кейс",
+      "Там же - в расщелине за самолётом",
+      "Там же - у передней части",
+      "Там же - внутри передней части",
+      "Юго-западнее Fort Zancudo, Olifantus - за рубкой",
+      "Там же - другой конец судна",
+      "Между ангаром Adios Airlines и Post OP",
+      "Banning - под пирсом на юге",
+      "Водоотвод восточнее газовой компании",
+      "Под мостом южнее газовой компании",
+      "Elysian Island - между Pier 400 и военным портом",
+      "Elysian Island / Terminal - подводная пещера юго-восточнее порта",
+      "Южнее Terminal - подводные трубы",
+      "Восточный Terminal - юго-восточнее судна Daisy Lee",
+      "Terminal - под восточным краном Lando-Corp",
+      "Terminal - у судна Ocean Motion, под третьим краном",
+      "Terminal - западнее Ocean Motion",
+      "Южнее Palomino Highlands, самолёт - деталь 1",
+      "Там же - деталь 2",
+      "Там же - деталь 3",
+      "Восточнее N.O.O.S.E., грузовое судно - деталь 1",
+      "Там же - деталь 2, в трюме",
+      "Там же - деталь 3, среди обломков",
+      "Там же - деталь 4, за контейнерами в трюме",
+      "Севернее Mount Gordo - дно у кукурузника, акулы",
+      "Там же - чуть севернее"
+    ],
+    "v-waste": [
+      "Paleto Cove - пещера севернее Sonar Collections Dock",
+      "Западнее пляжа Paleto Forest - дно у кораллов",
+      "Западнее деревянного причала Paleto Bay - устье тоннеля",
+      "Севернее Procopio Beach - узкая расщелина, почти предельная глубина",
+      "Севернее Procopio Beach - под каменной аркой",
+      "Севернее Procopio Beach - у обрыва в глубину",
+      "Севернее Mount Gordo - уступ в расщелине",
+      "Севернее Mount Gordo - уступ второй расщелины, слева",
+      "Севернее Mount Gordo - у каменных шпилей",
+      "Севернее Mount Gordo - у большой арки",
+      "Восточнее Humane Labs - среди кораллов и водорослей",
+      "Восточнее Humane Labs - дно бухты, неглубоко",
+      "Восточнее Humane Labs - уступ в водорослях",
+      "Северо-западнее большого острова у Palomino Highlands",
+      "Юго-восточнее того же острова - глубокая расщелина",
+      "Южнее Palomino Highlands - уступ в узкой расщелине",
+      "Юго-западнее Palomino Highlands - у каменного шпиля",
+      "Обломки самолёта южнее Palomino Highlands - у крыла",
+      "Del Perro Pier - дно под Pleasure Pier",
+      "Северо-западнее Del Perro Pier - среди кораллов",
+      "Северо-западнее Del Perro Pier - верх каменной стены",
+      "Западнее Pipeline Inn - между камней и водорослей",
+      "Южнее Pacific Bluffs Country Club - каменный холмик",
+      "Южнее пирса Chumash - мелко",
+      "Юго-западнее заправки RON в Lago Zancudo - у кораллов",
+      "Южнее конца полосы Fort Zancudo - край каменистого дна",
+      "Юго-западнее конца полосы - подножие холмика",
+      "Западнее конца полосы - у самолёта и валунов",
+      "Западнее North Chumash - уступ над расщелиной",
+      "Западнее North Chumash - дно расщелины, предельная глубина"
+    ],
+    "v-tracts": [
+      "Mount Chiliad - площадка с телескопами у канатной дороги",
+      "Palomino Highlands - под водой в бухте, у колёсного парохода",
+      "Севернее Paleto Bay - верх самого северного острова",
+      "Тоннель под Mount Chiliad - ниша двери посередине",
+      "Little Seoul - старая церковь, San Andreas Avenue и Ginger Street",
+      "Paleto Cove - нижний причал Sonar Collections Dock",
+      "Richman Glen - вход в красный особняк-замок",
+      "Mount Chiliad - у дерева рядом с площадкой телескопов",
+      "Downtown - вертолётная площадка Maze Bank Tower",
+      "Pacific Bluffs - кладбище, надгробие на островке"
+    ],
+    "v-cases": [
+      "Mount Gordo - под разбитым кукурузником, рядом акулы ($8 000)",
+      "Humane Labs - в ящике у разбитого грузовика, глубоко ($10 000)",
+      "N.O.O.S.E. / Tataviam - внутри разорванного грузового судна ($20 000)",
+      "Palomino Highlands - у восточного колеса парохода ($7 000)",
+      "Palomino Highlands - под хвостом грузового самолёта ($16 500)",
+      "Banning - на затонувшей барже, неглубоко ($7 500)",
+      "Elysian Island - внутри разбитого танкера ($11 000)",
+      "Pacific Bluffs - у люка затонувшей субмарины ($25 000)",
+      "Fort Zancudo - задняя палуба буксира, рядом акулы ($9 000)",
+      "Fort Zancudo - внутри разбитого самолёта ($12 500)",
+      "Paleto Bay / Paleto Cove - у хвоста самолёта на дне ($12 000)",
+      "Лагерь альтруистов - веранды, кейс 1 ($25 000)",
+      "Лагерь альтруистов - веранды, кейс 2 ($25 000)",
+      "Лагерь альтруистов - веранды, кейс 3 ($25 000)",
+      "Лагерь альтруистов - веранды, кейс 4 ($25 000)"
+    ],
+    "v-peyote": [
+      "Paleto Bay - холм North Point, западнее скамейки",
+      "Paleto Bay - под водой северо-восточнее обломков FlyUS, у арки",
+      "Mount Chiliad - вершина, юго-восточнее знака Bell's End",
+      "Mount Chiliad - северо-восточный склон",
+      "Mount Gordo - у озерца западнее коврика для йоги",
+      "Alamo Sea - под водой в северо-западном углу",
+      "Raton Canyon - южнее смотровой East Alamo View",
+      "Raton Canyon - высокий выступ на северном берегу Cassidy Creek",
+      "Mount Josiah - долина к северу от Fort Zancudo",
+      "Океан западнее устья Lago Zancudo - у затонувшей лодки",
+      "Two Hoots Falls - прямо на юг от парковки",
+      "Grand Senora Desert - западнее грунтовки у нефтекачек, южнее коричневой яхты",
+      "Океан восточнее Humane Labs - среди военной техники, глубоко",
+      "RON Alternates Wind Farm - трейлерный парк на северном краю",
+      "Восточнее Redwood Lights Track - юго-западнее знака Welcome у фермы",
+      "Galileo Park - восточнее тоннеля, у площадки для пикника",
+      "West Vinewood - ливневый сток севернее Hillcrest и North Sheldon",
+      "Vinewood Hills - восточная сторона Beaver Bush Ranger Station",
+      "Gentry Manor Hotel - верхний балкон (вертолёт или парашют)",
+      "Mirror Park - заднее крыльцо нового дома на Nikola Place",
+      "Островок восточнее N.O.O.S.E. - на лодке, вокруг акулы",
+      "El Burro Heights - парковка с видом на южный берег",
+      "Chamberlain Hills - бейсбольное поле BJ Smith Center",
+      "Vespucci Beach - балкон с бассейном Venetian Hotel (вертолёт)",
+      "Del Perro Pier - под водой у конца пирса",
+      "Los Santos Customs у аэропорта - рядом с остовом автобуса",
+      "Восточнее аэропорта - под водой, между складами и портом"
+    ],
+    "v-mosaics": [
+      "Аэропорт - под краном за Los Santos Customs",
+      "Аэропорт - за складом Bilgeco, у ангара Adios Airlines",
+      "Южнее Maze Bank Arena - под краном у цистерн Amigas",
+      "Rancho - Dutch London Street, у щита I Married my Dad",
+      "Elysian Island - южный конец Pier 400",
+      "Terminal - стена склада Alpha Mail",
+      "El Burro Heights - за бетонными ступенями, Car Scrapyard",
+      "Murrieta Heights - за складом East Electrical",
+      "Cypress Flats - крыша старого склада Pißwasser",
+      "Rancho - крыша Beacon Theatre",
+      "Под Olympic Freeway - юго-восточнее Ammu-Nation в Pillbox Hill",
+      "Strawberry - под Olympic Freeway, севернее Vanilla Unicorn",
+      "La Puerta - столб с вывеской Maze Bank Arena, у Globe Oil",
+      "La Puerta - за кустом у парковки Vespucci Helipad",
+      "Vespucci Beach Recreation Center",
+      "Del Perro Pier - скамейка в конце",
+      "Vespucci Beach - Al Dente's, Sandcastle Way",
+      "Little Seoul - рампа в Decker Park",
+      "Del Perro - вход на станцию перед Maze Bank West",
+      "Morningwood - Woody's Autos",
+      "Pacific Bluffs - дорожка Bay City Incline у отеля Von Crastenburg",
+      "Pacific Bluffs - кладбище, за кустом у церкви",
+      "Richman - западная стена библиотеки университета",
+      "Rockford Hills - у парковки Cottage Park",
+      "Гольф-клуб - перед фонтаном в южном углу",
+      "Burton - Del Perro Boulevard 1 Gallery",
+      "Rockford Hills - за театром Weazel Dorset",
+      "Maze Bank Tower - за клумбой в северо-западном углу",
+      "Del Perro Freeway - под эстакадой Elgin Avenue, за картонным укрытием",
+      "Mirror Park Railyard - вагон с граффити под шоссе",
+      "Mirror Park - кабинка туалета у озера",
+      "Downtown Vinewood - задняя стена Vinewood Plaza Hotel",
+      "Downtown Vinewood - магазин Mano a Mano",
+      "Vinewood - северо-западный угол Bishop's WTF?!",
+      "West Vinewood - Hardcore Comic Store, Eclipse Boulevard",
+      "Galileo Observatory - у западного купола",
+      "Tataviam Truckstop - за магазином 24/7",
+      "Grand Senora Desert - за северо-западным зданием Thomson Scrapyard",
+      "Humane Labs - вход",
+      "Sandy Shores - за гаражом у парикмахерской O'Sheas",
+      "Derelict Motel - второй этаж, вход в крайний западный номер",
+      "Alamo Sea, юг - брошенная мастерская напротив Liquor Market",
+      "Grand Senora Desert - за складом на Joshua Road",
+      "Harmony - за Animal Ark",
+      "Zancudo River - за Discount Store на Route 68",
+      "Cassidy Creek Bridge - под южным концом",
+      "Paleto Bay - за Herr Kutz Barber",
+      "Paleto Bay - заправка RON на севере",
+      "Grapeseed - деревянный дом напротив заправки LTD",
+      "Grapeseed - за супермаркетом, южнее водонапорной башни"
+    ],
+    "v-jumps": [
+      "Аэропорт - мусорный контейнер справа от восточного въезда, на юг",
+      "Аэропорт - рампа Weeny Issi, New Empire Way, восточная сторона, на север",
+      "Аэропорт - рампа Weeny Issi, New Empire Way, западная сторона, на юг",
+      "Banning - пролом стены газовой компании, на запад",
+      "Elysian Island - Chum Street, земля южнее моста, на восток",
+      "Elysian Island - прицеп у воды западнее Signal Street, на север",
+      "Elysian Island - прицеп чуть западнее Signal Street, на север",
+      "Elysian Island - прицеп у юго-западного угла Berth 57, на юг",
+      "Elysian Island - прицеп у юго-восточного угла Berth 57, на север",
+      "Elysian Island - прицеп западнее Berth 60, у края дока, на юг",
+      "Elysian Island - прицеп на Voodoo Place, на север",
+      "Elysian Island - прицеп у Bristols Coke Storage, на восток",
+      "Elysian Island - куча земли, на восток",
+      "Terminal - куча бетона, на запад",
+      "El Burro Heights - железо и поддоны юго-западнее Car Scrapyard",
+      "Rancho - верх парковки, Roy Lowenstein Boulevard, на север",
+      "Strawberry - верх больничной парковки, Capital Boulevard, на восток",
+      "Strawberry - рампа Sprunk у Get Aweigh, Adam's Apple Boulevard",
+      "Pillbox Hill - парковка над Ammu-Nation, с Elgin Avenue, на запад",
+      "La Puerta - балки посередине шоссе сразу за водоотводом, на север",
+      "La Puerta - водоотвод, южный берег под La Puerta Freeway, на запад",
+      "La Puerta - водоотвод, северный берег, бетонный сток, на восток",
+      "La Puerta - щебень и лист у съезда на Innocence Boulevard, на юг",
+      "Little Seoul - ремонт на эстакаде к Olympic Freeway, на юг",
+      "Little Seoul - рампа севернее Korean Plaza, Calais Avenue, на запад",
+      "Vespucci Canals - сквозь Korean Pavilion, Vespucci Boulevard, на запад",
+      "Del Perro - травяной склон над тоннелем, Bay City Incline, на запад",
+      "Pacific Bluffs - через The Jetty и с балкона, Playa Vista, на запад",
+      "Pillbox Hill - упавший щит Pißwasser на крыше Parking Counsel, на восток",
+      "Pillbox Hill - пролом стены южнее FIB, San Andreas Avenue, на восток",
+      "East Vinewood - стальной лист над рекой, въезд с Hawick Avenue, на юг",
+      "Textile City - сломанные перила лестницы у Pillbox Hill Medical Center, на восток",
+      "Downtown - песок на эстакаде, Alta Street и Swiss Street, на запад",
+      "Little Seoul - лист у Del Perro Freeway, западнее развязки с La Puerta",
+      "Burton - сквозь Rockford Plaza, на запад",
+      "Rockford Hills - через атриум библиотеки, на юго-запад",
+      "Rockford Hills - въезд на парковку, угол Rockford Drive, на запад",
+      "Гольф-клуб - сломанный мостик за четвёртой лункой, на юго-восток",
+      "Richman - листы на трубе, Mad Wayne Thunder Drive, на юг",
+      "Great Chaparral - склон у Baytree Canyon Road, на север",
+      "RON Alternates Wind Farm - бугор на западной стороне, на северо-запад",
+      "Grand Senora Desert - сломанный отбойник на Interstate 1, на юг",
+      "Great Chaparral - утёс южнее тюрьмы, на север",
+      "Grand Senora Desert - с Private Road через скалы у аэродрома, на север",
+      "Sandy Shores - контейнер восточнее Derelict Motel, на запад",
+      "Alamo Sea, север - бугор слева на North Calafia Way, на запад",
+      "Raton Canyon - каменная рампа справа на Raton Pass, на запад",
+      "Paleto Bay - сломанный мост на Procopio Promenade, на северо-восток",
+      "Paleto Bay - стройка на Procopio Drive, на юг",
+      "El Gordo - бугор у дома Урсулы, El Gordo Drive, на восток"
+    ],
+    "v-bridges": [
+      "La Puerta - Greenwich Parkway через канал",
+      "La Puerta - Dutch London Street через канал",
+      "La Puerta - железнодорожный через канал",
+      "La Puerta - Interstate 5 через канал",
+      "La Puerta - Alta Street через канал",
+      "Maze Bank Arena - Strawberry Avenue",
+      "Banning - Dutch London Street через канал",
+      "Elysian Island - Miriam Turner Overpass",
+      "Banning - Go Loco Railroad через канал",
+      "Banning - Signal Street через канал",
+      "Cypress Flats - Buccaneer Way к Terminal",
+      "Cypress Flats - Go Loco Railroad к Elysian Island",
+      "Cypress Flats - Chum Street к Elysian Island",
+      "Cypress Flats - красная арка Elysian Fields Freeway",
+      "Cypress Flats - El Rancho Boulevard через реку",
+      "Cypress Flats - Innocence Boulevard через реку",
+      "La Mesa - Capital Boulevard через реку",
+      "La Mesa - Olympic Freeway через реку",
+      "La Mesa - Vespucci Boulevard через реку",
+      "La Mesa - San Andreas Avenue через реку",
+      "La Mesa - Del Perro Freeway через реку",
+      "East Vinewood - Popular Street через реку",
+      "Mirror Park - Bridge Street через реку",
+      "East Vinewood - Mirror Park Boulevard через реку",
+      "Murrieta Heights - San Andreas Avenue над Del Perro Freeway",
+      "Murrieta Heights - Vespucci Boulevard над Del Perro Freeway",
+      "Murrieta Heights - Palomino Freeway над El Rancho Boulevard",
+      "Palomino Highlands - дорожный над Palomino Freeway",
+      "Palomino Highlands - Go Loco Railroad над Palomino Freeway",
+      "Tataviam - природная арка у берега",
+      "Ветряки RON - бетонный дорожный",
+      "Ветряки RON - двухуровневая эстакада",
+      "Восточнее ветряков RON - Go Loco Railroad",
+      "Grand Senora Desert - Los Santos Freeway над Palomino Freeway",
+      "Grand Senora Desert - Route 68 и Senora Way над Senora Freeway",
+      "San Chianski - Senora Freeway над Grapeseed Avenue",
+      "San Chianski - Go Loco Railroad над Grapeseed Avenue",
+      "Mount Chiliad - Go Loco Railroad над Senora Freeway у Braddock Pass",
+      "Raton Canyon, запад - Great Ocean Highway",
+      "Заповедник Чилиад - дорожный к подножию горы",
+      "Cassidy Creek - Go Loco Railroad",
+      "Calafia Bridge",
+      "Zancudo River, верховье - северный бетонный",
+      "Zancudo River, верховье - южный бетонный",
+      "Great Chaparral - Route 68 над грунтовкой западнее Harmony",
+      "Zancudo River - деревянный Zancudo Trail",
+      "Fort Zancudo - Approach Road через реку",
+      "Lago Zancudo - Route 68 между Zancudo Road и Tongva Drive",
+      "Lago Zancudo - Great Ocean Highway у устья",
+      "Chumash - пешеходный над Great Ocean Highway у Inseno Road"
+    ]
+  },
   "entries": [
     {
       "id": "v-prologue-bridge",
@@ -2039,6 +2586,3282 @@
         {
           "name": "GamesRadar+, Cheats",
           "url": "https://www.gamesradar.com/gta-5-cheats/"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-palms-theatre",
+      "section": "ls",
+      "title": "Майкл, надпись 1: театр Oriental",
+      "hint": "Играй за Майкла, PS4/Xbox One/ПК и новее. Oriental Theatre в Downtown Vinewood, стена западнее входа, за пальмами. Прочти надпись.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "GamesRadar+, Murder Mystery",
+          "url": "https://www.gamesradar.com/gta-5-murder-mystery-solution-location-guide"
+        },
+        {
+          "name": "Grand Theft Wiki, Murder Mystery",
+          "url": "https://www.grandtheftwiki.com/Murder_Mystery"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude",
+      "note": "По Grand Theft Wiki цепочка открыта только тем, кто перешёл с PS3/Xbox 360."
+    },
+    {
+      "id": "v-city-hall-wall",
+      "section": "ls",
+      "title": "Майкл, надпись 2: мэрия",
+      "hint": "Играй за Майкла. City Hall в районе Alta, ниша с задней стороны здания. Прочти надпись.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "GamesRadar+, Murder Mystery",
+          "url": "https://www.gamesradar.com/gta-5-murder-mystery-solution-location-guide"
+        },
+        {
+          "name": "Grand Theft Wiki, Murder Mystery",
+          "url": "https://www.grandtheftwiki.com/Murder_Mystery"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-galileo-wall",
+      "section": "ls",
+      "title": "Майкл, надпись 3: обсерватория Galileo",
+      "hint": "Играй за Майкла. Galileo Observatory, нижний ярус, южная сторона. Прочти надпись.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "GamesRadar+, Murder Mystery",
+          "url": "https://www.gamesradar.com/gta-5-murder-mystery-solution-location-guide"
+        },
+        {
+          "name": "Grand Theft Wiki, Murder Mystery",
+          "url": "https://www.grandtheftwiki.com/Murder_Mystery"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-gentry-wall",
+      "section": "ls",
+      "title": "Майкл, надпись 4: отель Gentry Manor",
+      "hint": "Играй за Майкла. Gentry Manor Hotel в West Vinewood, стена отеля. Прочти надпись.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "Grand Theft Wiki, Murder Mystery",
+          "url": "https://www.grandtheftwiki.com/Murder_Mystery"
+        },
+        {
+          "name": "GamesRadar+, Murder Mystery",
+          "url": "https://www.gamesradar.com/gta-5-murder-mystery-solution-location-guide"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-richards-desk",
+      "section": "ls",
+      "title": "Майкл: кабинет Соломона Ричардса",
+      "hint": "После миссии Meltdown и находки на дне у Olifantus. Richards Majestic, метка у кабинета, после 21:00. Прочти письмо на столе.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "GamesRadar+, Murder Mystery",
+          "url": "https://www.gamesradar.com/gta-5-murder-mystery-solution-location-guide"
+        },
+        {
+          "name": "Grand Theft Wiki, Murder Mystery",
+          "url": "https://www.grandtheftwiki.com/Murder_Mystery"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-chaparral-mine",
+      "section": "blaine",
+      "title": "Грейт-Чапаррал: заброшенная шахта",
+      "hint": "Холмы Great Chaparral, заколоченный вход. Взорви двери и иди вдоль рельсов. Возьми фонарь. Для концовки цепочки Майкла сначала прочти письмо у Ричардса.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "GamesRadar+, Murder Mystery",
+          "url": "https://www.gamesradar.com/gta-5-murder-mystery-solution-location-guide"
+        },
+        {
+          "name": "Game Rant",
+          "url": "https://gamerant.com/grand-theft-auto-v-hidden-areas/"
+        },
+        {
+          "name": "Pixel Twelve",
+          "url": "https://pixeltwelve.com/articles/gta-5-secret-locations-easter-eggs"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-vinewood-corner",
+      "section": "ls",
+      "title": "Вайнвуд: угол у кинотеатра",
+      "hint": "Угол рядом с кинотеатром. Там иногда стоит один человек, с ним можно заговорить. Нет его - вернись позже.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "IGN",
+          "url": "https://www.ign.com/wikis/gta-5/Easter_Eggs"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-wall-1807",
+      "section": "ls",
+      "title": "Вайнвуд-Хиллз: число 1807",
+      "hint": "Vinewood Hills, стена с числом 1807 и стрелкой.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "Mundobytes",
+          "url": "https://mundobytes.com/en/Easter-eggs-hidden-in-GTA-V/"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-stash-fan",
+      "section": "ls",
+      "title": "Дом Франклина в Строберри: угол за вентилятором",
+      "hint": "Первый дом Франклина, его комната. Дальний правый угол у кровати, за вентилятором.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "Grand Theft Wiki",
+          "url": "https://www.grandtheftwiki.com/Secrets_in_GTA_V"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-michael-fire",
+      "section": "ls",
+      "title": "Дом Майкла: выстрели в него за другого",
+      "hint": "Играй за Франклина или Тревора. Выстрели по дому Майкла и жди звонка. Потом попробуй просто тихо ходить рядом.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "Grand Theft Wiki",
+          "url": "https://www.grandtheftwiki.com/Secrets_in_GTA_V"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-follow-hero",
+      "section": "ls",
+      "title": "Слежка за другим героем",
+      "hint": "Найди в городе героя, за которого сейчас не играешь, и долго иди за ним.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "Grand Theft Wiki",
+          "url": "https://www.grandtheftwiki.com/Secrets_in_GTA_V"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-olympic-nothing",
+      "section": "ls",
+      "title": "Граффити под Olympic Freeway",
+      "hint": "Под шоссе Olympic Freeway, юго-восточнее Ammu-Nation в Pillbox Hill. Прочти надпись на стене. Похожая есть и у восточной стороны Del Perro Pier.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "Grand Theft Wiki",
+          "url": "https://www.grandtheftwiki.com/Secrets_in_GTA_V"
+        },
+        {
+          "name": "Mundobytes",
+          "url": "https://mundobytes.com/en/Easter-eggs-hidden-in-GTA-V/"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-pier-jesse",
+      "section": "ls",
+      "title": "Пирс Дель-Перро: человек в светлом",
+      "hint": "Del Perro Pier. Найди человека по имени Джесси и поговори с ним.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "IGN, References",
+          "url": "https://www.ign.com/wikis/gta-5/References_to_Movies,_TV,_Games_and_Pop_Culture"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-numbers-555",
+      "section": "ls",
+      "title": "Телефон: номера 555-0164, 555-0156, 555-0139",
+      "hint": "Набери с телефона по очереди 555-0164, 555-0156, 555-0139. Послушай каждый до конца.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "Mundobytes",
+          "url": "https://mundobytes.com/en/Easter-eggs-hidden-in-GTA-V/"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-fib-dish",
+      "section": "ls",
+      "title": "Комплекс спутниковых тарелок: утро",
+      "hint": "Grand Senora Desert, большие антенны. Приезжай к 10-11 утра и понаблюдай издалека.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "IGN, Mysteries",
+          "url": "https://www.ign.com/wikis/gta-5/Mysteries"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-gnome",
+      "section": "ls",
+      "title": "Вайнвуд-Хиллз: садовый гном",
+      "hint": "Vinewood Hills, дом недалеко от места, где встречаешь сбежавшую невесту. Осмотри двор.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "Grand Theft Wiki",
+          "url": "https://www.grandtheftwiki.com/Secrets_in_GTA_V"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-sign-back",
+      "section": "ls",
+      "title": "Знак Vinewood: обратная сторона",
+      "hint": "Поднимись к буквам Vinewood и обойди их сзади.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "Grand Theft Wiki",
+          "url": "https://www.grandtheftwiki.com/Secrets_in_GTA_V"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-eight-house",
+      "section": "blaine",
+      "title": "Сэнди-Шорс: полусгоревший дом",
+      "hint": "Полусгоревший дом, от которого начинается цепочка восьмёрок. Осмотри стены внутри. Камень с надписями в нескольких шагах.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "Sportskeeda, Infinity Killer",
+          "url": "https://www.sportskeeda.com/gta/the-gta-5-infinity-killer-all-need-know"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude",
+      "note": "GTA BOOM пишет, что дом с уликами в паре улиц от прежнего жилья."
+    },
+    {
+      "id": "v-eight-rocks-2",
+      "section": "blaine",
+      "title": "След восьмёрок: вторые камни южнее",
+      "hint": "От белых камней со стихом у лагеря с рисунками пришельцев иди немного на юг, к следующей группе камней. Прочти надпись.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "GamesRadar+, Serial Killer",
+          "url": "https://www.gamesradar.com/gta-5-serial-killer-guide"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-prison-yard",
+      "section": "blaine",
+      "title": "След восьмёрок: тюремный двор",
+      "hint": "Bolingbroke Penitentiary, открытый двор, стены посередине. Прочти надпись и посмотри на рисунок рядом. Лети на вертолёте или с парашютом: сразу дадут розыск.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "GamesRadar+, Serial Killer",
+          "url": "https://www.gamesradar.com/gta-5-serial-killer-guide"
+        },
+        {
+          "name": "Sportskeeda, Infinity Killer",
+          "url": "https://www.sportskeeda.com/gta/the-gta-5-infinity-killer-all-need-know"
+        },
+        {
+          "name": "IGN, Blueprint Map",
+          "url": "https://www.ign.com/wikis/gta-5/T.P.E_Blueprint_Map_Secrets"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-eight-islands",
+      "section": "sea",
+      "title": "След восьмёрок: острова севернее Палето-Бэй",
+      "hint": "Группа островков к северу от Paleto Bay. Нырни и осмотри дно вокруг островов. Нужен акваланг, точек восемь.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "GamesRadar+, Serial Killer",
+          "url": "https://www.gamesradar.com/gta-5-serial-killer-guide"
+        },
+        {
+          "name": "IGN",
+          "url": "https://www.ign.com/wikis/gta-5/Easter_Eggs"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-altruist-camp",
+      "section": "blaine",
+      "title": "Лагерь альтруистов: четыре пассажира",
+      "hint": "Только Тревор. Подвези четырёх человек из случайных встреч не туда, куда просят, а в лагерь на Mount Chiliad. Сохранись: встреча одноразовая. После боя обыщи веранды и забери всё до выхода.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "IGN, Altruist Shootout",
+          "url": "https://www.ign.com/wikis/gta-5/Altruist_Cult_Shootout"
+        },
+        {
+          "name": "Bloxodes, Random Events",
+          "url": "https://bloxodes.com/wiki/gta-5/random-events"
+        },
+        {
+          "name": "Pixel Twelve",
+          "url": "https://pixeltwelve.com/articles/gta-5-secret-locations-easter-eggs"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude",
+      "note": "Пассажира, нужного для ограбления, не отвози: он пропадёт насовсем."
+    },
+    {
+      "id": "v-chiliad-glyphs",
+      "section": "blaine",
+      "title": "Гора Чилиад: рисунки на скалах",
+      "hint": "Рисунки разбросаны по скалам Mount Chiliad. Ещё такие же есть у лагеря альтруистов и в лагере хиппи.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "IGN, Aliens",
+          "url": "https://www.ign.com/wikis/gta-5/Aliens_in_GTA_5"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-chiliad-face",
+      "section": "blaine",
+      "title": "Гора Чилиад: северный склон с воздуха",
+      "hint": "Облети на вертолёте северный склон недалеко от канатной дороги. Видно только с воздуха.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "gamepressure",
+          "url": "https://www.gamepressure.com/gtav/easter-eggs-map/zb5679"
+        },
+        {
+          "name": "IGN",
+          "url": "https://www.ign.com/wikis/gta-5/Easter_Eggs"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-chiliad-tunnel",
+      "section": "blaine",
+      "title": "Тоннель под горой Чилиад: двери",
+      "hint": "Автомобильный тоннель между Paleto Bay и Alamo Sea. В нём две двери.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "IGN, Mysteries",
+          "url": "https://www.ign.com/wikis/gta-5/Mysteries"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-altar-sunset",
+      "section": "blaine",
+      "title": "Лагерь альтруистов: тень на закате",
+      "hint": "Перед закатом посмотри на тень алтаря в лагере.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "IGN, Mysteries",
+          "url": "https://www.ign.com/wikis/gta-5/Mysteries"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-hippy-wow",
+      "section": "blaine",
+      "title": "Лагерь хиппи: надпись 6EQUJ5",
+      "hint": "Холм с рисунками у Sandy Shores. Найди среди них 6EQUJ5.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "Grand Theft Wiki",
+          "url": "https://www.grandtheftwiki.com/Secrets_in_GTA_V"
+        },
+        {
+          "name": "IGN, Mysteries",
+          "url": "https://www.ign.com/wikis/gta-5/Mysteries"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-hippy-ring",
+      "section": "blaine",
+      "title": "Лагерь хиппи: письмена по кругу",
+      "hint": "Обойди лагерь хиппи у Sandy Shores по кругу: по нему идёт лента символов.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "IGN, Aliens",
+          "url": "https://www.ign.com/wikis/gta-5/Aliens_in_GTA_5"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-glow-trees",
+      "section": "blaine",
+      "title": "Долина у Humane Labs: деревья ночью",
+      "hint": "Приезжай ночью к холму в долине, где стоит лаборатория. Посмотри на деревья на склоне.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "IGN, Mysteries",
+          "url": "https://www.ign.com/wikis/gta-5/Mysteries"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-gordo-light",
+      "section": "blaine",
+      "title": "Маяк Эль-Гордо: встань под лампой",
+      "hint": "Встань под маяком El Gordo и прицелься в него.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "IGN, Mysteries",
+          "url": "https://www.ign.com/wikis/gta-5/Mysteries"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-gordo-grave",
+      "section": "blaine",
+      "title": "Хребет южнее маяка Эль-Гордо: одинокая могила",
+      "hint": "Вершина хребта к югу от маяка El Gordo.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "Game Rant",
+          "url": "https://gamerant.com/grand-theft-auto-v-hidden-areas/"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-tongva-cave",
+      "section": "blaine",
+      "title": "Тонгва-Хиллз: щель в скале",
+      "hint": "Tongva Hills, юго-западнее With a Paddle. Узкий проход в склоне ведёт внутрь.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "Game Rant",
+          "url": "https://gamerant.com/grand-theft-auto-v-hidden-areas/"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-coast-cave",
+      "section": "blaine",
+      "title": "Восточный берег: грот Coveted Cove",
+      "hint": "Восточное побережье, восточнее RON Alternates Wind Farm. Вход с воды, можно заплыть на лодке. Осмотри и берег, и дно.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "Game Rant",
+          "url": "https://gamerant.com/grand-theft-auto-v-hidden-areas/"
+        },
+        {
+          "name": "IGN, Blueprint Map",
+          "url": "https://www.ign.com/wikis/gta-5/T.P.E_Blueprint_Map_Secrets"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-grapeseed-barn",
+      "section": "blaine",
+      "title": "Грейпсид: странный амбар",
+      "hint": "Амбар в Grapeseed. Загляни внутрь.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "IGN, Mysteries",
+          "url": "https://www.ign.com/wikis/gta-5/Mysteries"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-lost-stage",
+      "section": "blaine",
+      "title": "База The Lost: сцена с тремя прожекторами",
+      "hint": "Штаб Lost MC, сцена с красным, синим и зелёным прожекторами. Попробуй разбить лампы.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "IGN, Mysteries",
+          "url": "https://www.ign.com/wikis/gta-5/Mysteries"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-paleto-mural",
+      "section": "blaine",
+      "title": "Палето-Бэй: стена за полицейским участком",
+      "hint": "Обойди участок в Paleto Bay сзади.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "Mundobytes",
+          "url": "https://mundobytes.com/en/Easter-eggs-hidden-in-GTA-V/"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-uncle-sam",
+      "section": "blaine",
+      "title": "Мастерская в Гранд-Сеньоре: сосед через дорогу",
+      "hint": "Через дорогу от Los Santos Customs в Grand Senora Desert стоит человек в костюме. Поговори с ним.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "IGN, References",
+          "url": "https://www.ign.com/wikis/gta-5/References_to_Movies,_TV,_Games_and_Pop_Culture"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-golden-week",
+      "section": "blaine",
+      "title": "Золотой пейот: точки по дням недели",
+      "hint": "Вс и пн: у главной дороги Raton Canyon. Вт: чуть восточнее, за деревьями. Ср: северо-запад Alamo Sea, круглый выступ. Чт: выступ восточнее. Пт: канава у дороги вдоль северного берега. Сб: гребень над полями Grapeseed, где кончается велотропа. Условия в записи про золотой пейот.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "IGN, Golden Peyote",
+          "url": "https://www.ign.com/wikis/gta-5/Sasquatch_Easter_Egg"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-golden-after",
+      "section": "blaine",
+      "title": "Золотой пейот: если собрал все семь по порядку",
+      "hint": "После субботнего не умирай. Кнопка рыка: L3, на ПК Ctrl. Рычи и иди на ответный звук, проверяя каждую находку по пути. Тропа кончается у Thompson Scrapyard.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "IGN, Golden Peyote",
+          "url": "https://www.ign.com/wikis/gta-5/Sasquatch_Easter_Egg"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-white-camper",
+      "section": "blaine",
+      "title": "Округ Блейн: фургон у дороги и двое в комбинезонах",
+      "hint": "Катайся по Blaine County и смотри на припаркованные автодома. Встреча случайная.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "Grand Theft Wiki",
+          "url": "https://www.grandtheftwiki.com/Secrets_in_GTA_V"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-olifantus-west",
+      "section": "sea",
+      "title": "Майкл: дно у затонувшего Olifantus",
+      "hint": "После четырёх надписей. Западнее Fort Zancudo, рядом с затонувшим Olifantus. Бери субмарину, потом акваланг.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "GamesRadar+, Murder Mystery",
+          "url": "https://www.gamesradar.com/gta-5-murder-mystery-solution-location-guide"
+        },
+        {
+          "name": "Grand Theft Wiki, Murder Mystery",
+          "url": "https://www.grandtheftwiki.com/Murder_Mystery"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-alamo-plane",
+      "section": "sea",
+      "title": "Аламо-Си: дно после миссии Minor Turbulence",
+      "hint": "Пройди Minor Turbulence, потом нырни в Alamo Sea там, куда упал самолёт. Обыщи дно вокруг.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "Game Rant",
+          "url": "https://gamerant.com/grand-theft-auto-v-hidden-areas/"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-yoga-visions",
+      "section": "missions",
+      "title": "Миссия Did Somebody Say Yoga?: полёт",
+      "hint": "Во время видений в этой миссии смотри по сторонам, а не только вперёд.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "IGN, Aliens",
+          "url": "https://www.ign.com/wikis/gta-5/Aliens_in_GTA_5"
+        },
+        {
+          "name": "Mundobytes",
+          "url": "https://mundobytes.com/en/Easter-eggs-hidden-in-GTA-V/"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude",
+      "note": "Mundobytes называет ещё Grass Roots, Michael (The Green Movement)."
+    },
+    {
+      "id": "v-wrap-up-mesa",
+      "section": "missions",
+      "title": "Миссия The Wrap Up: джип наёмников",
+      "hint": "В Kortz Center перебей врагов, но не иди сразу к Тревору. Сначала отгони Canis Mesa в гараж Майкла.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "TheGamer",
+          "url": "https://www.thegamer.com/grand-theft-auto-5-tricks-no-idea-about/"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-got-your-back",
+      "section": "missions",
+      "title": "Got Your Back: номера такси в порту",
+      "hint": "Частный заказ такси Франклина. Перебей The Lost MC в порту и осмотри два такси Emperor. Не задерживайся, приедет полиция.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "Sportskeeda, Rare Cars",
+          "url": "https://www.sportskeeda.com/gta/5-rare-cars-gta-5-may-know"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-hao-penumbra",
+      "section": "missions",
+      "title": "Shift Work: Penumbra Хао",
+      "hint": "Франклин. До начала гонки Shift Work подцепи машину Хао эвакуатором и отвези в гараж.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "Sportskeeda, Rare Cars",
+          "url": "https://www.sportskeeda.com/gta/5-rare-cars-gta-5-may-know"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-last-one",
+      "section": "missions",
+      "title": "Миссия The Last One: не стреляй в финале",
+      "hint": "Открывается после 100%. Если хочешь потом искать золотой пейот, того, за кем гонишься, не убивай.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "IGN, Golden Peyote",
+          "url": "https://www.ign.com/wikis/gta-5/Sasquatch_Easter_Egg"
+        },
+        {
+          "name": "Pixel Twelve",
+          "url": "https://pixeltwelve.com/articles/gta-5-secret-locations-easter-eggs"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-rail-trevor",
+      "section": "missions",
+      "title": "Вагончик Тревора: поезд в 0:55",
+      "hint": "Будь у трейлера Тревора в 0:55 и прочти номер на локомотиве.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "Grand Theft Wiki",
+          "url": "https://www.grandtheftwiki.com/Secrets_in_GTA_V"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-songs-radio",
+      "section": "refs",
+      "title": "Radio Los Santos: Smoke and Ride",
+      "hint": "Слушай Radio Los Santos, пока не попадётся песня Smoke and Ride. Отсылка к Биг Смоуку и Райдеру.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "Grand Theft Wiki",
+          "url": "https://www.grandtheftwiki.com/Secrets_in_GTA_V"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude",
+      "kind": "poi"
+    },
+    {
+      "id": "v-eddie-low",
+      "section": "refs",
+      "title": "Bodhi Тревора: Эдди Лоу из GTA IV",
+      "hint": "Сядь в Bodhi Тревора и слушай рацию.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "Grand Theft Wiki",
+          "url": "https://www.grandtheftwiki.com/Secrets_in_GTA_V"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude",
+      "kind": "poi"
+    },
+    {
+      "id": "v-qub3d",
+      "section": "refs",
+      "title": "Автоматы QUB3D из GTA IV",
+      "hint": "Игровые автоматы QUB3D стоят в разных заведениях. Ищи надпись на корпусе.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "Grand Theft Wiki",
+          "url": "https://www.grandtheftwiki.com/Secrets_in_GTA_V"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude",
+      "kind": "poi"
+    },
+    {
+      "id": "v-capolavoro",
+      "section": "refs",
+      "title": "Кино Capolavoro: сердце Либерти-Сити",
+      "hint": "Сходи в кинотеатр на фильм Capolavoro и досмотри до сцены с сердцем.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "Grand Theft Wiki",
+          "url": "https://www.grandtheftwiki.com/Secrets_in_GTA_V"
+        },
+        {
+          "name": "IGN, References",
+          "url": "https://www.ign.com/wikis/gta-5/References_to_Movies,_TV,_Games_and_Pop_Culture"
+        },
+        {
+          "name": "Mundobytes",
+          "url": "https://mundobytes.com/en/Easter-eggs-hidden-in-GTA-V/"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude",
+      "kind": "poi"
+    },
+    {
+      "id": "v-broker-shop",
+      "section": "refs",
+      "title": "Textile City: магазин Broker",
+      "hint": "Textile City, магазин Broker. На логотипе силуэт района из GTA IV.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "Grand Theft Wiki",
+          "url": "https://www.grandtheftwiki.com/Secrets_in_GTA_V"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude",
+      "kind": "poi"
+    },
+    {
+      "id": "v-bj-smith",
+      "section": "refs",
+      "title": "Чемберлен-Хиллз: центр Би Джея Смита из Vice City",
+      "hint": "BJ Smith Recreational Center в Chamberlain Hills. Ещё есть магазин BJ's Market в East Vinewood.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "Grand Theft Wiki",
+          "url": "https://www.grandtheftwiki.com/Secrets_in_GTA_V"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude",
+      "kind": "poi"
+    },
+    {
+      "id": "v-tommy-clothes",
+      "section": "refs",
+      "title": "Магазины одежды: наряд Томми Версетти из Vice City",
+      "hint": "Играй за Майкла и собери в магазинах наряд Томми.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "Grand Theft Wiki",
+          "url": "https://www.grandtheftwiki.com/Secrets_in_GTA_V"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude",
+      "kind": "poi"
+    },
+    {
+      "id": "v-mask-heist",
+      "section": "refs",
+      "title": "Снаряжение для ограбления: маски из Vice City",
+      "hint": "Подготовка ограбления, комбинезоны и хоккейная маска: как у банды в Malibu Club.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "Grand Theft Wiki",
+          "url": "https://www.grandtheftwiki.com/Secrets_in_GTA_V"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude",
+      "kind": "poi"
+    },
+    {
+      "id": "v-niko-poster",
+      "section": "refs",
+      "title": "Плакат с Нико Белликом",
+      "hint": "Senora Road, плакат на обочине.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "Mundobytes",
+          "url": "https://mundobytes.com/en/Easter-eggs-hidden-in-GTA-V/"
+        },
+        {
+          "name": "Sportskeeda",
+          "url": "https://www.sportskeeda.com/gta/10-easter-eggs-gta-5-story-mode-ufos-max-payne-3"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude",
+      "kind": "poi"
+    },
+    {
+      "id": "v-yusuf",
+      "section": "refs",
+      "title": "Ammu-Nation: отделка Yusuf Amir",
+      "hint": "Раскраски оружия, золотая отделка Yusuf Amir Luxury Finish. Отсылка к The Ballad of Gay Tony.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "Sportskeeda",
+          "url": "https://www.sportskeeda.com/gta/10-easter-eggs-gta-5-story-mode-ufos-max-payne-3"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude",
+      "kind": "poi"
+    },
+    {
+      "id": "v-toothpaste",
+      "section": "refs",
+      "title": "Ванная Майкла: паста CJ's Toothpaste",
+      "hint": "Дом Майкла, ванная. Прочти название на тюбике.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "Sportskeeda",
+          "url": "https://www.sportskeeda.com/gta/10-easter-eggs-gta-5-story-mode-ufos-max-payne-3"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude",
+      "kind": "poi"
+    },
+    {
+      "id": "v-burro",
+      "section": "refs",
+      "title": "Эль-Бурро-Хайтс: район в честь героя GTA III",
+      "hint": "Найди на карте El Burro Heights.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "IGN, Cameos",
+          "url": "https://www.ign.com/wikis/gta-5/Cameos"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude",
+      "kind": "poi"
+    },
+    {
+      "id": "v-carcer-way",
+      "section": "refs",
+      "title": "Carcer Way: город из Manhunt",
+      "hint": "Найди в Лос-Сантосе табличку Carcer Way.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "Mundobytes",
+          "url": "https://mundobytes.com/en/Easter-eggs-hidden-in-GTA-V/"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude",
+      "kind": "poi"
+    },
+    {
+      "id": "v-elysian-fwy",
+      "section": "refs",
+      "title": "Elysian Fields Freeway из L.A. Noire",
+      "hint": "Прочти указатели на шоссе Elysian Fields Freeway.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "Grand Theft Wiki",
+          "url": "https://www.grandtheftwiki.com/Secrets_in_GTA_V"
+        },
+        {
+          "name": "IGN, References",
+          "url": "https://www.ign.com/wikis/gta-5/References_to_Movies,_TV,_Games_and_Pop_Culture"
+        },
+        {
+          "name": "gamepressure",
+          "url": "https://www.gamepressure.com/gtav/easter-eggs-map/zb5679"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude",
+      "kind": "poi"
+    },
+    {
+      "id": "v-escalera",
+      "section": "refs",
+      "title": "Аэропорт: автобус Escalera из Red Dead Redemption",
+      "hint": "Автобус Escalera Tours у аэропорта.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "IGN, References",
+          "url": "https://www.ign.com/wikis/gta-5/References_to_Movies,_TV,_Games_and_Pop_Culture"
+        },
+        {
+          "name": "Grand Theft Wiki",
+          "url": "https://www.grandtheftwiki.com/Secrets_in_GTA_V"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude",
+      "kind": "poi"
+    },
+    {
+      "id": "v-marston-farm",
+      "section": "refs",
+      "title": "Ферма южнее тюрьмы: ранчо Джона Марстона",
+      "hint": "Дорога южнее Bolingbroke Penitentiary, ферма. Сравни с домом из RDR.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "IGN, References",
+          "url": "https://www.ign.com/wikis/gta-5/References_to_Movies,_TV,_Games_and_Pop_Culture"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude",
+      "kind": "poi"
+    },
+    {
+      "id": "v-donald-z",
+      "section": "refs",
+      "title": "Z-Type: машина банды Zaibatsu из GTA 2",
+      "hint": "Z-Type на сайте Legendary Motorsport или в задании Девина.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "gamepressure",
+          "url": "https://www.gamepressure.com/gtav/easter-eggs-map/zb5679"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude",
+      "kind": "poi"
+    },
+    {
+      "id": "v-agent-plate",
+      "section": "refs",
+      "title": "Номер 463NT: отменённая игра Agent",
+      "hint": "В одной из миссий дают машину с номером 463NT. Посматривай на номера.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "IGN, References",
+          "url": "https://www.ign.com/wikis/gta-5/References_to_Movies,_TV,_Games_and_Pop_Culture"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude",
+      "kind": "poi"
+    },
+    {
+      "id": "v-lsgc-1992",
+      "section": "refs",
+      "title": "Гольф-клуб: 1992 год, действие San Andreas",
+      "hint": "Вывеска Los Santos Country Club, год основания.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "Grand Theft Wiki",
+          "url": "https://www.grandtheftwiki.com/Secrets_in_GTA_V"
+        },
+        {
+          "name": "Mundobytes",
+          "url": "https://mundobytes.com/en/Easter-eggs-hidden-in-GTA-V/"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude",
+      "kind": "poi"
+    },
+    {
+      "id": "v-flight-2004",
+      "section": "refs",
+      "title": "Лётная школа: 2004 год, выход San Andreas",
+      "hint": "Вывеска San Andreas Flight School, год основания.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "Grand Theft Wiki",
+          "url": "https://www.grandtheftwiki.com/Secrets_in_GTA_V"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude",
+      "kind": "poi"
+    },
+    {
+      "id": "v-shining-jacket",
+      "section": "refs",
+      "title": "Магазин одежды: куртка из «Сияния»",
+      "hint": "Дешёвый магазин одежды, красная куртка Overlooked.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "Grand Theft Wiki",
+          "url": "https://www.grandtheftwiki.com/Secrets_in_GTA_V"
+        },
+        {
+          "name": "gamepressure",
+          "url": "https://www.gamepressure.com/gtav/easter-eggs-map/zb5679"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude",
+      "kind": "poi"
+    },
+    {
+      "id": "v-xfiles",
+      "section": "refs",
+      "title": "Дом Лестера: плакат из «Секретных материалов»",
+      "hint": "Дом Лестера, плакат с тарелкой и надписью Accept the truth.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "Grand Theft Wiki",
+          "url": "https://www.grandtheftwiki.com/Secrets_in_GTA_V"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude",
+      "kind": "poi"
+    },
+    {
+      "id": "v-excalibur",
+      "section": "refs",
+      "title": "Дом Лестера: меч под фигурками",
+      "hint": "Спальня Лестера, под полкой с фигурками.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "Grand Theft Wiki",
+          "url": "https://www.grandtheftwiki.com/Secrets_in_GTA_V"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude",
+      "kind": "poi"
+    },
+    {
+      "id": "v-boat-calendar",
+      "section": "refs",
+      "title": "Остров Элизиан: календарь I'm on a Boat",
+      "hint": "База Merryweather на Elysian Island, календарь над сейфом. Отсылка к The Lonely Island.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "Grand Theft Wiki",
+          "url": "https://www.grandtheftwiki.com/Secrets_in_GTA_V"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude",
+      "kind": "poi"
+    },
+    {
+      "id": "v-duper-7",
+      "section": "refs",
+      "title": "Los Santos Customs: диски Big Worm из «Пятницы»",
+      "hint": "Мастерская, колёса, раздел Lowrider. Диски Big Worm.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "IGN, References",
+          "url": "https://www.ign.com/wikis/gta-5/References_to_Movies,_TV,_Games_and_Pop_Culture"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude",
+      "kind": "poi"
+    },
+    {
+      "id": "v-iron-barber",
+      "section": "refs",
+      "title": "Парикмахерская у дома Франклина: Тони Старк",
+      "hint": "Парикмахерская рядом с первым домом Франклина. Посмотри на зеркало и на бесплатную бородку.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "IGN, References",
+          "url": "https://www.ign.com/wikis/gta-5/References_to_Movies,_TV,_Games_and_Pop_Culture"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude",
+      "kind": "poi"
+    },
+    {
+      "id": "v-courage-wolf",
+      "section": "refs",
+      "title": "Трейлер Тревора: Courage Wolf",
+      "hint": "Трейлер в Sandy Shores, флаг на авиационную тему.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "IGN, References",
+          "url": "https://www.ign.com/wikis/gta-5/References_to_Movies,_TV,_Games_and_Pop_Culture"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude",
+      "kind": "poi"
+    },
+    {
+      "id": "v-smoke-water",
+      "section": "refs",
+      "title": "Веспуччи-Бич: Smoke on the Water",
+      "hint": "Лавка на Vespucci Beach с названием песни Deep Purple.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "IGN, References",
+          "url": "https://www.ign.com/wikis/gta-5/References_to_Movies,_TV,_Games_and_Pop_Culture"
+        },
+        {
+          "name": "gamepressure",
+          "url": "https://www.gamepressure.com/gtav/easter-eggs-map/zb5679"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude",
+      "kind": "poi"
+    },
+    {
+      "id": "v-goatse-taxi",
+      "section": "refs",
+      "title": "Номер такси 80AAT533",
+      "hint": "Смотри на номера такси: на некоторых мем из двухтысячных.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "IGN, References",
+          "url": "https://www.ign.com/wikis/gta-5/References_to_Movies,_TV,_Games_and_Pop_Culture"
+        },
+        {
+          "name": "gamepressure",
+          "url": "https://www.gamepressure.com/gtav/easter-eggs-map/zb5679"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude",
+      "kind": "poi"
+    },
+    {
+      "id": "v-rehab-island",
+      "section": "refs",
+      "title": "Билборды Rehab Island: Dead Island",
+      "hint": "Рекламные щиты Rehab Island по всему городу.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "Grand Theft Wiki",
+          "url": "https://www.grandtheftwiki.com/Secrets_in_GTA_V"
+        },
+        {
+          "name": "gamepressure",
+          "url": "https://www.gamepressure.com/gtav/easter-eggs-map/zb5679"
+        },
+        {
+          "name": "Mundobytes",
+          "url": "https://mundobytes.com/en/Easter-eggs-hidden-in-GTA-V/"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude",
+      "kind": "poi"
+    },
+    {
+      "id": "v-ghost-device",
+      "section": "refs",
+      "title": "Прибор Омеги из «Охотников за привидениями»",
+      "hint": "Франклин, первая встреча с Омегой. Смотри на прибор у него в руках.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "IGN, References",
+          "url": "https://www.ign.com/wikis/gta-5/References_to_Movies,_TV,_Games_and_Pop_Culture"
+        },
+        {
+          "name": "gamepressure",
+          "url": "https://www.gamepressure.com/gtav/easter-eggs-map/zb5679"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude",
+      "kind": "poi"
+    },
+    {
+      "id": "v-gone-karma",
+      "section": "refs",
+      "title": "Надпись Karma: It's a Chameleon",
+      "hint": "Побочная миссия с фотографом Беверли: стена рядом с ним. Отсылка к Culture Club.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "IGN, References",
+          "url": "https://www.ign.com/wikis/gta-5/References_to_Movies,_TV,_Games_and_Pop_Culture"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude",
+      "kind": "poi"
+    },
+    {
+      "id": "v-live-laugh",
+      "section": "refs",
+      "title": "Квартира Дебры: стена в духе Duke Nukem",
+      "hint": "Квартира Флойда и Дебры, надпись Live, Love, Laugh. Загляни туда и за Тревора.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "Grand Theft Wiki",
+          "url": "https://www.grandtheftwiki.com/Secrets_in_GTA_V"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude",
+      "kind": "poi"
+    },
+    {
+      "id": "v-ac4-map",
+      "section": "refs",
+      "title": "Квартира Дебры: карта из Assassin's Creed IV",
+      "hint": "Та же квартира, картина в одной из спален.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "Grand Theft Wiki",
+          "url": "https://www.grandtheftwiki.com/Secrets_in_GTA_V"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude",
+      "kind": "poi"
+    },
+    {
+      "id": "v-fruit-tree",
+      "section": "refs",
+      "title": "Вайнвуд: The fruit tree is a lie из Portal",
+      "hint": "Переулок в Downtown Vinewood, где начинается Bearing the Truth. Граффити среди надписей Kifflom.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "Grand Theft Wiki",
+          "url": "https://www.grandtheftwiki.com/Secrets_in_GTA_V"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude",
+      "kind": "poi"
+    },
+    {
+      "id": "v-praise-sun",
+      "section": "refs",
+      "title": "Йога Майкла: Praise the Sun из Dark Souls",
+      "hint": "Миссия с йогой, список дополнительных условий.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "IGN, References",
+          "url": "https://www.ign.com/wikis/gta-5/References_to_Movies,_TV,_Games_and_Pop_Culture"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude",
+      "kind": "poi"
+    },
+    {
+      "id": "v-sopranos",
+      "section": "refs",
+      "title": "Дом Майкла: особняк из «Клана Сопрано»",
+      "hint": "Посмотри на дом Майкла снаружи.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "IGN, References",
+          "url": "https://www.ign.com/wikis/gta-5/References_to_Movies,_TV,_Games_and_Pop_Culture"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude",
+      "kind": "poi"
+    },
+    {
+      "id": "v-heat-truck",
+      "section": "refs",
+      "title": "Миссия Blitz Play: налёт из «Схватки»",
+      "hint": "Ограбление бронемашины для FIB.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "IGN, References",
+          "url": "https://www.ign.com/wikis/gta-5/References_to_Movies,_TV,_Games_and_Pop_Culture"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude",
+      "kind": "poi"
+    },
+    {
+      "id": "v-lethal-house",
+      "section": "refs",
+      "title": "Дом теннисиста: «Смертельное оружие 2»",
+      "hint": "Миссия Marriage Counseling, сцена с домом на сваях.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "IGN, References",
+          "url": "https://www.ign.com/wikis/gta-5/References_to_Movies,_TV,_Games_and_Pop_Culture"
+        },
+        {
+          "name": "gamepressure",
+          "url": "https://www.gamepressure.com/gtav/easter-eggs-map/zb5679"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude",
+      "kind": "poi"
+    },
+    {
+      "id": "v-italian-job",
+      "section": "refs",
+      "title": "Финальное ограбление, тихий вариант: «Ограбление по-итальянски»",
+      "hint": "Выбери в The Big Score тихий вариант.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "Grand Theft Wiki",
+          "url": "https://www.grandtheftwiki.com/Secrets_in_GTA_V"
+        },
+        {
+          "name": "IGN, References",
+          "url": "https://www.ign.com/wikis/gta-5/References_to_Movies,_TV,_Games_and_Pop_Culture"
+        },
+        {
+          "name": "gamepressure",
+          "url": "https://www.gamepressure.com/gtav/easter-eggs-map/zb5679"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude",
+      "kind": "poi"
+    },
+    {
+      "id": "v-wise-monkeys",
+      "section": "refs",
+      "title": "Миссия Blitz Play: три мудрые обезьяны",
+      "hint": "Смотри на героев в сцене с Дэйвом Нортоном.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "Sportskeeda",
+          "url": "https://www.sportskeeda.com/gta/10-easter-eggs-gta-5-story-mode-ufos-max-payne-3"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude",
+      "kind": "poi"
+    },
+    {
+      "id": "v-ufo-apes",
+      "section": "refs",
+      "title": "Кинотеатр: «Планета обезьян» в трейлерах",
+      "hint": "Сходи в кино и посмотри трейлеры до фильма.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "gamepressure",
+          "url": "https://www.gamepressure.com/gtav/easter-eggs-map/zb5679"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude",
+      "kind": "poi"
+    },
+    {
+      "id": "v-stars-four",
+      "section": "refs",
+      "title": "Стена с Монро, Чаплином, Уэйном и Элвисом",
+      "hint": "Vinewood Wax Haven, роспись на стене.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "Mundobytes",
+          "url": "https://mundobytes.com/en/Easter-eggs-hidden-in-GTA-V/"
+        },
+        {
+          "name": "gamepressure",
+          "url": "https://www.gamepressure.com/gtav/easter-eggs-map/zb5679"
+        },
+        {
+          "name": "Grand Theft Wiki",
+          "url": "https://www.grandtheftwiki.com/Secrets_in_GTA_V"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude",
+      "kind": "poi"
+    },
+    {
+      "id": "v-vc-lady",
+      "section": "refs",
+      "title": "Laguna Place: девушка с обложки Vice City",
+      "hint": "Laguna Place, чёрно-белый рисунок.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "Mundobytes",
+          "url": "https://mundobytes.com/en/Easter-eggs-hidden-in-GTA-V/"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude",
+      "kind": "poi"
+    },
+    {
+      "id": "v-hippy-feet",
+      "section": "refs",
+      "title": "Магазин Hippy Feet: «Делай ноги»",
+      "hint": "Рядом с Suburban из миссии Friend Request.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "Mundobytes",
+          "url": "https://mundobytes.com/en/Easter-eggs-hidden-in-GTA-V/"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude",
+      "kind": "poi"
+    },
+    {
+      "id": "v-ladder-2010",
+      "section": "refs",
+      "title": "Yellow Jack Inn: Best Seen in 2010, год выхода RDR",
+      "hint": "Дипломы на стенах бара у Sandy Shores.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "Mundobytes",
+          "url": "https://mundobytes.com/en/Easter-eggs-hidden-in-GTA-V/"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude",
+      "kind": "poi"
+    },
+    {
+      "id": "v-cursor",
+      "section": "refs",
+      "title": "Компьютер в игре: посмотри на курсор",
+      "hint": "Сядь за любой компьютер и наведи курсор на ссылку.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "Grand Theft Wiki",
+          "url": "https://www.grandtheftwiki.com/Secrets_in_GTA_V"
+        },
+        {
+          "name": "gamepressure",
+          "url": "https://www.gamepressure.com/gtav/easter-eggs-map/zb5679"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude",
+      "kind": "poi"
+    },
+    {
+      "id": "v-car-space-docker",
+      "section": "cars",
+      "title": "Space Docker Омеги",
+      "hint": "Франклин. Собери все 50 деталей (список ниже) после миссии Far Out, вернись к Омеге и пройди The Final Frontier. Машина стоит в его сарае.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "Sportskeeda, Rare Cars",
+          "url": "https://www.sportskeeda.com/gta/5-rare-cars-gta-5-may-know"
+        },
+        {
+          "name": "IGN, Secret Vehicles",
+          "url": "https://www.ign.com/wikis/gta-5/Secret_Vehicles_Locations"
+        },
+        {
+          "name": "SegmentNext",
+          "url": "https://segmentnext.com/gta-5/items/rare-vehicles"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-car-duke",
+      "section": "cars",
+      "title": "Duke O'Death у кафе в пустыне",
+      "hint": "PS4/Xbox One/ПК и новее. Grand Senora Desert, кафе с заправкой у мотеля. Надень броню, сядь в машину и поезжай. Когда дорогу перекроют, выходи и стреляй первым. Потом в гараж.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "IGN, Duel",
+          "url": "https://www.ign.com/wikis/gta-5/Duel_(Next-gen_Only)"
+        },
+        {
+          "name": "Bloxodes, Random Events",
+          "url": "https://bloxodes.com/wiki/gta-5/random-events"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude",
+      "note": "Изначально для тех, кто перешёл с PS3/Xbox 360."
+    },
+    {
+      "id": "v-car-dodo",
+      "section": "cars",
+      "title": "Гидросамолёт Dodo в Coveted Cove",
+      "hint": "PS4/Xbox One/ПК и новее. Грот восточнее RON Alternates Wind Farm. Подойди по берегу, перебей четверых в катерах, садись и взлетай. На выходе ещё два катера: сразу набирай высоту.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "IGN, Sea Plane",
+          "url": "https://www.ign.com/wikis/gta-5/Sea_Plane_(Next-gen_only)"
+        },
+        {
+          "name": "Bloxodes, Random Events",
+          "url": "https://bloxodes.com/wiki/gta-5/random-events"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-car-monkey",
+      "section": "cars",
+      "title": "Go Go Monkey Blista",
+      "hint": "Сфотографируй на Snapmatic все 50 мозаик с обезьянами (список ниже), потом жди случайную встречу Monkey Mosaic. Не для PS3/Xbox 360.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "Bloxodes, Monkey Mosaics",
+          "url": "https://bloxodes.com/wiki/gta-5/monkey-mosaics"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-car-epsilon-tractor",
+      "section": "cars",
+      "title": "Трактор Эпсилона",
+      "hint": "Майкл. Пройди всю цепочку «Эпсилон» до конца.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "IGN, Exploits",
+          "url": "https://www.ign.com/wikis/gta-5/Exploits_and_Unlocks"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-car-epsilon-bison",
+      "section": "cars",
+      "title": "Голубой Bison Эпсилона",
+      "hint": "Майкл, Chasing the Truth. Пройди миссию, потом езжай за машиной: водитель со временем исчезнет и она остановится.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "Sportskeeda, Rare Cars",
+          "url": "https://www.sportskeeda.com/gta/5-rare-cars-gta-5-may-know"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-car-mariachi",
+      "section": "cars",
+      "title": "Tornado мариачи",
+      "hint": "Тревор, The Civil Border Patrol. Оглуши пассажиров электрошокером и забери машину.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "Sportskeeda, Rare Cars",
+          "url": "https://www.sportskeeda.com/gta/5-rare-cars-gta-5-may-know"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-car-pink-peyote",
+      "section": "cars",
+      "title": "Розовый Peyote",
+      "hint": "Случайная встреча Car Theft 1: Great Ocean Highway в North Chumash у Hookies. Догони угонщика и не возвращай машину.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "Bloxodes, Random Events",
+          "url": "https://bloxodes.com/wiki/gta-5/random-events"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-car-red-rocoto",
+      "section": "cars",
+      "title": "Тёмно-красный Rocoto",
+      "hint": "Случайная встреча Car Theft 2: Exceptionalists Way у аэропорта. Догони угонщика и не возвращай машину.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "Bloxodes, Random Events",
+          "url": "https://bloxodes.com/wiki/gta-5/random-events"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-car-bati",
+      "section": "cars",
+      "title": "Bati 801 даром",
+      "hint": "Случайная встреча Sport Bike Thief: North Rockford Drive в Richman. Догони вора и оставь мотоцикл себе.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "Bloxodes, Random Events",
+          "url": "https://bloxodes.com/wiki/gta-5/random-events"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-car-super-diamond",
+      "section": "cars",
+      "title": "Super Diamond от жениха",
+      "hint": "Случайная встреча Stag Do Running Man: развяжи жениха у столба и отвези на свадьбу. Позже позвонят. Ещё машина бывает в Rockford Hills.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "Sportskeeda, Super Diamond",
+          "url": "https://www.sportskeeda.com/gta/where-find-enus-super-diamond-luxury-sedan-gta-5-story-mode"
+        },
+        {
+          "name": "IGN, Secret Vehicles",
+          "url": "https://www.ign.com/wikis/gta-5/Secret_Vehicles_Locations"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-car-adder",
+      "section": "cars",
+      "title": "Adder на улице",
+      "hint": "Rockford Hills, юго-восточнее Ponsonbys у Portola Drive. Нет машины - отъедь и вернись или смени героя.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "IGN, Secret Vehicles",
+          "url": "https://www.ign.com/wikis/gta-5/Secret_Vehicles_Locations"
+        },
+        {
+          "name": "gamepressure, Unique Vehicles",
+          "url": "https://www.gamepressure.com/gtav/unique-vehicles/ze55bb"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-car-zentorno",
+      "section": "cars",
+      "title": "Zentorno на улице",
+      "hint": "У Los Santos Customs в Burton, у аэропорта или в La Mesa в любое время. Ещё Playa Vista у Bay City Avenue с 6:00 до 18:00 и у Union Depository с 6:00 до 20:00. Появляется не всегда.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "Sportskeeda, Zentorno",
+          "url": "https://www.sportskeeda.com/gta/where-find-zentorno-super-car-gta-5-story-mode"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-car-bullet",
+      "section": "cars",
+      "title": "Bullet на улице",
+      "hint": "Автосалон Симеона в Pillbox Hill, Portola Drive напротив Sessanta Nove, парковка Kortz Center, заправка в Richman Glen. Чаще, если сам на Hexer или Buccaneer.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "Sportskeeda, Bullet",
+          "url": "https://www.sportskeeda.com/gta/where-find-vapid-bullet-supercar-gta-5-story-mode"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-car-banshee",
+      "section": "cars",
+      "title": "Banshee на улице",
+      "hint": "Парковка The Richman Hotel, у Pipeline Inn в Pacific Bluffs, за Ponsonbys в Rockford Hills. Ночью парковка у аэропорта.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "Sportskeeda, Banshee",
+          "url": "https://www.sportskeeda.com/gta/where-easily-find-banshee-sports-car-gta-5-story-mode"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-car-jester",
+      "section": "cars",
+      "title": "Jester на улице",
+      "hint": "Los Santos Customs в Burton или у аэропорта в любое время. Playa Vista с 6:00 до 18:00, Sinner Street у штрафстоянки Mission Row с 10:00 до 16:00.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "Sportskeeda, Jester",
+          "url": "https://www.sportskeeda.com/gta/where-find-dinka-jester-gta-5-story-mode"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-car-coquette",
+      "section": "cars",
+      "title": "Coquette Classic на улице",
+      "hint": "Сначала пройди лётную школу. Потом Los Santos Customs в Burton и у аэропорта, Banner Hotel в Del Perro, ангар Девина в аэропорту.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "Sportskeeda, Coquette Classic",
+          "url": "https://www.sportskeeda.com/gta/where-find-coquette-classic-sports-car-gta-5-story-mode"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-car-sabre",
+      "section": "cars",
+      "title": "Sabre Turbo на улице",
+      "hint": "Чаще после заданий Тревора с Minutemen. Downtown, если едешь на Dominator, Phoenix или Gauntlet.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "Sportskeeda, Sabre Turbo",
+          "url": "https://www.sportskeeda.com/gta/where-find-sabre-turbo-muscle-car-gta-5-story-mode"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-car-dominator",
+      "section": "cars",
+      "title": "Dominator на улице",
+      "hint": "Аэропорт, Rockford Hills, Los Santos Customs в Burton.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "Sportskeeda, Free Roam Cars",
+          "url": "https://www.sportskeeda.com/gta/best-cars-gta-5-story-mode-players-can-find-free-roam"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-car-futo",
+      "section": "cars",
+      "title": "Futo на улице",
+      "hint": "Rockford Hills, аэропорт, порт Лос-Сантоса, бар Pitchers.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "Sportskeeda, Free Roam Cars",
+          "url": "https://www.sportskeeda.com/gta/best-cars-gta-5-story-mode-players-can-find-free-roam"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-car-gauntlet",
+      "section": "cars",
+      "title": "Gauntlet на улице",
+      "hint": "Восток Little Seoul, Rockford Hills, Mission Row, Los Santos Customs в Burton, La Mesa и у аэропорта.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "Sportskeeda, Free Roam Cars",
+          "url": "https://www.sportskeeda.com/gta/best-cars-gta-5-story-mode-players-can-find-free-roam"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-car-injection",
+      "section": "cars",
+      "title": "Injection в пустыне",
+      "hint": "Sandy Shores и ангар McKenzie Field. Багги часто ездят по дороге у аэродрома Sandy Shores.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "Sportskeeda, Free Roam Cars",
+          "url": "https://www.sportskeeda.com/gta/best-cars-gta-5-story-mode-players-can-find-free-roam"
+        },
+        {
+          "name": "TheGamer, Vehicles",
+          "url": "https://www.thegamer.com/gta-5-best-vehicle-spawn-locations/"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-car-infernus",
+      "section": "cars",
+      "title": "Infernus и Voltic у марины",
+      "hint": "La Puerta, парковка Puerta Del Sol Marina. Если пусто, отъедь и вернись.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "TheGamer, Vehicles",
+          "url": "https://www.thegamer.com/gta-5-best-vehicle-spawn-locations/"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-car-michael-road",
+      "section": "cars",
+      "title": "Суперкар рядом с домом Майкла",
+      "hint": "Выйди от Майкла и иди налево, пропусти первый поворот. На маленькой улице за ним обычно стоит дорогая машина.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "TheGamer, Vehicles",
+          "url": "https://www.thegamer.com/gta-5-best-vehicle-spawn-locations/"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-car-ranger",
+      "section": "cars",
+      "title": "Park Ranger",
+      "hint": "За знаком Vinewood, служебная стоянка у антенн. Ещё у тюрьмы Bolingbroke. В магазине не продаётся.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "IGN, Secret Vehicles",
+          "url": "https://www.ign.com/wikis/gta-5/Secret_Vehicles_Locations"
+        },
+        {
+          "name": "SegmentNext",
+          "url": "https://segmentnext.com/gta-5/items/rare-vehicles"
+        },
+        {
+          "name": "gamepressure, Unique Vehicles",
+          "url": "https://www.gamepressure.com/gtav/unique-vehicles/ze55bb"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-car-unmarked",
+      "section": "cars",
+      "title": "Полицейская машина без раскраски",
+      "hint": "Только ночью: Strawberry, под Olympic Freeway, станция метро.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "IGN, Secret Vehicles",
+          "url": "https://www.ign.com/wikis/gta-5/Secret_Vehicles_Locations"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-car-fib",
+      "section": "cars",
+      "title": "FIB Buffalo и FIB Granger",
+      "hint": "Grand Senora Desert, спутниковые антенны, около 10:00. Стоят друг за другом.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "IGN, Secret Vehicles",
+          "url": "https://www.ign.com/wikis/gta-5/Secret_Vehicles_Locations"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-car-tractor",
+      "section": "cars",
+      "title": "Трактор у маяка",
+      "hint": "Дом у маяка, рядом с кустом перед ним.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "IGN, Secret Vehicles",
+          "url": "https://www.ign.com/wikis/gta-5/Secret_Vehicles_Locations"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-car-blazer",
+      "section": "cars",
+      "title": "Квадроцикл Blazer",
+      "hint": "Sandy Shores, улицы вокруг трейлера Тревора.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "IGN, Secret Vehicles",
+          "url": "https://www.ign.com/wikis/gta-5/Secret_Vehicles_Locations"
+        },
+        {
+          "name": "TheGamer, Vehicles",
+          "url": "https://www.thegamer.com/gta-5-best-vehicle-spawn-locations/"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-car-sandking",
+      "section": "cars",
+      "title": "Sandking",
+      "hint": "Vespucci Beach. Sandking XL стоит на том же пляже слева от парка аттракционов.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "IGN, Secret Vehicles",
+          "url": "https://www.ign.com/wikis/gta-5/Secret_Vehicles_Locations"
+        },
+        {
+          "name": "SegmentNext",
+          "url": "https://segmentnext.com/gta-5/items/rare-vehicles"
+        },
+        {
+          "name": "gamepressure, Unique Vehicles",
+          "url": "https://www.gamepressure.com/gtav/unique-vehicles/ze55bb"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-car-lazer",
+      "section": "cars",
+      "title": "Истребитель P-996 Lazer",
+      "hint": "Fort Zancudo. Франклин на быстрой машине с полной шкалой: включи способность у шлагбаума, первый поворот направо, сразу налево и по полосе к самолёту.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "IGN, Exploits",
+          "url": "https://www.ign.com/wikis/gta-5/Exploits_and_Unlocks"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-car-buzzard",
+      "section": "cars",
+      "title": "Вертолёт Buzzard без розыска",
+      "hint": "Здание N.O.O.S.E.: на крышу по лестнице сзади. Двери открываются сами.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "gamepressure, Unique Vehicles",
+          "url": "https://www.gamepressure.com/gtav/unique-vehicles/ze55bb"
+        },
+        {
+          "name": "IGN, Blueprint Map",
+          "url": "https://www.ign.com/wikis/gta-5/T.P.E_Blueprint_Map_Secrets"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-car-jets",
+      "section": "cars",
+      "title": "Luxor и Shamal",
+      "hint": "Аэропорт Лос-Сантоса. Без своего ангара за въезд дают три звезды.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "gamepressure, Unique Vehicles",
+          "url": "https://www.gamepressure.com/gtav/unique-vehicles/ze55bb"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-car-sub",
+      "section": "cars",
+      "title": "Субмарина и лодка с аквалангом",
+      "hint": "Купи Sonar Collections Dock в Paleto Cove после ограбления Merryweather. Субмарина ждёт у причала, лодка появится после разговора Майкла с Эбигейл.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "IGN, Secret Vehicles",
+          "url": "https://www.ign.com/wikis/gta-5/Secret_Vehicles_Locations"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-car-ztype",
+      "section": "cars",
+      "title": "Z-Type",
+      "hint": "Сайт Legendary Motorsport, $10 000 000.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "IGN, Secret Vehicles",
+          "url": "https://www.ign.com/wikis/gta-5/Secret_Vehicles_Locations"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-car-impound",
+      "section": "cars",
+      "title": "Пропала своя машина",
+      "hint": "Проверь штрафстоянку Mission Row: изменённые и купленные машины попадают туда, забрать стоит $250. Взорванную не вернут.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "Bloxodes, Vehicles",
+          "url": "https://bloxodes.com/wiki/gta-5/vehicles"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-car-trucks",
+      "section": "cars",
+      "title": "Грузовики и фургоны",
+      "hint": "Покатайся по порту в юго-восточном углу города. Водители дают сдачи.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "TheGamer, Vehicles",
+          "url": "https://www.thegamer.com/gta-5-best-vehicle-spawn-locations/"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-gun-prison",
+      "section": "weapons",
+      "title": "Пулемёт в тюрьме",
+      "hint": "Bolingbroke, приподнятый мостик между корпусом 9A и вышкой. Розыск дадут сразу.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "IGN, Blueprint Map",
+          "url": "https://www.ign.com/wikis/gta-5/T.P.E_Blueprint_Map_Secrets"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-gun-cove",
+      "section": "weapons",
+      "title": "Гранатомёт в гроте",
+      "hint": "Coveted Cove на восточном берегу, в воде.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "IGN, Blueprint Map",
+          "url": "https://www.ign.com/wikis/gta-5/T.P.E_Blueprint_Map_Secrets"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-gun-noose",
+      "section": "weapons",
+      "title": "РПГ на крыше N.O.O.S.E.",
+      "hint": "Проломи ворота N.O.O.S.E. и заберись на крышу, юго-западная часть.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "IGN, Blueprint Map",
+          "url": "https://www.ign.com/wikis/gta-5/T.P.E_Blueprint_Map_Secrets"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-gun-galileo",
+      "section": "weapons",
+      "title": "Снайперская винтовка у обсерватории",
+      "hint": "Galileo Observatory, у телескопа. Бронежилет у электрических трансформаторов.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "IGN, Blueprint Map",
+          "url": "https://www.ign.com/wikis/gta-5/T.P.E_Blueprint_Map_Secrets"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-gun-altruist",
+      "section": "weapons",
+      "title": "Дробовик и РПГ в лагере альтруистов",
+      "hint": "Дальний дом справа, веранда: автоматический дробовик, РПГ и броня. Бита на камне рядом. Будет бой.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "IGN, Blueprint Map",
+          "url": "https://www.ign.com/wikis/gta-5/T.P.E_Blueprint_Map_Secrets"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-gun-alamo-dock",
+      "section": "weapons",
+      "title": "Граната на причале Аламо-Си",
+      "hint": "Конец причала на Alamo Sea.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "IGN, Blueprint Map",
+          "url": "https://www.ign.com/wikis/gta-5/T.P.E_Blueprint_Map_Secrets"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-gun-grove",
+      "section": "weapons",
+      "title": "Grove Street: задние дворы",
+      "hint": "Дворы на Davis и Grove Street: аптечка, броня, SMG и обрывок письма.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "IGN, Blueprint Map",
+          "url": "https://www.ign.com/wikis/gta-5/T.P.E_Blueprint_Map_Secrets"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-gun-sub-armor",
+      "section": "weapons",
+      "title": "Бронежилеты на затонувших судах",
+      "hint": "Обыскивай каждое судно и самолёт из списка кейсов: на многих лежит броня и оружие.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "gamepressure, Hidden Packages",
+          "url": "https://www.gamepressure.com/gtav/hidden-packages/z4566c"
+        },
+        {
+          "name": "IGN, Hidden Packages",
+          "url": "https://www.ign.com/wikis/gta-5/All_Hidden_Packages_Locations_in_GTA_5"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-gun-advanced",
+      "section": "weapons",
+      "title": "Advanced Rifle раньше магазина",
+      "hint": "Лагерь альтруистов. В магазине винтовка появляется только в самом конце.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "gamepressure, Weapons",
+          "url": "https://www.gamepressure.com/gtav/best-weapons/z3567a"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-parachute-chiliad",
+      "section": "weapons",
+      "title": "Парашют на горе Чилиад",
+      "hint": "Верхняя станция канатной дороги, посадочная платформа. Рядом два мотоцикла.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "Grand Theft Wiki, Mount Chiliad",
+          "url": "https://www.grandtheftwiki.com/Mount_Chiliad_in_GTA_V"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-money-van",
+      "section": "weapons",
+      "title": "Инкассаторские машины",
+      "hint": "Метки на мини-карте, пока едешь. Останови, стреляй в задние двери по центру у ручек. Машина того же места появится через несколько дней.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "IGN, Exploits",
+          "url": "https://www.ign.com/wikis/gta-5/Exploits_and_Unlocks"
+        },
+        {
+          "name": "Bloxodes, Random Events",
+          "url": "https://bloxodes.com/wiki/gta-5/random-events"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-money-case",
+      "section": "weapons",
+      "title": "Кейсы на дне: если кейса нет",
+      "hint": "PS4/Xbox One и новее: доплыви до места, быстро сохранись и сразу загрузись.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "IGN, Hidden Packages",
+          "url": "https://www.ign.com/wikis/gta-5/All_Hidden_Packages_Locations_in_GTA_5"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-ammu-discount",
+      "section": "weapons",
+      "title": "Скидка в Ammu-Nation",
+      "hint": "Пройди все испытания тира. Бронза даёт 10%, серебро 15%, золото 25%.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "IGN, Exploits",
+          "url": "https://www.ign.com/wikis/gta-5/Exploits_and_Unlocks"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-gray-stock",
+      "section": "weapons",
+      "title": "Велосипед и акции",
+      "hint": "Bike Thief City 1: Little Bighorn Avenue в Rancho. Догони вора, верни велосипед и потом проверь почту.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "Bloxodes, Random Events",
+          "url": "https://bloxodes.com/wiki/gta-5/random-events"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-knife-flights",
+      "section": "weapons",
+      "title": "Полёты ножом: 15 проёмов",
+      "hint": "Самолёт боком между зданий. Hawick 1, Downtown Vinewood 1, West Vinewood 2, Pacific Bluffs 1, Del Perro 2, Rockford Hills 2, Little Seoul 1, Pillbox Hill 5. Для 100% хватит восьми.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "Bloxodes, Knife Flights",
+          "url": "https://bloxodes.com/wiki/gta-5/knife-flights"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-ev-packie",
+      "section": "events",
+      "title": "Строберри: побег из аптеки (успей)",
+      "hint": "Strawberry Avenue и Forum Drive, Dollar Pills. Любой герой. Одна попытка: помоги обоим уехать, никого не убивай и не вези к альтруистам. Пригодится в ограблениях.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "Bloxodes, Random Events",
+          "url": "https://bloxodes.com/wiki/gta-5/random-events"
+        },
+        {
+          "name": "IGN, Cameos",
+          "url": "https://www.ign.com/wikis/gta-5/Cameos"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-ev-crash",
+      "section": "events",
+      "title": "Гора Чилиад: авария на шоссе (успей)",
+      "hint": "После ювелирного. Great Ocean Highway у Mount Chiliad, любой герой. Довези до Sandy Shores живой. Пригодится в ограблениях.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "Bloxodes, Random Events",
+          "url": "https://bloxodes.com/wiki/gta-5/random-events"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-ev-simeon",
+      "section": "events",
+      "title": "Автосалон Симеона (успей)",
+      "hint": "Premium Deluxe Motorsport, Майкл или Франклин. Только между Friend Request и ювелирным ограблением.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "Bloxodes, Random Events",
+          "url": "https://bloxodes.com/wiki/gta-5/random-events"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-ev-burial",
+      "section": "events",
+      "title": "Округ Блейн: встреча Burial",
+      "hint": "Любой герой. Спаси девушку и отвези к отцу в Vinewood. По дороге слушай.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "IGN, Cameos",
+          "url": "https://www.ign.com/wikis/gta-5/Cameos"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-ev-surfer",
+      "section": "events",
+      "title": "Фургон Surfer на Smoke Tree Road",
+      "hint": "После Mr. Philips. Grand Senora Desert. Подходи за Тревора и держи способность наготове.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "Bloxodes, Random Events",
+          "url": "https://bloxodes.com/wiki/gta-5/random-events"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-ev-journey",
+      "section": "events",
+      "title": "Автодом у ветряков",
+      "hint": "После Mr. Philips. RON Alternates Wind Farm. Потревожь тех, кто внутри, и готовься.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "Bloxodes, Random Events",
+          "url": "https://bloxodes.com/wiki/gta-5/random-events"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-ev-arrest-1",
+      "section": "events",
+      "title": "Грейпсид: погоня шерифа",
+      "hint": "После Mr. Philips. У O'Neil Farm. Можно помочь любой стороне.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "Bloxodes, Random Events",
+          "url": "https://bloxodes.com/wiki/gta-5/random-events"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-ev-arrest-2",
+      "section": "events",
+      "title": "Шоссе у Rex's Diner: погоня рейнджера",
+      "hint": "После Mr. Philips. Senora Freeway у ветряков. Можно помочь любой стороне.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "Bloxodes, Random Events",
+          "url": "https://bloxodes.com/wiki/gta-5/random-events"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-ev-atm",
+      "section": "events",
+      "title": "Банкоматы: вор с кошельком",
+      "hint": "Случается у разных банкоматов. Догони вора. В прогресс идёт только первый раз.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "Bloxodes, Random Events",
+          "url": "https://bloxodes.com/wiki/gta-5/random-events"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-ev-bike2",
+      "section": "events",
+      "title": "Хоувик: угон велосипеда",
+      "hint": "Bridge Street в Hawick. Догони вора.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "Bloxodes, Random Events",
+          "url": "https://bloxodes.com/wiki/gta-5/random-events"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-ev-store-1",
+      "section": "events",
+      "title": "Хоувик: байкеры грабят магазин",
+      "hint": "Hawick Avenue. Догони и реши, возвращать ли добычу.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "Bloxodes, Random Events",
+          "url": "https://bloxodes.com/wiki/gta-5/random-events"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-ev-store-2",
+      "section": "events",
+      "title": "Textile City: байкеры и кошелёк",
+      "hint": "San Andreas Avenue. Догони и реши, возвращать ли добычу.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "Bloxodes, Random Events",
+          "url": "https://bloxodes.com/wiki/gta-5/random-events"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-ev-store-3",
+      "section": "events",
+      "title": "Грейпсид: байкеры и кошелёк",
+      "hint": "После Mr. Philips. Grapeseed Main Street.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "Bloxodes, Random Events",
+          "url": "https://bloxodes.com/wiki/gta-5/random-events"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-ev-store-4",
+      "section": "events",
+      "title": "Route 68: байкеры и кошелёк",
+      "hint": "После Mr. Philips. Grand Senora Desert, рядом с Checkout!",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "Bloxodes, Random Events",
+          "url": "https://bloxodes.com/wiki/gta-5/random-events"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-ev-mug-1",
+      "section": "events",
+      "title": "Чемберлен-Хиллз: грабёж",
+      "hint": "Strawberry Avenue. Догони грабителя.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "Bloxodes, Random Events",
+          "url": "https://bloxodes.com/wiki/gta-5/random-events"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-ev-mug-2",
+      "section": "events",
+      "title": "Хоувик: нападение в переулке",
+      "hint": "Meteor Street. Вмешайся сразу, иначе не успеешь.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "Bloxodes, Random Events",
+          "url": "https://bloxodes.com/wiki/gta-5/random-events"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-ev-mug-3",
+      "section": "events",
+      "title": "Пиллбокс-Хилл: грабёж",
+      "hint": "Vespucci Boulevard. Догони грабителя.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "Bloxodes, Random Events",
+          "url": "https://bloxodes.com/wiki/gta-5/random-events"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-ev-shop-1",
+      "section": "events",
+      "title": "Рокфорд-Хиллз: ограбление Bob Mulét",
+      "hint": "Eastbourne Way. Догони грабителя.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "Bloxodes, Random Events",
+          "url": "https://bloxodes.com/wiki/gta-5/random-events"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-ev-shop-2",
+      "section": "events",
+      "title": "Дель-Перро: ограбление Suburban",
+      "hint": "Prosperity Street Promenade. Верни сумку, если собираешься покупать там одежду.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "Bloxodes, Random Events",
+          "url": "https://bloxodes.com/wiki/gta-5/random-events"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-ev-harmony",
+      "section": "events",
+      "title": "Хармони: перестрелка на Route 68",
+      "hint": "После Mr. Philips. Можно помочь любой стороне.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "Bloxodes, Random Events",
+          "url": "https://bloxodes.com/wiki/gta-5/random-events"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-ev-border-1",
+      "section": "events",
+      "title": "Mount Haan Road: засада мотоциклистов",
+      "hint": "После Mr. Philips. Отбейся.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "Bloxodes, Random Events",
+          "url": "https://bloxodes.com/wiki/gta-5/random-events"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-ev-border-2",
+      "section": "events",
+      "title": "Татавиам: засада мотоциклистов",
+      "hint": "После Mr. Philips. Tataviam Mountains.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "Bloxodes, Random Events",
+          "url": "https://bloxodes.com/wiki/gta-5/random-events"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-ev-border-3",
+      "section": "events",
+      "title": "Каньон Рэтон: засада мотоциклистов",
+      "hint": "После Mr. Philips. Raton Canyon.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "Bloxodes, Random Events",
+          "url": "https://bloxodes.com/wiki/gta-5/random-events"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-ev-burro",
+      "section": "events",
+      "title": "Эль-Бурро-Хайтс: незнакомка зовёт за собой",
+      "hint": "После Complications, Майкл или Тревор. El Rancho Boulevard и Fudge Lane. Иди за ней без оружия в руках.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "Bloxodes, Random Events",
+          "url": "https://bloxodes.com/wiki/gta-5/random-events"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-ev-lamesa",
+      "section": "events",
+      "title": "Ла-Меса: незнакомка в переулке",
+      "hint": "После Mr. Philips. Supply Street. Иди за ней, но будь готов.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "Bloxodes, Random Events",
+          "url": "https://bloxodes.com/wiki/gta-5/random-events"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-ev-marina",
+      "section": "events",
+      "title": "Аламо-Си: байкеры на Marina Drive",
+      "hint": "После Friends Reunited, Майкл или Франклин. Успей спасти того, кого бьют.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "Bloxodes, Random Events",
+          "url": "https://bloxodes.com/wiki/gta-5/random-events"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-ev-braddock",
+      "section": "events",
+      "title": "Braddock Farm: перестрелка (одна попытка)",
+      "hint": "После Mr. Philips, только Тревор. Севернее Grapeseed. Забери чемодан.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "Bloxodes, Random Events",
+          "url": "https://bloxodes.com/wiki/gta-5/random-events"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-ev-count",
+      "section": "events",
+      "title": "Сколько встреч нужно для 100%",
+      "hint": "Любых 14. Проходить все не обязательно.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "Bloxodes, Random Events",
+          "url": "https://bloxodes.com/wiki/gta-5/random-events"
+        },
+        {
+          "name": "IGN, Random Events",
+          "url": "https://www.ign.com/wikis/gta-5/Random_Events"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-ct-finger",
+      "section": "controls",
+      "title": "Показать средний палец из машины",
+      "hint": "Выбери в колесе оружия «без оружия», потом L1 / LB. Лучше видно в кабриолете или на мотоцикле.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "IGN, Exploits",
+          "url": "https://www.ign.com/wikis/gta-5/Exploits_and_Unlocks"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-ct-flip",
+      "section": "controls",
+      "title": "Кувырок в прыжке",
+      "hint": "Прыгни (Квадрат / X), в воздухе нажми Круг / B. Так же можно сбить человека с ног.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "IGN, Exploits",
+          "url": "https://www.ign.com/wikis/gta-5/Exploits_and_Unlocks"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-ct-slowmo",
+      "section": "controls",
+      "title": "Замедление в машине за любого героя",
+      "hint": "Держи открытым колесо радио: крестовина ←, на ПК Q. Руль при этом работает.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "IGN, Exploits",
+          "url": "https://www.ign.com/wikis/gta-5/Exploits_and_Unlocks"
+        },
+        {
+          "name": "GTA BOOM, Controls",
+          "url": "https://www.gtaboom.com/gta-5-controls-pc-keyboard-playstation-and-xbox/"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-ct-repair",
+      "section": "controls",
+      "title": "Починить машину без мастерской",
+      "hint": "Вне миссии переключись на другого героя и сразу обратно.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "IGN, Exploits",
+          "url": "https://www.ign.com/wikis/gta-5/Exploits_and_Unlocks"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-ct-heal",
+      "section": "controls",
+      "title": "Вылечиться без аптечки",
+      "hint": "Вне миссии переключись на другого героя и сразу обратно.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "IGN, Exploits",
+          "url": "https://www.ign.com/wikis/gta-5/Exploits_and_Unlocks"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-ct-alarm",
+      "section": "controls",
+      "title": "Выключить сигнализацию угнанной машины",
+      "hint": "Поставь паузу и вернись в игру. Или посигналь.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "TheGamer",
+          "url": "https://www.thegamer.com/grand-theft-auto-5-tricks-no-idea-about/"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-ct-roof",
+      "section": "controls",
+      "title": "Поднять и опустить крышу кабриолета",
+      "hint": "Остановись и держи крестовину →. ПК: держи H.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "GTA BOOM, Controls",
+          "url": "https://www.gtaboom.com/gta-5-controls-pc-keyboard-playstation-and-xbox/"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-ct-duck",
+      "section": "controls",
+      "title": "Пригнуться в машине",
+      "hint": "PS: Крест. Xbox: A. ПК: X.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "GTA BOOM, Controls",
+          "url": "https://www.gtaboom.com/gta-5-controls-pc-keyboard-playstation-and-xbox/"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-ct-cine",
+      "section": "controls",
+      "title": "Кинокамера в машине",
+      "hint": "PS: Круг. Xbox: B. ПК: R. Замедление внутри неё: R3, на ПК L.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "GTA BOOM, Controls",
+          "url": "https://www.gtaboom.com/gta-5-controls-pc-keyboard-playstation-and-xbox/"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-ct-grenade",
+      "section": "controls",
+      "title": "Бросить гранату, не убирая оружия",
+      "hint": "PS: L2 и крестовина ←. Xbox: LT и крестовина ←. ПК: G.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "GTA BOOM, Controls",
+          "url": "https://www.gtaboom.com/gta-5-controls-pc-keyboard-playstation-and-xbox/"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-ct-flash",
+      "section": "controls",
+      "title": "Фонарик и прицел на оружии",
+      "hint": "Прицелься и нажми крестовину →. ПК: E.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "GTA BOOM, Controls",
+          "url": "https://www.gtaboom.com/gta-5-controls-pc-keyboard-playstation-and-xbox/"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-ct-special",
+      "section": "controls",
+      "title": "Способность героя",
+      "hint": "Нажми L3 и R3 вместе. ПК: Caps Lock.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "GTA BOOM, Controls",
+          "url": "https://www.gtaboom.com/gta-5-controls-pc-keyboard-playstation-and-xbox/"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-ct-switch",
+      "section": "controls",
+      "title": "Быстро сменить героя на ПК",
+      "hint": "F5 Майкл, F6 Франклин, F7 Тревор.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "GTA BOOM, Controls",
+          "url": "https://www.gtaboom.com/gta-5-controls-pc-keyboard-playstation-and-xbox/"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-ct-radar",
+      "section": "controls",
+      "title": "Увеличить карту на радаре",
+      "hint": "Коротко нажми крестовину ↓. ПК: Z.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "GTA BOOM, Controls",
+          "url": "https://www.gtaboom.com/gta-5-controls-pc-keyboard-playstation-and-xbox/"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-ct-para",
+      "section": "controls",
+      "title": "Точное приземление с парашютом",
+      "hint": "PS: держи L1 и R1 вместе. Дым: держи Крест.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "GTA BOOM, Controls",
+          "url": "https://www.gtaboom.com/gta-5-controls-pc-keyboard-playstation-and-xbox/"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-ct-stunt",
+      "section": "controls",
+      "title": "Скорость замедления в трюке",
+      "hint": "Во время трюка двигай правый стик вверх или вниз. ПК: колесо мыши.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "GTA BOOM, Controls",
+          "url": "https://www.gtaboom.com/gta-5-controls-pc-keyboard-playstation-and-xbox/"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-ct-stealth",
+      "section": "controls",
+      "title": "Тихий шаг",
+      "hint": "Нажми L3. ПК: левый Ctrl.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "GTA BOOM, Controls",
+          "url": "https://www.gtaboom.com/gta-5-controls-pc-keyboard-playstation-and-xbox/"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-ct-dodge",
+      "section": "controls",
+      "title": "Уклониться в драке",
+      "hint": "В драке жми Квадрат / X. ПК: пробел.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "GTA BOOM, Controls",
+          "url": "https://www.gtaboom.com/gta-5-controls-pc-keyboard-playstation-and-xbox/"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-ct-camera",
+      "section": "controls",
+      "title": "Гримаса на фото",
+      "hint": "В камере телефона нажми L3. Сетка: R1, режим камеры: R3.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "GTA BOOM, Controls",
+          "url": "https://www.gtaboom.com/gta-5-controls-pc-keyboard-playstation-and-xbox/"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-ct-skyfall",
+      "section": "controls",
+      "title": "Пережить чит Skyfall",
+      "hint": "Лети строго вертикально лицом вниз.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "IGN, Exploits",
+          "url": "https://www.ign.com/wikis/gta-5/Exploits_and_Unlocks"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-ct-stock",
+      "section": "controls",
+      "title": "Уронить акции конкурента",
+      "hint": "Купил акции компании - порть на улице товар её соперника.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "TheGamer",
+          "url": "https://www.thegamer.com/grand-theft-auto-5-tricks-no-idea-about/"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-ct-chop",
+      "section": "controls",
+      "title": "Чоп находит обрывки письма",
+      "hint": "Франклин. Попроси Чопа искать: он чует обрывки поблизости.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "Bloxodes, Letter Scraps",
+          "url": "https://bloxodes.com/wiki/gta-5/letter-scraps"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-ct-rails",
+      "section": "controls",
+      "title": "Оторваться от полиции",
+      "hint": "Поезжай по рельсам, туда полиция не едет. Или смени машину, или заедь в мастерскую, пока тебя не видят.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "IGN, Exploits",
+          "url": "https://www.ign.com/wikis/gta-5/Exploits_and_Unlocks"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-ct-ammu-ally",
+      "section": "controls",
+      "title": "Продавец Ammu-Nation на твоей стороне",
+      "hint": "Забеги в магазин от полиции и не доставай оружие.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "TheGamer",
+          "url": "https://www.thegamer.com/grand-theft-auto-5-tricks-no-idea-about/"
+        }
+      ],
+      "added": "2026-11-30",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-ct-hair",
+      "section": "controls",
+      "title": "Новые причёски",
+      "hint": "Зайди на Lifeinvader и подпишись на Herr Kutz Barber.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "IGN, Exploits",
+          "url": "https://www.ign.com/wikis/gta-5/Exploits_and_Unlocks"
         }
       ],
       "added": "2026-11-30",
