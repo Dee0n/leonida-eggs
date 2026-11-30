@@ -142,6 +142,11 @@ class PollsTests(unittest.TestCase):
             for poll in polls:
                 (self.assertIn if "gta5" in poll["games"] else self.assertNotIn)(f'data-poll="{poll["id"]}"', page)
 
+    def test_every_picture_is_on_the_site(self) -> None:
+        for page in sorted((build.ROOT / "docs").rglob("*.html")):
+            for src in re.findall(r'<img[^>]*src="([^"]*images/[^"]+)"', page.read_text(encoding="utf-8")):
+                self.assertTrue((page.parent / src).is_file(), f"{page}: {src}")
+
     def test_site_has_no_dead_links(self) -> None:
         for page in sorted((build.ROOT / "docs").rglob("*.html")):
             text = page.read_text(encoding="utf-8")

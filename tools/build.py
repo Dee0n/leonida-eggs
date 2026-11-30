@@ -902,6 +902,7 @@ MODERN_CSS = """
   .code { font-weight: 700; }
   .prompts { display: flex; justify-content: flex-end; gap: 22px; font: 700 15px var(--ui); text-transform: uppercase; letter-spacing: .03em; }
   .prompts span { display: inline-flex; align-items: center; gap: 7px; }
+  .det .th { margin-top: 16px; } .det .th img { display: block; max-width: 100%; height: auto; }
   .poll { padding: 4px 0 18px; border-bottom: 1px solid var(--line); margin-bottom: 18px; }
   .poll .bt { font: 700 13px var(--ui); text-transform: uppercase; letter-spacing: .08em; color: var(--mute); }
   .poll > b { display: block; font: 700 24px var(--ui); text-transform: uppercase; margin: 4px 0 8px; }
@@ -1729,10 +1730,12 @@ def write_game(data: dict) -> None:
     save("modern.html", render_modern(data, links=dict(links, **{"Печать": "print-modern.html", "PDF": f"{g['out']}_modern.pdf",
                                                                "Другая игра": (base["short"], "../modern.html")}),
                                       img_prefix="../", need_credit=True), title, head)
+    # на бумагу фото второй игры не идут: их почти две сотни
+    paper = dict(data, entries=[{k: v for k, v in e.items() if k != "image"} for e in data["entries"]])
     plinks = {k: ("index.html" + v if v.startswith("#") else "index.html" if v == "./" else v) for k, v in links.items()}
     plinks["Наверх"] = "#"
-    pages = (("print.html", render_print_html(data, links=plinks, img_prefix="../", need_credit=True, footer_url=url + "print.html"), f"{g['out']}.pdf"),
-             ("print-modern.html", render_modern(data, img_prefix="../", need_credit=True, print_mode=True, footer_url=url + "modern.html"), f"{g['out']}_modern.pdf"))
+    pages = (("print.html", render_print_html(paper, links=plinks, img_prefix="../", need_credit=True, footer_url=url + "print.html"), f"{g['out']}.pdf"),
+             ("print-modern.html", render_modern(paper, img_prefix="../", need_credit=True, print_mode=True, footer_url=url + "modern.html"), f"{g['out']}_modern.pdf"))
     for name, page, pdf in pages:
         path = save(name, page, f"{g['short']}: версия для печати - {g['brand']}", noindex)
         print(f"Готово: {out / pdf}" if make_pdf(path, out / pdf) else f"PDF не собран: {pdf}")
@@ -1777,7 +1780,7 @@ def cmd_site(args: argparse.Namespace) -> int:
         shutil.rmtree(img_dir)
     img_dir.mkdir()
     published = 0
-    for item in list(data["entries"]) + list(data["sections"]):
+    for item in [x for game in load_games() for x in game["entries"] + game["sections"]]:
         rel = item.get("image")
         if rel and item.get("image_source") and (ROOT / rel).is_file():
             shutil.copy2(ROOT / rel, SITE / rel)

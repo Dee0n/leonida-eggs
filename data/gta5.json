@@ -603,7 +603,12 @@
         }
       ],
       "added": "2026-11-30",
-      "added_by": "claude"
+      "added_by": "claude",
+      "image": "images/v-prologue-bridge.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:LudendorffAerialView-GTAV.jpg"
+      }
     },
     {
       "id": "v-predator-scope",
@@ -665,7 +670,12 @@
         }
       ],
       "added": "2026-11-30",
-      "added_by": "claude"
+      "added_by": "claude",
+      "image": "images/v-lamesa-cold.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:LaMesa-GTAV.png"
+      }
     },
     {
       "id": "v-richman-party",
@@ -707,7 +717,12 @@
         }
       ],
       "added": "2026-11-30",
-      "added_by": "claude"
+      "added_by": "claude",
+      "image": "images/v-vinewood-juice.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:VinewoodHillsSouth-GTAV.png"
+      }
     },
     {
       "id": "v-dial-up",
@@ -741,7 +756,12 @@
         }
       ],
       "added": "2026-11-30",
-      "added_by": "claude"
+      "added_by": "claude",
+      "image": "images/v-vespucci-guard.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:VespucciBeach-GTAV.png"
+      }
     },
     {
       "id": "v-gordo-2300",
@@ -768,7 +788,12 @@
         }
       ],
       "added": "2026-11-30",
-      "added_by": "claude"
+      "added_by": "claude",
+      "image": "images/v-gordo-2300.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:MountGordo-GTAV-nextgen.png"
+      }
     },
     {
       "id": "v-chiliad-mural",
@@ -787,7 +812,12 @@
         }
       ],
       "added": "2026-11-30",
-      "added_by": "claude"
+      "added_by": "claude",
+      "image": "images/v-chiliad-mural.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:Pala-Springs-AT-GTAV-Ride.png"
+      }
     },
     {
       "id": "v-chiliad-0300",
@@ -810,7 +840,12 @@
         }
       ],
       "added": "2026-11-30",
-      "added_by": "claude"
+      "added_by": "claude",
+      "image": "images/v-chiliad-0300.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:MountChiliad-GTAV.png"
+      }
     },
     {
       "id": "v-zancudo-sky",
@@ -833,7 +868,12 @@
         }
       ],
       "added": "2026-11-30",
-      "added_by": "claude"
+      "added_by": "claude",
+      "image": "images/v-zancudo-sky.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:Fort_Zancudo_GTAV_Vehicle_Access_Jumps.png"
+      }
     },
     {
       "id": "v-hippy-sky",
@@ -856,7 +896,12 @@
         }
       ],
       "added": "2026-11-30",
-      "added_by": "claude"
+      "added_by": "claude",
+      "image": "images/v-hippy-sky.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:BeamMeUp-GTAV.png"
+      }
     },
     {
       "id": "v-cliff-1900",
@@ -884,7 +929,12 @@
       ],
       "added": "2026-11-30",
       "added_by": "claude",
-      "note": "С земли: gamepressure и Grand Theft Wiki пишут, что не запускается."
+      "note": "С земли: gamepressure и Grand Theft Wiki пишут, что не запускается.",
+      "image": "images/v-cliff-1900.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:SandyShoresAirfield-GTAV-SignView.jpg"
+      }
     },
     {
       "id": "v-case-25000",
@@ -907,7 +957,12 @@
         }
       ],
       "added": "2026-11-30",
-      "added_by": "claude"
+      "added_by": "claude",
+      "image": "images/v-case-25000.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:ChiliadMountainStateWilderness-GTAV.png"
+      }
     },
     {
       "id": "v-eight-rocks",
@@ -930,7 +985,12 @@
         }
       ],
       "added": "2026-11-30",
-      "added_by": "claude"
+      "added_by": "claude",
+      "image": "images/v-eight-rocks.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:SandyShores-GTAV-overview.jpg"
+      }
     },
     {
       "id": "v-cell-9a",
@@ -946,7 +1006,12 @@
       ],
       "added": "2026-11-30",
       "added_by": "claude",
-      "note": "Цепочку через тюрьму упоминает и IGN, но камеру называет только Mundobytes."
+      "note": "Цепочку через тюрьму упоминает и IGN, но камеру называет только Mundobytes.",
+      "image": "images/v-cell-9a.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:BolingbrokePenitentiary-GTAV.png"
+      }
     },
     {
       "id": "v-alamo-house",
@@ -961,7 +1026,12 @@
         }
       ],
       "added": "2026-11-30",
-      "added_by": "claude"
+      "added_by": "claude",
+      "image": "images/v-alamo-house.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:AlamoSea-GTAV-East.png"
+      }
     },
     {
       "id": "v-golden-peyote",
@@ -977,7 +1047,12 @@
       ],
       "added": "2026-11-30",
       "added_by": "claude",
-      "note": "Условия у IGN названы приблизительными. Карты точек по дням есть на странице."
+      "note": "Условия у IGN названы приблизительными. Карты точек по дням есть на странице.",
+      "image": "images/v-golden-peyote.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:RatonCanyon-GTAV.png"
+      }
     },
     {
       "id": "v-sea-paleto",
@@ -1000,7 +1075,12 @@
         }
       ],
       "added": "2026-11-30",
-      "added_by": "claude"
+      "added_by": "claude",
+      "image": "images/v-sea-paleto.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:PaletoBay-GTAV-Aerial.jpg"
+      }
     },
     {
       "id": "v-sea-jet",
@@ -1016,7 +1096,12 @@
       ],
       "added": "2026-11-30",
       "added_by": "claude",
-      "note": "gamepressure тоже упоминает это место, но без координат."
+      "note": "gamepressure тоже упоминает это место, но без координат.",
+      "image": "images/v-sea-jet.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:PaletoForest-GTAV.png"
+      }
     },
     {
       "id": "v-sea-hatch",
@@ -1043,7 +1128,12 @@
         }
       ],
       "added": "2026-11-30",
-      "added_by": "claude"
+      "added_by": "claude",
+      "image": "images/v-sea-hatch.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:SanChianskiMountainRange-GTAV-Montage.png"
+      }
     },
     {
       "id": "v-sea-tank",
@@ -1058,7 +1148,12 @@
         }
       ],
       "added": "2026-11-30",
-      "added_by": "claude"
+      "added_by": "claude",
+      "image": "images/v-sea-tank.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:HumaneLabsandResearch-GTAV.png"
+      }
     },
     {
       "id": "v-sea-bones",
@@ -1074,7 +1169,12 @@
       ],
       "added": "2026-11-30",
       "added_by": "claude",
-      "note": "GamesRadar помещает похожую находку у восточного края карты."
+      "note": "GamesRadar помещает похожую находку у восточного края карты.",
+      "image": "images/v-sea-bones.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:ChumashSign-OnFreeway-GTAV.png"
+      }
     },
     {
       "id": "v-michael-niko",
@@ -1098,7 +1198,12 @@
       ],
       "added": "2026-11-30",
       "added_by": "claude",
-      "kind": "poi"
+      "kind": "poi",
+      "image": "images/v-michael-niko.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:DeSantaResidence-GTAV.png"
+      }
     },
     {
       "id": "v-yellow-jack",
@@ -1118,7 +1223,12 @@
       ],
       "added": "2026-11-30",
       "added_by": "claude",
-      "kind": "poi"
+      "kind": "poi",
+      "image": "images/v-yellow-jack.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:YellowJackInn-GTAV.jpg"
+      }
     },
     {
       "id": "v-welcome-back",
@@ -1138,7 +1248,12 @@
       ],
       "added": "2026-11-30",
       "added_by": "claude",
-      "kind": "poi"
+      "kind": "poi",
+      "image": "images/v-welcome-back.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:FamiliesMural-GTAV-WelcomeBack.jpg"
+      }
     },
     {
       "id": "v-grove-bmx",
@@ -1162,7 +1277,12 @@
       ],
       "added": "2026-11-30",
       "added_by": "claude",
-      "kind": "poi"
+      "kind": "poi",
+      "image": "images/v-grove-bmx.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:GroveStreet-GTAV.png"
+      }
     },
     {
       "id": "v-better-cj",
@@ -1206,7 +1326,12 @@
       ],
       "added": "2026-11-30",
       "added_by": "claude",
-      "kind": "poi"
+      "kind": "poi",
+      "image": "images/v-lester-cj.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:LestersHouse-GTAV.png"
+      }
     },
     {
       "id": "v-oh-records",
@@ -1226,7 +1351,12 @@
       ],
       "added": "2026-11-30",
       "added_by": "claude",
-      "kind": "poi"
+      "kind": "poi",
+      "image": "images/v-oh-records.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:3671WhispymoundDrive-GTAV.JPG"
+      }
     },
     {
       "id": "v-donald-love",
@@ -1246,7 +1376,12 @@
       ],
       "added": "2026-11-30",
       "added_by": "claude",
-      "kind": "poi"
+      "kind": "poi",
+      "image": "images/v-oh-records.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:3671WhispymoundDrive-GTAV.JPG"
+      }
     },
     {
       "id": "v-red-dead-book",
@@ -1274,7 +1409,12 @@
       ],
       "added": "2026-11-30",
       "added_by": "claude",
-      "kind": "poi"
+      "kind": "poi",
+      "image": "images/v-oh-records.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:3671WhispymoundDrive-GTAV.JPG"
+      }
     },
     {
       "id": "v-marston-wall",
@@ -1319,7 +1459,12 @@
       ],
       "added": "2026-11-30",
       "added_by": "claude",
-      "kind": "poi"
+      "kind": "poi",
+      "image": "images/v-eight-rocks.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:SandyShores-GTAV-overview.jpg"
+      }
     },
     {
       "id": "v-octopus",
@@ -1335,7 +1480,12 @@
       ],
       "added": "2026-11-30",
       "added_by": "claude",
-      "kind": "poi"
+      "kind": "poi",
+      "image": "images/v-octopus.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:Octopus-GTAV-Bow.png"
+      }
     },
     {
       "id": "v-liberty-gps",
@@ -1351,7 +1501,12 @@
       ],
       "added": "2026-11-30",
       "added_by": "claude",
-      "kind": "poi"
+      "kind": "poi",
+      "image": "images/v-liberty-gps.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:Speeder-GTAV-front.png"
+      }
     },
     {
       "id": "v-gta1-graffiti",
@@ -1367,7 +1522,12 @@
       ],
       "added": "2026-11-30",
       "added_by": "claude",
-      "kind": "poi"
+      "kind": "poi",
+      "image": "images/v-gta1-graffiti.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:LowPowerStreet-GTAV.png"
+      }
     },
     {
       "id": "v-vc-towels",
@@ -1383,7 +1543,12 @@
       ],
       "added": "2026-11-30",
       "added_by": "claude",
-      "kind": "poi"
+      "kind": "poi",
+      "image": "images/v-vespucci-guard.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:VespucciBeach-GTAV.png"
+      }
     },
     {
       "id": "v-manhunt-mask",
@@ -1403,7 +1568,12 @@
       ],
       "added": "2026-11-30",
       "added_by": "claude",
-      "kind": "poi"
+      "kind": "poi",
+      "image": "images/v-manhunt-mask.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:VespucciMovieMasks-GTAV-Masks-PigMask.png"
+      }
     },
     {
       "id": "v-max-payne-shirt",
@@ -1431,7 +1601,12 @@
       ],
       "added": "2026-11-30",
       "added_by": "claude",
-      "kind": "poi"
+      "kind": "poi",
+      "image": "images/v-max-payne-shirt.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:SubUrban-GTAV-Interior.png"
+      }
     },
     {
       "id": "v-bully-hopkins",
@@ -1451,7 +1626,12 @@
       ],
       "added": "2026-11-30",
       "added_by": "claude",
-      "kind": "poi"
+      "kind": "poi",
+      "image": "images/v-bully-hopkins.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:VanillaUnicorn-GTAV-Daylight.png"
+      }
     },
     {
       "id": "v-bttf-121",
@@ -1495,7 +1675,12 @@
       ],
       "added": "2026-11-30",
       "added_by": "claude",
-      "kind": "poi"
+      "kind": "poi",
+      "image": "images/v-halo-walk.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:VinewoodWalkofFame-GTAV-PCScreenshot.png"
+      }
     },
     {
       "id": "v-drive-jacket",
@@ -1512,7 +1697,12 @@
       "added": "2026-11-30",
       "added_by": "claude",
       "kind": "poi",
-      "note": "Куртку упоминают и Grand Theft Wiki, и Mundobytes, но магазин описывают иначе: рядом с домом Тревора."
+      "note": "Куртку упоминают и Grand Theft Wiki, и Mundobytes, но магазин описывают иначе: рядом с домом Тревора.",
+      "image": "images/v-drive-jacket.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:Discount_Store-GTAV-Grapeseed.png"
+      }
     },
     {
       "id": "v-jb700",
@@ -1532,7 +1722,12 @@
       ],
       "added": "2026-11-30",
       "added_by": "claude",
-      "kind": "poi"
+      "kind": "poi",
+      "image": "images/v-jb700.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:JB700-GTAV-front.png"
+      }
     },
     {
       "id": "v-fujiwara",
@@ -1548,7 +1743,12 @@
       ],
       "added": "2026-11-30",
       "added_by": "claude",
-      "kind": "poi"
+      "kind": "poi",
+      "image": "images/v-fujiwara.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:LosSantosCustoms-GTAV-Burton.png"
+      }
     },
     {
       "id": "v-claptrap",
@@ -1568,7 +1768,12 @@
       ],
       "added": "2026-11-30",
       "added_by": "claude",
-      "kind": "poi"
+      "kind": "poi",
+      "image": "images/v-sea-paleto.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:PaletoBay-GTAV-Aerial.jpg"
+      }
     },
     {
       "id": "v-beam-me",
@@ -1588,7 +1793,12 @@
       ],
       "added": "2026-11-30",
       "added_by": "claude",
-      "kind": "poi"
+      "kind": "poi",
+      "image": "images/v-eight-rocks.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:SandyShores-GTAV-overview.jpg"
+      }
     },
     {
       "id": "v-bishops",
@@ -1608,7 +1818,12 @@
       ],
       "added": "2026-11-30",
       "added_by": "claude",
-      "kind": "poi"
+      "kind": "poi",
+      "image": "images/v-bishops.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:BishopsWTF-GTAVe.png"
+      }
     },
     {
       "id": "v-car-tune",
@@ -1628,7 +1843,12 @@
       ],
       "added": "2026-11-30",
       "added_by": "claude",
-      "kind": "poi"
+      "kind": "poi",
+      "image": "images/v-car-tune.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:CarTuneNetwork-GTAV.png"
+      }
     },
     {
       "id": "v-nyan",
@@ -1648,7 +1868,12 @@
       ],
       "added": "2026-11-30",
       "added_by": "claude",
-      "kind": "poi"
+      "kind": "poi",
+      "image": "images/v-nyan.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:ChamberlainHills-GTAV.png"
+      }
     },
     {
       "id": "v-jackie-brown",
@@ -1692,7 +1917,12 @@
       ],
       "added": "2026-11-30",
       "added_by": "claude",
-      "kind": "poi"
+      "kind": "poi",
+      "image": "images/v-lester-cj.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:LestersHouse-GTAV.png"
+      }
     },
     {
       "id": "v-bugs-death",
@@ -1712,7 +1942,12 @@
       ],
       "added": "2026-11-30",
       "added_by": "claude",
-      "kind": "poi"
+      "kind": "poi",
+      "image": "images/v-bugs-death.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:BugstarsWarehouse-GTAV.png"
+      }
     },
     {
       "id": "v-crash-tour",
@@ -1736,7 +1971,12 @@
       ],
       "added": "2026-11-30",
       "added_by": "claude",
-      "kind": "poi"
+      "kind": "poi",
+      "image": "images/v-crash-tour.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:VinewoodStarTours-GTAV-LoadedBus.png"
+      }
     },
     {
       "id": "v-cheat-how",
@@ -2609,7 +2849,12 @@
       ],
       "added": "2026-11-30",
       "added_by": "claude",
-      "note": "По Grand Theft Wiki цепочка открыта только тем, кто перешёл с PS3/Xbox 360."
+      "note": "По Grand Theft Wiki цепочка открыта только тем, кто перешёл с PS3/Xbox 360.",
+      "image": "images/v-palms-theatre.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:OrientalTheater-GTAV.png"
+      }
     },
     {
       "id": "v-city-hall-wall",
@@ -2647,7 +2892,12 @@
         }
       ],
       "added": "2026-11-30",
-      "added_by": "claude"
+      "added_by": "claude",
+      "image": "images/v-galileo-wall.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:GalileoObservatory-GTAV-South.png"
+      }
     },
     {
       "id": "v-gentry-wall",
@@ -2666,7 +2916,12 @@
         }
       ],
       "added": "2026-11-30",
-      "added_by": "claude"
+      "added_by": "claude",
+      "image": "images/v-gentry-wall.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:GentryManorHotel-GTAV.png"
+      }
     },
     {
       "id": "v-richards-desk",
@@ -2685,7 +2940,12 @@
         }
       ],
       "added": "2026-11-30",
-      "added_by": "claude"
+      "added_by": "claude",
+      "image": "images/v-richards-desk.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:SolomonRichardsOffice-GTAV-PS4.jpg"
+      }
     },
     {
       "id": "v-chaparral-mine",
@@ -2708,7 +2968,12 @@
         }
       ],
       "added": "2026-11-30",
-      "added_by": "claude"
+      "added_by": "claude",
+      "image": "images/v-chaparral-mine.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:GreatChaparral-GTAV.jpg"
+      }
     },
     {
       "id": "v-vinewood-corner",
@@ -2738,7 +3003,12 @@
         }
       ],
       "added": "2026-11-30",
-      "added_by": "claude"
+      "added_by": "claude",
+      "image": "images/v-vinewood-juice.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:VinewoodHillsSouth-GTAV.png"
+      }
     },
     {
       "id": "v-stash-fan",
@@ -2753,7 +3023,12 @@
         }
       ],
       "added": "2026-11-30",
-      "added_by": "claude"
+      "added_by": "claude",
+      "image": "images/v-stash-fan.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:Strawberry-GTAV.png"
+      }
     },
     {
       "id": "v-michael-fire",
@@ -2768,7 +3043,12 @@
         }
       ],
       "added": "2026-11-30",
-      "added_by": "claude"
+      "added_by": "claude",
+      "image": "images/v-michael-niko.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:DeSantaResidence-GTAV.png"
+      }
     },
     {
       "id": "v-follow-hero",
@@ -2802,7 +3082,12 @@
         }
       ],
       "added": "2026-11-30",
-      "added_by": "claude"
+      "added_by": "claude",
+      "image": "images/v-olympic-nothing.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:Interstate4-GTAV.jpg"
+      }
     },
     {
       "id": "v-pier-jesse",
@@ -2817,7 +3102,12 @@
         }
       ],
       "added": "2026-11-30",
-      "added_by": "claude"
+      "added_by": "claude",
+      "image": "images/v-pier-jesse.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:DelPerroPier-GTAV.png"
+      }
     },
     {
       "id": "v-numbers-555",
@@ -2847,7 +3137,12 @@
         }
       ],
       "added": "2026-11-30",
-      "added_by": "claude"
+      "added_by": "claude",
+      "image": "images/v-fib-dish.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:GrandSenoraDesertOverview-GTAV.jpg"
+      }
     },
     {
       "id": "v-gnome",
@@ -2862,7 +3157,12 @@
         }
       ],
       "added": "2026-11-30",
-      "added_by": "claude"
+      "added_by": "claude",
+      "image": "images/v-vinewood-juice.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:VinewoodHillsSouth-GTAV.png"
+      }
     },
     {
       "id": "v-sign-back",
@@ -2893,7 +3193,12 @@
       ],
       "added": "2026-11-30",
       "added_by": "claude",
-      "note": "GTA BOOM пишет, что дом с уликами в паре улиц от прежнего жилья."
+      "note": "GTA BOOM пишет, что дом с уликами в паре улиц от прежнего жилья.",
+      "image": "images/v-eight-rocks.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:SandyShores-GTAV-overview.jpg"
+      }
     },
     {
       "id": "v-eight-rocks-2",
@@ -2908,7 +3213,12 @@
         }
       ],
       "added": "2026-11-30",
-      "added_by": "claude"
+      "added_by": "claude",
+      "image": "images/v-eight-rocks.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:SandyShores-GTAV-overview.jpg"
+      }
     },
     {
       "id": "v-prison-yard",
@@ -2931,7 +3241,12 @@
         }
       ],
       "added": "2026-11-30",
-      "added_by": "claude"
+      "added_by": "claude",
+      "image": "images/v-cell-9a.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:BolingbrokePenitentiary-GTAV.png"
+      }
     },
     {
       "id": "v-eight-islands",
@@ -2950,7 +3265,12 @@
         }
       ],
       "added": "2026-11-30",
-      "added_by": "claude"
+      "added_by": "claude",
+      "image": "images/v-sea-paleto.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:PaletoBay-GTAV-Aerial.jpg"
+      }
     },
     {
       "id": "v-altruist-camp",
@@ -2974,7 +3294,12 @@
       ],
       "added": "2026-11-30",
       "added_by": "claude",
-      "note": "Пассажира, нужного для ограбления, не отвози: он пропадёт насовсем."
+      "note": "Пассажира, нужного для ограбления, не отвози: он пропадёт насовсем.",
+      "image": "images/v-altruist-camp.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:AltruistCamp-GTAV.png"
+      }
     },
     {
       "id": "v-chiliad-glyphs",
@@ -2989,7 +3314,12 @@
         }
       ],
       "added": "2026-11-30",
-      "added_by": "claude"
+      "added_by": "claude",
+      "image": "images/v-chiliad-0300.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:MountChiliad-GTAV.png"
+      }
     },
     {
       "id": "v-chiliad-face",
@@ -3008,7 +3338,12 @@
         }
       ],
       "added": "2026-11-30",
-      "added_by": "claude"
+      "added_by": "claude",
+      "image": "images/v-chiliad-0300.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:MountChiliad-GTAV.png"
+      }
     },
     {
       "id": "v-chiliad-tunnel",
@@ -3023,7 +3358,12 @@
         }
       ],
       "added": "2026-11-30",
-      "added_by": "claude"
+      "added_by": "claude",
+      "image": "images/v-chiliad-0300.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:MountChiliad-GTAV.png"
+      }
     },
     {
       "id": "v-altar-sunset",
@@ -3038,7 +3378,12 @@
         }
       ],
       "added": "2026-11-30",
-      "added_by": "claude"
+      "added_by": "claude",
+      "image": "images/v-altruist-camp.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:AltruistCamp-GTAV.png"
+      }
     },
     {
       "id": "v-hippy-wow",
@@ -3057,7 +3402,12 @@
         }
       ],
       "added": "2026-11-30",
-      "added_by": "claude"
+      "added_by": "claude",
+      "image": "images/v-hippy-wow.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:BeamMeUp-GTAV-AerialView.jpg"
+      }
     },
     {
       "id": "v-hippy-ring",
@@ -3072,7 +3422,12 @@
         }
       ],
       "added": "2026-11-30",
-      "added_by": "claude"
+      "added_by": "claude",
+      "image": "images/v-hippy-sky.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:BeamMeUp-GTAV.png"
+      }
     },
     {
       "id": "v-glow-trees",
@@ -3087,7 +3442,12 @@
         }
       ],
       "added": "2026-11-30",
-      "added_by": "claude"
+      "added_by": "claude",
+      "image": "images/v-sea-tank.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:HumaneLabsandResearch-GTAV.png"
+      }
     },
     {
       "id": "v-gordo-light",
@@ -3102,7 +3462,12 @@
         }
       ],
       "added": "2026-11-30",
-      "added_by": "claude"
+      "added_by": "claude",
+      "image": "images/v-gordo-light.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:ElGordoLighthouse-GTAV-PC.jpg"
+      }
     },
     {
       "id": "v-gordo-grave",
@@ -3117,7 +3482,12 @@
         }
       ],
       "added": "2026-11-30",
-      "added_by": "claude"
+      "added_by": "claude",
+      "image": "images/v-gordo-grave.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:ElGordoLighthouse-GTAV-ViewfromCliff.jpg"
+      }
     },
     {
       "id": "v-tongva-cave",
@@ -3151,7 +3521,12 @@
         }
       ],
       "added": "2026-11-30",
-      "added_by": "claude"
+      "added_by": "claude",
+      "image": "images/v-coast-cave.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:Coveted_Cove_GTAV_Overview.jpg"
+      }
     },
     {
       "id": "v-grapeseed-barn",
@@ -3166,7 +3541,12 @@
         }
       ],
       "added": "2026-11-30",
-      "added_by": "claude"
+      "added_by": "claude",
+      "image": "images/v-grapeseed-barn.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:Grapeseed-GTAV-Downtown.jpg"
+      }
     },
     {
       "id": "v-lost-stage",
@@ -3181,7 +3561,12 @@
         }
       ],
       "added": "2026-11-30",
-      "added_by": "claude"
+      "added_by": "claude",
+      "image": "images/v-lost-stage.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:EastVinewood-GTAV.png"
+      }
     },
     {
       "id": "v-paleto-mural",
@@ -3196,7 +3581,12 @@
         }
       ],
       "added": "2026-11-30",
-      "added_by": "claude"
+      "added_by": "claude",
+      "image": "images/v-paleto-mural.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:PaletoBaySheriff%27sOffice-GTAV.png"
+      }
     },
     {
       "id": "v-uncle-sam",
@@ -3211,7 +3601,12 @@
         }
       ],
       "added": "2026-11-30",
-      "added_by": "claude"
+      "added_by": "claude",
+      "image": "images/v-fib-dish.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:GrandSenoraDesertOverview-GTAV.jpg"
+      }
     },
     {
       "id": "v-golden-week",
@@ -3290,7 +3685,12 @@
         }
       ],
       "added": "2026-11-30",
-      "added_by": "claude"
+      "added_by": "claude",
+      "image": "images/v-alamo-plane.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:AlamoSea-GTAV-West.png"
+      }
     },
     {
       "id": "v-yoga-visions",
@@ -3325,7 +3725,12 @@
         }
       ],
       "added": "2026-11-30",
-      "added_by": "claude"
+      "added_by": "claude",
+      "image": "images/v-wrap-up-mesa.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:Mesa-merryweather-black-front-gtav.png"
+      }
     },
     {
       "id": "v-got-your-back",
@@ -3340,7 +3745,12 @@
         }
       ],
       "added": "2026-11-30",
-      "added_by": "claude"
+      "added_by": "claude",
+      "image": "images/v-got-your-back.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:Terminal-GTAV-nextgen.jpg"
+      }
     },
     {
       "id": "v-hao-penumbra",
@@ -3355,7 +3765,12 @@
         }
       ],
       "added": "2026-11-30",
-      "added_by": "claude"
+      "added_by": "claude",
+      "image": "images/v-hao-penumbra.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:Penumbra-GTAV-front-Hao.png"
+      }
     },
     {
       "id": "v-last-one",
@@ -3389,7 +3804,12 @@
         }
       ],
       "added": "2026-11-30",
-      "added_by": "claude"
+      "added_by": "claude",
+      "image": "images/v-rail-trevor.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:TrevorTrailer-GTAV.png"
+      }
     },
     {
       "id": "v-songs-radio",
@@ -3421,7 +3841,12 @@
       ],
       "added": "2026-11-30",
       "added_by": "claude",
-      "kind": "poi"
+      "kind": "poi",
+      "image": "images/v-eddie-low.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:Bodhi-GTAV-Front2-Trevor.png"
+      }
     },
     {
       "id": "v-qub3d",
@@ -3437,7 +3862,12 @@
       ],
       "added": "2026-11-30",
       "added_by": "claude",
-      "kind": "poi"
+      "kind": "poi",
+      "image": "images/v-qub3d.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:QUB3D-GTAV.jpg"
+      }
     },
     {
       "id": "v-capolavoro",
@@ -3477,7 +3907,12 @@
       ],
       "added": "2026-11-30",
       "added_by": "claude",
-      "kind": "poi"
+      "kind": "poi",
+      "image": "images/v-broker-shop.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:TextileCity-GTAV-Mashup.png"
+      }
     },
     {
       "id": "v-bj-smith",
@@ -3509,7 +3944,12 @@
       ],
       "added": "2026-11-30",
       "added_by": "claude",
-      "kind": "poi"
+      "kind": "poi",
+      "image": "images/v-tommy-clothes.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:PonsonbysPortolaDrive-GTAV-DaylightFront.png"
+      }
     },
     {
       "id": "v-mask-heist",
@@ -3561,7 +4001,12 @@
       ],
       "added": "2026-11-30",
       "added_by": "claude",
-      "kind": "poi"
+      "kind": "poi",
+      "image": "images/v-yusuf.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:AmmuNation-GTAV-Screenshot.jpg"
+      }
     },
     {
       "id": "v-toothpaste",
@@ -3577,7 +4022,12 @@
       ],
       "added": "2026-11-30",
       "added_by": "claude",
-      "kind": "poi"
+      "kind": "poi",
+      "image": "images/v-michael-niko.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:DeSantaResidence-GTAV.png"
+      }
     },
     {
       "id": "v-burro",
@@ -3593,7 +4043,12 @@
       ],
       "added": "2026-11-30",
       "added_by": "claude",
-      "kind": "poi"
+      "kind": "poi",
+      "image": "images/v-burro.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:ElBurroHeights-GTAV.png"
+      }
     },
     {
       "id": "v-carcer-way",
@@ -3633,7 +4088,12 @@
       ],
       "added": "2026-11-30",
       "added_by": "claude",
-      "kind": "poi"
+      "kind": "poi",
+      "image": "images/v-elysian-fwy.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:ElysianFieldsFreeway-GTAV-Route20Aerial.jpg"
+      }
     },
     {
       "id": "v-escalera",
@@ -3653,7 +4113,12 @@
       ],
       "added": "2026-11-30",
       "added_by": "claude",
-      "kind": "poi"
+      "kind": "poi",
+      "image": "images/v-escalera.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:LosSantosInternationalAirport-GTAV.png"
+      }
     },
     {
       "id": "v-marston-farm",
@@ -3685,7 +4150,12 @@
       ],
       "added": "2026-11-30",
       "added_by": "claude",
-      "kind": "poi"
+      "kind": "poi",
+      "image": "images/v-donald-z.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:ZType-GTAV-FrontQuarter.png"
+      }
     },
     {
       "id": "v-agent-plate",
@@ -3721,7 +4191,12 @@
       ],
       "added": "2026-11-30",
       "added_by": "claude",
-      "kind": "poi"
+      "kind": "poi",
+      "image": "images/v-lsgc-1992.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:LosSantosGolfClub-GTAV-FrontView.jpg"
+      }
     },
     {
       "id": "v-flight-2004",
@@ -3757,7 +4232,12 @@
       ],
       "added": "2026-11-30",
       "added_by": "claude",
-      "kind": "poi"
+      "kind": "poi",
+      "image": "images/v-shining-jacket.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:Binco-GTAV-Vinewood.png"
+      }
     },
     {
       "id": "v-xfiles",
@@ -3773,7 +4253,12 @@
       ],
       "added": "2026-11-30",
       "added_by": "claude",
-      "kind": "poi"
+      "kind": "poi",
+      "image": "images/v-lester-cj.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:LestersHouse-GTAV.png"
+      }
     },
     {
       "id": "v-excalibur",
@@ -3789,7 +4274,12 @@
       ],
       "added": "2026-11-30",
       "added_by": "claude",
-      "kind": "poi"
+      "kind": "poi",
+      "image": "images/v-lester-cj.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:LestersHouse-GTAV.png"
+      }
     },
     {
       "id": "v-boat-calendar",
@@ -3805,7 +4295,12 @@
       ],
       "added": "2026-11-30",
       "added_by": "claude",
-      "kind": "poi"
+      "kind": "poi",
+      "image": "images/v-boat-calendar.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:ElysianIsland-GTAV.png"
+      }
     },
     {
       "id": "v-duper-7",
@@ -3821,7 +4316,12 @@
       ],
       "added": "2026-11-30",
       "added_by": "claude",
-      "kind": "poi"
+      "kind": "poi",
+      "image": "images/v-fujiwara.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:LosSantosCustoms-GTAV-Burton.png"
+      }
     },
     {
       "id": "v-iron-barber",
@@ -3837,7 +4337,12 @@
       ],
       "added": "2026-11-30",
       "added_by": "claude",
-      "kind": "poi"
+      "kind": "poi",
+      "image": "images/v-iron-barber.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:Barbers-GTAVee-HerrKutzBarber-Davis.jpg"
+      }
     },
     {
       "id": "v-courage-wolf",
@@ -3853,7 +4358,12 @@
       ],
       "added": "2026-11-30",
       "added_by": "claude",
-      "kind": "poi"
+      "kind": "poi",
+      "image": "images/v-rail-trevor.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:TrevorTrailer-GTAV.png"
+      }
     },
     {
       "id": "v-smoke-water",
@@ -3917,7 +4427,12 @@
       ],
       "added": "2026-11-30",
       "added_by": "claude",
-      "kind": "poi"
+      "kind": "poi",
+      "image": "images/v-rehab-island.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:RehabIsland-GTAV-Billboard.jpg"
+      }
     },
     {
       "id": "v-ghost-device",
@@ -4001,7 +4516,12 @@
       ],
       "added": "2026-11-30",
       "added_by": "claude",
-      "kind": "poi"
+      "kind": "poi",
+      "image": "images/v-fruit-tree.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:DowntownVinewood-AerialView-GTAV.png"
+      }
     },
     {
       "id": "v-praise-sun",
@@ -4033,7 +4553,12 @@
       ],
       "added": "2026-11-30",
       "added_by": "claude",
-      "kind": "poi"
+      "kind": "poi",
+      "image": "images/v-michael-niko.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:DeSantaResidence-GTAV.png"
+      }
     },
     {
       "id": "v-heat-truck",
@@ -4125,7 +4650,12 @@
       ],
       "added": "2026-11-30",
       "added_by": "claude",
-      "kind": "poi"
+      "kind": "poi",
+      "image": "images/v-ufo-apes.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:DopplerCinema-GTAV-Building.png"
+      }
     },
     {
       "id": "v-stars-four",
@@ -4165,7 +4695,12 @@
       ],
       "added": "2026-11-30",
       "added_by": "claude",
-      "kind": "poi"
+      "kind": "poi",
+      "image": "images/v-vc-lady.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:LagunaPlace-GTAVee.jpg"
+      }
     },
     {
       "id": "v-hippy-feet",
@@ -4181,7 +4716,12 @@
       ],
       "added": "2026-11-30",
       "added_by": "claude",
-      "kind": "poi"
+      "kind": "poi",
+      "image": "images/v-hippy-feet.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:HippyFeet-GTAV.png"
+      }
     },
     {
       "id": "v-ladder-2010",
@@ -4197,7 +4737,12 @@
       ],
       "added": "2026-11-30",
       "added_by": "claude",
-      "kind": "poi"
+      "kind": "poi",
+      "image": "images/v-ladder-2010.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:YellowJackInn-GTAV-Interior.jpg"
+      }
     },
     {
       "id": "v-cursor",
@@ -4240,7 +4785,12 @@
         }
       ],
       "added": "2026-11-30",
-      "added_by": "claude"
+      "added_by": "claude",
+      "image": "images/v-car-space-docker.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:SpaceDocker-GTAV-front.png"
+      }
     },
     {
       "id": "v-car-duke",
@@ -4260,7 +4810,12 @@
       ],
       "added": "2026-11-30",
       "added_by": "claude",
-      "note": "Изначально для тех, кто перешёл с PS3/Xbox 360."
+      "note": "Изначально для тех, кто перешёл с PS3/Xbox 360.",
+      "image": "images/v-car-duke.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:DukeODeath-GTAV-front.png"
+      }
     },
     {
       "id": "v-car-dodo",
@@ -4279,7 +4834,12 @@
         }
       ],
       "added": "2026-11-30",
-      "added_by": "claude"
+      "added_by": "claude",
+      "image": "images/v-car-dodo.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:Dodo-GTAV-front.png"
+      }
     },
     {
       "id": "v-car-monkey",
@@ -4294,7 +4854,12 @@
         }
       ],
       "added": "2026-11-30",
-      "added_by": "claude"
+      "added_by": "claude",
+      "image": "images/v-car-monkey.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:GoGoMonkeyBlista-GTAVe-FrontQuarter.png"
+      }
     },
     {
       "id": "v-car-epsilon-tractor",
@@ -4309,7 +4874,12 @@
         }
       ],
       "added": "2026-11-30",
-      "added_by": "claude"
+      "added_by": "claude",
+      "image": "images/v-car-epsilon-tractor.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:Tractor-GTAV-front.png"
+      }
     },
     {
       "id": "v-car-epsilon-bison",
@@ -4339,7 +4909,12 @@
         }
       ],
       "added": "2026-11-30",
-      "added_by": "claude"
+      "added_by": "claude",
+      "image": "images/v-car-mariachi.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:Tornado4-GTAV-front.png"
+      }
     },
     {
       "id": "v-car-pink-peyote",
@@ -4384,7 +4959,12 @@
         }
       ],
       "added": "2026-11-30",
-      "added_by": "claude"
+      "added_by": "claude",
+      "image": "images/v-car-bati.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:Bati801-GTAV-front.png"
+      }
     },
     {
       "id": "v-car-super-diamond",
@@ -4403,7 +4983,12 @@
         }
       ],
       "added": "2026-11-30",
-      "added_by": "claude"
+      "added_by": "claude",
+      "image": "images/v-car-super-diamond.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:SuperDiamond-GTAV-front.png"
+      }
     },
     {
       "id": "v-car-adder",
@@ -4422,7 +5007,12 @@
         }
       ],
       "added": "2026-11-30",
-      "added_by": "claude"
+      "added_by": "claude",
+      "image": "images/v-car-adder.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:Adder-GTAV-front.png"
+      }
     },
     {
       "id": "v-car-zentorno",
@@ -4437,7 +5027,12 @@
         }
       ],
       "added": "2026-11-30",
-      "added_by": "claude"
+      "added_by": "claude",
+      "image": "images/v-car-zentorno.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:Zentorno-GTAVee-FrontQuarter.png"
+      }
     },
     {
       "id": "v-car-bullet",
@@ -4452,7 +5047,12 @@
         }
       ],
       "added": "2026-11-30",
-      "added_by": "claude"
+      "added_by": "claude",
+      "image": "images/v-car-bullet.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:Bullet-GTAVe-front.png"
+      }
     },
     {
       "id": "v-car-banshee",
@@ -4467,7 +5067,12 @@
         }
       ],
       "added": "2026-11-30",
-      "added_by": "claude"
+      "added_by": "claude",
+      "image": "images/v-car-banshee.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:Banshee-GTAV-Front.png"
+      }
     },
     {
       "id": "v-car-jester",
@@ -4482,7 +5087,12 @@
         }
       ],
       "added": "2026-11-30",
-      "added_by": "claude"
+      "added_by": "claude",
+      "image": "images/v-car-jester.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:Jester-GTAVe-FrontQuarter.png"
+      }
     },
     {
       "id": "v-car-coquette",
@@ -4497,7 +5107,12 @@
         }
       ],
       "added": "2026-11-30",
-      "added_by": "claude"
+      "added_by": "claude",
+      "image": "images/v-car-coquette.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:CoquetteClassic-GTAV-front.png"
+      }
     },
     {
       "id": "v-car-sabre",
@@ -4512,7 +5127,12 @@
         }
       ],
       "added": "2026-11-30",
-      "added_by": "claude"
+      "added_by": "claude",
+      "image": "images/v-car-sabre.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:SabreTurbo-GTAV-front.png"
+      }
     },
     {
       "id": "v-car-dominator",
@@ -4527,7 +5147,12 @@
         }
       ],
       "added": "2026-11-30",
-      "added_by": "claude"
+      "added_by": "claude",
+      "image": "images/v-car-dominator.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:Dominator-GTAV-front.png"
+      }
     },
     {
       "id": "v-car-futo",
@@ -4542,7 +5167,12 @@
         }
       ],
       "added": "2026-11-30",
-      "added_by": "claude"
+      "added_by": "claude",
+      "image": "images/v-car-futo.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:Futo-GTAVee-FrontQuarter.png"
+      }
     },
     {
       "id": "v-car-gauntlet",
@@ -4557,7 +5187,12 @@
         }
       ],
       "added": "2026-11-30",
-      "added_by": "claude"
+      "added_by": "claude",
+      "image": "images/v-car-gauntlet.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:Gauntlet-GTAV-front.png"
+      }
     },
     {
       "id": "v-car-injection",
@@ -4576,7 +5211,12 @@
         }
       ],
       "added": "2026-11-30",
-      "added_by": "claude"
+      "added_by": "claude",
+      "image": "images/v-car-injection.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:Injection-GTAV-front.png"
+      }
     },
     {
       "id": "v-car-infernus",
@@ -4591,7 +5231,12 @@
         }
       ],
       "added": "2026-11-30",
-      "added_by": "claude"
+      "added_by": "claude",
+      "image": "images/v-car-infernus.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:Infernus-GTAVee-FrontQuarter.png"
+      }
     },
     {
       "id": "v-car-michael-road",
@@ -4606,7 +5251,12 @@
         }
       ],
       "added": "2026-11-30",
-      "added_by": "claude"
+      "added_by": "claude",
+      "image": "images/v-michael-niko.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:DeSantaResidence-GTAV.png"
+      }
     },
     {
       "id": "v-car-ranger",
@@ -4629,7 +5279,12 @@
         }
       ],
       "added": "2026-11-30",
-      "added_by": "claude"
+      "added_by": "claude",
+      "image": "images/v-car-ranger.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:ParkRanger-GTAV-front.png"
+      }
     },
     {
       "id": "v-car-unmarked",
@@ -4644,7 +5299,12 @@
         }
       ],
       "added": "2026-11-30",
-      "added_by": "claude"
+      "added_by": "claude",
+      "image": "images/v-car-unmarked.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:UnmarkedCruiser-GTAVe-front.png"
+      }
     },
     {
       "id": "v-car-fib",
@@ -4659,7 +5319,12 @@
         }
       ],
       "added": "2026-11-30",
-      "added_by": "claude"
+      "added_by": "claude",
+      "image": "images/v-car-fib.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:FIB-GTAV-front.png"
+      }
     },
     {
       "id": "v-car-tractor",
@@ -4674,7 +5339,12 @@
         }
       ],
       "added": "2026-11-30",
-      "added_by": "claude"
+      "added_by": "claude",
+      "image": "images/v-car-epsilon-tractor.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:Tractor-GTAV-front.png"
+      }
     },
     {
       "id": "v-car-blazer",
@@ -4693,7 +5363,12 @@
         }
       ],
       "added": "2026-11-30",
-      "added_by": "claude"
+      "added_by": "claude",
+      "image": "images/v-car-blazer.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:Blazer-GTAV-front.png"
+      }
     },
     {
       "id": "v-car-sandking",
@@ -4716,7 +5391,12 @@
         }
       ],
       "added": "2026-11-30",
-      "added_by": "claude"
+      "added_by": "claude",
+      "image": "images/v-car-sandking.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:SandkingXL-GTAVe-front.png"
+      }
     },
     {
       "id": "v-car-lazer",
@@ -4731,7 +5411,12 @@
         }
       ],
       "added": "2026-11-30",
-      "added_by": "claude"
+      "added_by": "claude",
+      "image": "images/v-car-lazer.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:P996LAZER-GTAV-front.png"
+      }
     },
     {
       "id": "v-car-buzzard",
@@ -4750,7 +5435,12 @@
         }
       ],
       "added": "2026-11-30",
-      "added_by": "claude"
+      "added_by": "claude",
+      "image": "images/v-car-buzzard.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:BuzzardAttackChopper-GTAV-front.png"
+      }
     },
     {
       "id": "v-car-jets",
@@ -4765,7 +5455,12 @@
         }
       ],
       "added": "2026-11-30",
-      "added_by": "claude"
+      "added_by": "claude",
+      "image": "images/v-escalera.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:LosSantosInternationalAirport-GTAV.png"
+      }
     },
     {
       "id": "v-car-sub",
@@ -4780,7 +5475,12 @@
         }
       ],
       "added": "2026-11-30",
-      "added_by": "claude"
+      "added_by": "claude",
+      "image": "images/v-car-sub.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:Submersible-Front-GTAV.png"
+      }
     },
     {
       "id": "v-car-ztype",
@@ -4795,7 +5495,12 @@
         }
       ],
       "added": "2026-11-30",
-      "added_by": "claude"
+      "added_by": "claude",
+      "image": "images/v-car-ztype.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:Z-Type-GTAV-front.png"
+      }
     },
     {
       "id": "v-car-impound",
@@ -4810,7 +5515,12 @@
         }
       ],
       "added": "2026-11-30",
-      "added_by": "claude"
+      "added_by": "claude",
+      "image": "images/v-car-impound.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:LSPDAutoImpound-GTAV.png"
+      }
     },
     {
       "id": "v-car-trucks",
@@ -4825,7 +5535,12 @@
         }
       ],
       "added": "2026-11-30",
-      "added_by": "claude"
+      "added_by": "claude",
+      "image": "images/v-car-trucks.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:Phantom-GTAV-front.png"
+      }
     },
     {
       "id": "v-gun-prison",
@@ -4840,7 +5555,12 @@
         }
       ],
       "added": "2026-11-30",
-      "added_by": "claude"
+      "added_by": "claude",
+      "image": "images/v-cell-9a.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:BolingbrokePenitentiary-GTAV.png"
+      }
     },
     {
       "id": "v-gun-cove",
@@ -4855,7 +5575,12 @@
         }
       ],
       "added": "2026-11-30",
-      "added_by": "claude"
+      "added_by": "claude",
+      "image": "images/v-coast-cave.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:Coveted_Cove_GTAV_Overview.jpg"
+      }
     },
     {
       "id": "v-gun-noose",
@@ -4870,7 +5595,12 @@
         }
       ],
       "added": "2026-11-30",
-      "added_by": "claude"
+      "added_by": "claude",
+      "image": "images/v-gun-noose.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:NOOSEHeadquarters-GTAV.png"
+      }
     },
     {
       "id": "v-gun-galileo",
@@ -4885,7 +5615,12 @@
         }
       ],
       "added": "2026-11-30",
-      "added_by": "claude"
+      "added_by": "claude",
+      "image": "images/v-gun-galileo.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:GalileoObservatory-GTAV-North.png"
+      }
     },
     {
       "id": "v-gun-altruist",
@@ -4900,7 +5635,12 @@
         }
       ],
       "added": "2026-11-30",
-      "added_by": "claude"
+      "added_by": "claude",
+      "image": "images/v-altruist-camp.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:AltruistCamp-GTAV.png"
+      }
     },
     {
       "id": "v-gun-alamo-dock",
@@ -4915,7 +5655,12 @@
         }
       ],
       "added": "2026-11-30",
-      "added_by": "claude"
+      "added_by": "claude",
+      "image": "images/v-alamo-plane.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:AlamoSea-GTAV-West.png"
+      }
     },
     {
       "id": "v-gun-grove",
@@ -4930,7 +5675,12 @@
         }
       ],
       "added": "2026-11-30",
-      "added_by": "claude"
+      "added_by": "claude",
+      "image": "images/v-grove-bmx.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:GroveStreet-GTAV.png"
+      }
     },
     {
       "id": "v-gun-sub-armor",
@@ -4964,7 +5714,12 @@
         }
       ],
       "added": "2026-11-30",
-      "added_by": "claude"
+      "added_by": "claude",
+      "image": "images/v-gun-advanced.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:AdvancedRifle-GTAVee.png"
+      }
     },
     {
       "id": "v-parachute-chiliad",
@@ -4979,7 +5734,12 @@
         }
       ],
       "added": "2026-11-30",
-      "added_by": "claude"
+      "added_by": "claude",
+      "image": "images/v-chiliad-0300.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:MountChiliad-GTAV.png"
+      }
     },
     {
       "id": "v-money-van",
@@ -4998,7 +5758,12 @@
         }
       ],
       "added": "2026-11-30",
-      "added_by": "claude"
+      "added_by": "claude",
+      "image": "images/v-money-van.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:Stockade-GTAV-front.png"
+      }
     },
     {
       "id": "v-money-case",
@@ -5028,7 +5793,12 @@
         }
       ],
       "added": "2026-11-30",
-      "added_by": "claude"
+      "added_by": "claude",
+      "image": "images/v-yusuf.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:AmmuNation-GTAV-Screenshot.jpg"
+      }
     },
     {
       "id": "v-gray-stock",
@@ -5043,7 +5813,12 @@
         }
       ],
       "added": "2026-11-30",
-      "added_by": "claude"
+      "added_by": "claude",
+      "image": "images/v-gray-stock.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:WhippetRaceBike-GTAV-front.png"
+      }
     },
     {
       "id": "v-knife-flights",
@@ -5077,7 +5852,12 @@
         }
       ],
       "added": "2026-11-30",
-      "added_by": "claude"
+      "added_by": "claude",
+      "image": "images/v-stash-fan.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:Strawberry-GTAV.png"
+      }
     },
     {
       "id": "v-ev-crash",
@@ -5092,7 +5872,12 @@
         }
       ],
       "added": "2026-11-30",
-      "added_by": "claude"
+      "added_by": "claude",
+      "image": "images/v-chiliad-0300.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:MountChiliad-GTAV.png"
+      }
     },
     {
       "id": "v-ev-simeon",
@@ -5107,7 +5892,12 @@
         }
       ],
       "added": "2026-11-30",
-      "added_by": "claude"
+      "added_by": "claude",
+      "image": "images/v-ev-simeon.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:PremiumDeluxeMotorsport-GTAV.png"
+      }
     },
     {
       "id": "v-ev-burial",
@@ -5137,7 +5927,12 @@
         }
       ],
       "added": "2026-11-30",
-      "added_by": "claude"
+      "added_by": "claude",
+      "image": "images/v-ev-surfer.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:Surfer-GTAV-front.png"
+      }
     },
     {
       "id": "v-ev-journey",
@@ -5152,7 +5947,12 @@
         }
       ],
       "added": "2026-11-30",
-      "added_by": "claude"
+      "added_by": "claude",
+      "image": "images/v-ev-journey.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:Journey-GTAV-front.png"
+      }
     },
     {
       "id": "v-ev-arrest-1",
@@ -5167,7 +5967,12 @@
         }
       ],
       "added": "2026-11-30",
-      "added_by": "claude"
+      "added_by": "claude",
+      "image": "images/v-grapeseed-barn.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:Grapeseed-GTAV-Downtown.jpg"
+      }
     },
     {
       "id": "v-ev-arrest-2",
@@ -5182,7 +5987,12 @@
         }
       ],
       "added": "2026-11-30",
-      "added_by": "claude"
+      "added_by": "claude",
+      "image": "images/v-ev-arrest-2.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:Rex%27sDiner-GTAV.png"
+      }
     },
     {
       "id": "v-ev-atm",
@@ -5212,7 +6022,12 @@
         }
       ],
       "added": "2026-11-30",
-      "added_by": "claude"
+      "added_by": "claude",
+      "image": "images/v-ev-bike2.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:Hawick-GTAV.png"
+      }
     },
     {
       "id": "v-ev-store-1",
@@ -5227,7 +6042,12 @@
         }
       ],
       "added": "2026-11-30",
-      "added_by": "claude"
+      "added_by": "claude",
+      "image": "images/v-ev-bike2.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:Hawick-GTAV.png"
+      }
     },
     {
       "id": "v-ev-store-2",
@@ -5242,7 +6062,12 @@
         }
       ],
       "added": "2026-11-30",
-      "added_by": "claude"
+      "added_by": "claude",
+      "image": "images/v-broker-shop.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:TextileCity-GTAV-Mashup.png"
+      }
     },
     {
       "id": "v-ev-store-3",
@@ -5257,7 +6082,12 @@
         }
       ],
       "added": "2026-11-30",
-      "added_by": "claude"
+      "added_by": "claude",
+      "image": "images/v-ev-store-3.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:Grapeseed-GTAV-Downtown2.jpg"
+      }
     },
     {
       "id": "v-ev-store-4",
@@ -5272,7 +6102,12 @@
         }
       ],
       "added": "2026-11-30",
-      "added_by": "claude"
+      "added_by": "claude",
+      "image": "images/v-ev-store-4.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:Route68Store-GTAV-BlaineCountyHarmony.png"
+      }
     },
     {
       "id": "v-ev-mug-1",
@@ -5287,7 +6122,12 @@
         }
       ],
       "added": "2026-11-30",
-      "added_by": "claude"
+      "added_by": "claude",
+      "image": "images/v-nyan.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:ChamberlainHills-GTAV.png"
+      }
     },
     {
       "id": "v-ev-mug-2",
@@ -5302,7 +6142,12 @@
         }
       ],
       "added": "2026-11-30",
-      "added_by": "claude"
+      "added_by": "claude",
+      "image": "images/v-ev-bike2.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:Hawick-GTAV.png"
+      }
     },
     {
       "id": "v-ev-mug-3",
@@ -5317,7 +6162,12 @@
         }
       ],
       "added": "2026-11-30",
-      "added_by": "claude"
+      "added_by": "claude",
+      "image": "images/v-ev-mug-3.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:PillboxHill-GTAV.png"
+      }
     },
     {
       "id": "v-ev-shop-1",
@@ -5332,7 +6182,12 @@
         }
       ],
       "added": "2026-11-30",
-      "added_by": "claude"
+      "added_by": "claude",
+      "image": "images/v-ev-shop-1.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:RockfordHills-GTAV-StreetView.jpg"
+      }
     },
     {
       "id": "v-ev-shop-2",
@@ -5347,7 +6202,12 @@
         }
       ],
       "added": "2026-11-30",
-      "added_by": "claude"
+      "added_by": "claude",
+      "image": "images/v-max-payne-shirt.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:SubUrban-GTAV-Interior.png"
+      }
     },
     {
       "id": "v-ev-harmony",
@@ -5362,7 +6222,12 @@
         }
       ],
       "added": "2026-11-30",
-      "added_by": "claude"
+      "added_by": "claude",
+      "image": "images/v-ev-harmony.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:TheTacoFarmer-GTAV-Harmony.png"
+      }
     },
     {
       "id": "v-ev-border-1",
@@ -5377,7 +6242,12 @@
         }
       ],
       "added": "2026-11-30",
-      "added_by": "claude"
+      "added_by": "claude",
+      "image": "images/v-ev-border-1.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:MountHaanRoad-Street-GTAV.jpg"
+      }
     },
     {
       "id": "v-ev-border-2",
@@ -5392,7 +6262,12 @@
         }
       ],
       "added": "2026-11-30",
-      "added_by": "claude"
+      "added_by": "claude",
+      "image": "images/v-ev-border-2.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:TataviamMountains-GTAV-Montage.png"
+      }
     },
     {
       "id": "v-ev-border-3",
@@ -5407,7 +6282,12 @@
         }
       ],
       "added": "2026-11-30",
-      "added_by": "claude"
+      "added_by": "claude",
+      "image": "images/v-ev-border-3.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:RatonCanyon-GTAV-Trails.jpg"
+      }
     },
     {
       "id": "v-ev-burro",
@@ -5422,7 +6302,12 @@
         }
       ],
       "added": "2026-11-30",
-      "added_by": "claude"
+      "added_by": "claude",
+      "image": "images/v-burro.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:ElBurroHeights-GTAV.png"
+      }
     },
     {
       "id": "v-ev-lamesa",
@@ -5437,7 +6322,12 @@
         }
       ],
       "added": "2026-11-30",
-      "added_by": "claude"
+      "added_by": "claude",
+      "image": "images/v-lamesa-cold.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:LaMesa-GTAV.png"
+      }
     },
     {
       "id": "v-ev-marina",
@@ -5452,7 +6342,12 @@
         }
       ],
       "added": "2026-11-30",
-      "added_by": "claude"
+      "added_by": "claude",
+      "image": "images/v-ev-marina.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:AlamoSea-GTAV-Sunset.jpg"
+      }
     },
     {
       "id": "v-ev-braddock",
@@ -5467,7 +6362,12 @@
         }
       ],
       "added": "2026-11-30",
-      "added_by": "claude"
+      "added_by": "claude",
+      "image": "images/v-ev-braddock.jpg",
+      "image_source": {
+        "name": "GTA Wiki",
+        "url": "https://gta.fandom.com/wiki/File:BraddockFarm-AerialandGround2Def-GTAV.png"
+      }
     },
     {
       "id": "v-ev-count",
