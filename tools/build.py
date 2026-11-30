@@ -1693,12 +1693,17 @@ def write_en(data: dict) -> None:
     (out / "old.html").write_text(seo.with_head(seo.switch(old, "RU", "../index.html"), seo.EN_TITLE,
                                                 seo.head(url, seo.EN_TITLE, desc, SITE_URL, "en_US")), encoding="utf-8")
     pm = out / "print.html"
-    pm.write_text(seo.with_head(i18n.ui(render_modern(d, img_prefix="../", need_credit=True, print_mode=True, footer_url=url)),
+    pm.write_text(seo.with_head(i18n.ui(render_modern(for_paper(d), img_prefix="../", need_credit=True, print_mode=True, footer_url=url)),
                                 "Print version - LEONIDA", '<meta name="robots" content="noindex, follow">'), encoding="utf-8")
     make_pdf(pm, out / "leonida_easter_eggs_en.pdf")
     for topic in seo.TOPICS:
         page = i18n.ui(seo.topic_page_en(topic, data, d, SITE_URL, render_hint))
         (out / f"{seo.EN[topic[0]][0]}.html").write_text(page, encoding="utf-8")
+
+
+def for_paper(data: dict) -> dict:
+    """Печать: без фото машин и бонусов, чтобы не раздувать листок."""
+    return dict(data, entries=[{k: v for k, v in e.items() if k != "image" or e["section"] not in ("cars", "ultimate")} for e in data["entries"]])
 
 
 def write_game(data: dict) -> None:
@@ -1789,13 +1794,13 @@ def cmd_site(args: argparse.Namespace) -> int:
     print_page = SITE / "print.html"
     print_links = {k: (("index.html" + v) if v.startswith("#") else ("index.html" if v == "./" else v)) for k, v in links.items()}
     print_links["Наверх"] = "#"
-    print_page.write_text(render_print_html(data, links=print_links, img_prefix="", need_credit=True,
+    print_page.write_text(render_print_html(for_paper(data), links=print_links, img_prefix="", need_credit=True,
                                             footer_url=SITE_URL + "print.html"), encoding="utf-8")
     site_links = dict(links, **{"Версия для печати": "print.html", "Современная версия": "modern.html", "Другая игра": (game_of(others[0])["short"], "gta5/")})
     modern_links = dict(links, **{"Другая игра": (game_of(others[0])["short"], "gta5/modern.html"), "Печать": "print-modern.html", "PDF": "leonida_easter_eggs_modern.pdf"})
     (SITE / "modern.html").write_text(render_modern(data, links=modern_links, img_prefix="", need_credit=True), encoding="utf-8")
     pm = SITE / "print-modern.html"
-    pm.write_text(render_modern(data, img_prefix="", need_credit=True, print_mode=True,
+    pm.write_text(render_modern(for_paper(data), img_prefix="", need_credit=True, print_mode=True,
                                 footer_url=SITE_URL + "modern.html"), encoding="utf-8")
     if make_pdf(pm, SITE / "leonida_easter_eggs_modern.pdf"):
         print(f"Готово: {SITE / 'leonida_easter_eggs_modern.pdf'}")
