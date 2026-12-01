@@ -3,7 +3,7 @@
     "title": "ЛЕОНИДА",
     "subtitle": "ЛИСТОК ПАСХАЛОК",
     "issue": 1,
-    "date": "2026-11-30",
+    "date": "2026-12-01",
     "game": "Grand Theft Auto VI",
     "intro": "Здесь собраны пасхалки GTA 6: где каждая находится и что там нужно сделать. Что именно вы там увидите, не пишем, чтобы не спойлерить. Районы названы по-русски. Улицы, магазины и вывески оставлены по-английски."
   },
@@ -470,6 +470,53 @@
       "added": "2026-11-30",
       "added_by": "claude-daily",
       "kind": "poi"
+    },
+    {
+      "id": "donnie-trailer",
+      "section": "keys",
+      "title": "Ки-Ленто, трейлер Донни: девушка с леденцом из GTA IV",
+      "hint": "Ки-Ленто, трейлер Донни, в главе 1 туда приводит сюжет. Осмотри рисунок на борту снаружи.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "GameRant",
+          "url": "https://gamerant.com/grand-theft-auto-6-easter-eggs-gta-4-girl/"
+        }
+      ],
+      "added": "2026-12-01",
+      "added_by": "leonida-eggs-daily",
+      "kind": "poi"
+    },
+    {
+      "id": "fatal-incursion",
+      "section": "keys",
+      "title": "Ки-Ленто: мемориал группы Fatal Incursion из GTA Online",
+      "hint": "Юго-западный край Ки-Ленто, у шоссе Sunbelt Hwy, западнее салона Barnacle Beauties. Мемориал у самой воды. Прочитай табличку, отсканируй статуи в WAiNK.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "Vice City DB",
+          "url": "https://vicecitydb.org/easter-eggs/fatal-incursion-memorial"
+        }
+      ],
+      "added": "2026-12-01",
+      "added_by": "leonida-eggs-daily",
+      "kind": "poi"
+    },
+    {
+      "id": "donnie-tower",
+      "section": "keys",
+      "title": "Ки-Ленто: вышка у трейлера Донни",
+      "hint": "Юг Ки-Ленто. Залезь на вышку рядом с трейлером Донни. Через прицел снайперки осмотри террасы домов внизу, ищи человека в голубой рубашке и белых шортах.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "Dexerto",
+          "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/immortal-man-easter-egg/"
+        }
+      ],
+      "added": "2026-12-01",
+      "added_by": "leonida-eggs-daily"
     },
     {
       "id": "dexter",
@@ -1988,672 +2035,798 @@
       "section": "cheats",
       "title": "Без урона от падения",
       "hint": "↓ ↑ ↑ ↑ ↑ ↑ ↑ ↑ ↓. Открыть: 20 раз переживи падение с 40 футов (12 м).",
-      "confidence": "single",
+      "confidence": "confirmed",
       "sources": [
         {
           "name": "GamesRadar+",
           "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/"
+        },
+        {
+          "name": "GTABOOM",
+          "url": "https://gtaboom.com/gta-6-cheats-9nd6"
         }
       ],
       "added": "2026-11-28",
-      "added_by": "leonida-eggs-daily",
-      "note": "код только у GamesRadar+ (обновлено 2026-11-27); у GTAside пока нет, confirmed после второго источника"
+      "added_by": "leonida-eggs-daily"
     },
     {
       "id": "cheat-parachute",
       "section": "cheats",
       "title": "Парашют",
       "hint": "→ ↑ ← ↑ → ↑ ← ↑ →. Открыть: 50 прыжков с парашютом или бейсджампов с 300 футов (90 м) и выше.",
-      "confidence": "single",
+      "confidence": "confirmed",
       "sources": [
         {
           "name": "GamesRadar+",
           "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/"
+        },
+        {
+          "name": "GTABOOM",
+          "url": "https://gtaboom.com/gta-6-cheats-9nd6"
         }
       ],
       "added": "2026-11-28",
-      "added_by": "leonida-eggs-daily",
-      "note": "код только у GamesRadar+ (обновлено 2026-11-27); у GTAside пока нет, confirmed после второго источника"
+      "added_by": "leonida-eggs-daily"
     },
     {
       "id": "cheat-repair",
       "section": "cheats",
       "title": "Починить машину",
       "hint": "→ ↓ ↓ → ↓ → → ↓. Открыть: 10 первых мест в гонках на Gellhorn Raceway, Thrillbilly Mud Club и Boone Speedway.",
-      "confidence": "single",
+      "confidence": "confirmed",
       "sources": [
         {
           "name": "GamesRadar+",
           "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/"
+        },
+        {
+          "name": "GTABOOM",
+          "url": "https://gtaboom.com/gta-6-cheats-9nd6"
         }
       ],
       "added": "2026-11-28",
-      "added_by": "leonida-eggs-daily",
-      "note": "код только у GamesRadar+ (обновлено 2026-11-27); у GTAside пока нет, confirmed после второго источника"
+      "added_by": "leonida-eggs-daily"
     },
     {
       "id": "cheat-nitrous",
       "section": "cheats",
       "title": "Бесконечные нитро и бензин",
       "hint": "→ ↓ ↓ → ↓ → → ←. Открыть: 50 трюковых прыжков.",
-      "confidence": "single",
+      "confidence": "confirmed",
       "sources": [
         {
           "name": "GamesRadar+",
           "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/"
+        },
+        {
+          "name": "GTABOOM",
+          "url": "https://gtaboom.com/gta-6-cheats-9nd6"
         }
       ],
       "added": "2026-11-28",
-      "added_by": "leonida-eggs-daily",
-      "note": "код только у GamesRadar+ (обновлено 2026-11-27); у GTAside пока нет, confirmed после второго источника"
+      "added_by": "leonida-eggs-daily"
     },
     {
       "id": "cheat-explosives",
       "section": "cheats",
       "title": "Вся взрывчатка с полным запасом",
       "hint": "→ ↑ ← ↑ → ↑ ← ↑ ←. Открыть: брось 100 гранат.",
-      "confidence": "single",
+      "confidence": "confirmed",
       "sources": [
         {
           "name": "GamesRadar+",
           "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/"
+        },
+        {
+          "name": "GTABOOM",
+          "url": "https://gtaboom.com/gta-6-cheats-9nd6"
         }
       ],
       "added": "2026-11-28",
-      "added_by": "leonida-eggs-daily",
-      "note": "код только у GamesRadar+ (обновлено 2026-11-27); у GTAside пока нет, confirmed после второго источника"
+      "added_by": "leonida-eggs-daily"
     },
     {
       "id": "cheat-incendiary",
       "section": "cheats",
       "title": "Зажигательные патроны",
       "hint": "↓ ↑ → ↓ ← ↓ ↑ → ↓ ↓. Открыть: сожги 100 врагов.",
-      "confidence": "single",
+      "confidence": "confirmed",
       "sources": [
         {
           "name": "GamesRadar+",
           "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/"
+        },
+        {
+          "name": "GTABOOM",
+          "url": "https://gtaboom.com/gta-6-cheats-9nd6"
         }
       ],
       "added": "2026-11-28",
-      "added_by": "leonida-eggs-daily",
-      "note": "код только у GamesRadar+ (обновлено 2026-11-27); у GTAside пока нет, confirmed после второго источника"
+      "added_by": "leonida-eggs-daily"
     },
     {
       "id": "cheat-bottles",
       "section": "cheats",
       "title": "Бутылки взрываются",
       "hint": "↓ ↑ ← ← → ↓ ↓ ↑ ←. Открыть: брось 100 коктейлей Молотова.",
-      "confidence": "single",
+      "confidence": "confirmed",
       "sources": [
         {
           "name": "GamesRadar+",
           "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/"
+        },
+        {
+          "name": "GTABOOM",
+          "url": "https://gtaboom.com/gta-6-cheats-9nd6"
         }
       ],
       "added": "2026-11-28",
-      "added_by": "leonida-eggs-daily",
-      "note": "код только у GamesRadar+ (обновлено 2026-11-27); у GTAside пока нет, confirmed после второго источника"
+      "added_by": "leonida-eggs-daily"
     },
     {
       "id": "cheat-shotgun",
       "section": "cheats",
       "title": "Взрывной дробовик",
       "hint": "↓ ↑ → ↓ ← ↓ ↑ → ↓ ←. Открыть: задень взрывом 100 врагов.",
-      "confidence": "single",
+      "confidence": "confirmed",
       "sources": [
         {
           "name": "GamesRadar+",
           "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/"
+        },
+        {
+          "name": "GTABOOM",
+          "url": "https://gtaboom.com/gta-6-cheats-9nd6"
         }
       ],
       "added": "2026-11-28",
-      "added_by": "leonida-eggs-daily",
-      "note": "код только у GamesRadar+ (обновлено 2026-11-27); у GTAside пока нет, confirmed после второго источника"
+      "added_by": "leonida-eggs-daily"
     },
     {
       "id": "cheat-h-at",
       "section": "cheats",
       "title": "Ракетница Hauners H-AT",
       "hint": "→ ↑ ← ↑ → ↑ ← ↑ ↑. Открыть: взорви 100 машин.",
-      "confidence": "single",
+      "confidence": "confirmed",
       "sources": [
         {
           "name": "GamesRadar+",
           "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/"
+        },
+        {
+          "name": "GTABOOM",
+          "url": "https://gtaboom.com/gta-6-cheats-9nd6"
         }
       ],
       "added": "2026-11-28",
-      "added_by": "leonida-eggs-daily",
-      "note": "код только у GamesRadar+ (обновлено 2026-11-27); у GTAside пока нет, confirmed после второго источника"
+      "added_by": "leonida-eggs-daily"
     },
     {
       "id": "cheat-time-forward",
       "section": "cheats",
       "title": "Перемотать время вперёд",
       "hint": "↓ → ↑ ↓ → ↑ ↑. Открыть: найди 10 коллекционных часов.",
-      "confidence": "single",
+      "confidence": "confirmed",
       "sources": [
         {
           "name": "GamesRadar+",
           "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/"
+        },
+        {
+          "name": "GTABOOM",
+          "url": "https://gtaboom.com/gta-6-cheats-9nd6"
         }
       ],
       "added": "2026-11-28",
-      "added_by": "leonida-eggs-daily",
-      "note": "код только у GamesRadar+ (обновлено 2026-11-27); у GTAside пока нет, confirmed после второго источника"
+      "added_by": "leonida-eggs-daily"
     },
     {
       "id": "cheat-time-pause",
       "section": "cheats",
       "title": "Остановить время суток",
       "hint": "↓ → ↑ ↓ → ↑ ←. Открыть: найди 20 коллекционных часов.",
-      "confidence": "single",
+      "confidence": "confirmed",
       "sources": [
         {
           "name": "GamesRadar+",
           "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/"
+        },
+        {
+          "name": "GTABOOM",
+          "url": "https://gtaboom.com/gta-6-cheats-9nd6"
         }
       ],
       "added": "2026-11-28",
-      "added_by": "leonida-eggs-daily",
-      "note": "код только у GamesRadar+ (обновлено 2026-11-27); у GTAside пока нет, confirmed после второго источника"
+      "added_by": "leonida-eggs-daily"
     },
     {
       "id": "cheat-ambulance",
       "section": "cheats",
       "title": "Скорая Interstate Ambulance",
       "hint": "← ↑ → ↓ ← → → →. Открыть: найди Interstate Ambulance (список в меню Progress).",
-      "confidence": "single",
+      "confidence": "confirmed",
       "sources": [
         {
           "name": "GamesRadar+",
           "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/"
+        },
+        {
+          "name": "GTABOOM",
+          "url": "https://gtaboom.com/gta-6-cheats-9nd6"
         }
       ],
       "added": "2026-11-28",
-      "added_by": "leonida-eggs-daily",
-      "note": "код только у GamesRadar+ (обновлено 2026-11-27); у GTAside пока нет, confirmed после второго источника"
+      "added_by": "leonida-eggs-daily"
     },
     {
       "id": "cheat-airboat",
       "section": "cheats",
       "title": "Аэролодка Airboat 09",
       "hint": "← ↑ → ↓ ← ↓ ↑ →. Открыть: 5 испытаний на выживание.",
-      "confidence": "single",
+      "confidence": "confirmed",
       "sources": [
         {
           "name": "GamesRadar+",
           "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/"
+        },
+        {
+          "name": "GTABOOM",
+          "url": "https://gtaboom.com/gta-6-cheats-9nd6"
         }
       ],
       "added": "2026-11-28",
-      "added_by": "leonida-eggs-daily",
-      "note": "код только у GamesRadar+ (обновлено 2026-11-27); у GTAside пока нет, confirmed после второго источника"
+      "added_by": "leonida-eggs-daily"
     },
     {
       "id": "cheat-banshee",
       "section": "cheats",
       "title": "Машина Bravado Banshee",
       "hint": "← ↑ → ↓ ← → ↑ ←. Открыть: все боевые испытания.",
-      "confidence": "single",
+      "confidence": "confirmed",
       "sources": [
         {
           "name": "GamesRadar+",
           "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/"
+        },
+        {
+          "name": "GTABOOM",
+          "url": "https://gtaboom.com/gta-6-cheats-9nd6"
         }
       ],
       "added": "2026-11-28",
-      "added_by": "leonida-eggs-daily",
-      "note": "код только у GamesRadar+ (обновлено 2026-11-27); у GTAside пока нет, confirmed после второго источника"
+      "added_by": "leonida-eggs-daily"
     },
     {
       "id": "cheat-bmx",
       "section": "cheats",
       "title": "Велосипед Tuff BMX",
       "hint": "← ↑ → ↓ ← ← ↑ →. Открыть: 5 фитнес-испытаний.",
-      "confidence": "single",
+      "confidence": "confirmed",
       "sources": [
         {
           "name": "GamesRadar+",
           "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/"
+        },
+        {
+          "name": "GTABOOM",
+          "url": "https://gtaboom.com/gta-6-cheats-9nd6"
         }
       ],
       "added": "2026-11-28",
-      "added_by": "leonida-eggs-daily",
-      "note": "код только у GamesRadar+ (обновлено 2026-11-27); у GTAside пока нет, confirmed после второго источника"
+      "added_by": "leonida-eggs-daily"
     },
     {
       "id": "cheat-carbon-rs",
       "section": "cheats",
       "title": "Мотоцикл Nagasaki Carbon RS",
       "hint": "← ↑ → ↓ ← ← ↑ ↑. Открыть: все испытания на исследование.",
-      "confidence": "single",
+      "confidence": "confirmed",
       "sources": [
         {
           "name": "GamesRadar+",
           "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/"
+        },
+        {
+          "name": "GTABOOM",
+          "url": "https://gtaboom.com/gta-6-cheats-9nd6"
         }
       ],
       "added": "2026-11-28",
-      "added_by": "leonida-eggs-daily",
-      "note": "код только у GamesRadar+ (обновлено 2026-11-27); у GTAside пока нет, confirmed после второго источника"
+      "added_by": "leonida-eggs-daily"
     },
     {
       "id": "cheat-dominator",
       "section": "cheats",
       "title": "Машина '65 Vapid Dominator",
       "hint": "← ↑ → ↓ ← → ← →. Открыть: все фитнес-испытания.",
-      "confidence": "single",
+      "confidence": "confirmed",
       "sources": [
         {
           "name": "GamesRadar+",
           "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/"
+        },
+        {
+          "name": "GTABOOM",
+          "url": "https://gtaboom.com/gta-6-cheats-9nd6"
         }
       ],
       "added": "2026-11-28",
-      "added_by": "leonida-eggs-daily",
-      "note": "код только у GamesRadar+ (обновлено 2026-11-27); у GTAside пока нет, confirmed после второго источника"
+      "added_by": "leonida-eggs-daily"
     },
     {
       "id": "cheat-emerus",
       "section": "cheats",
       "title": "Машина Progen Emerus",
       "hint": "← ↑ → ↓ ← → ↑ →. Открыть: все испытания на транспорте.",
-      "confidence": "single",
+      "confidence": "confirmed",
       "sources": [
         {
           "name": "GamesRadar+",
           "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/"
+        },
+        {
+          "name": "GTABOOM",
+          "url": "https://gtaboom.com/gta-6-cheats-9nd6"
         }
       ],
       "added": "2026-11-28",
-      "added_by": "leonida-eggs-daily",
-      "note": "код только у GamesRadar+ (обновлено 2026-11-27); у GTAside пока нет, confirmed после второго источника"
+      "added_by": "leonida-eggs-daily"
     },
     {
       "id": "cheat-flamingo",
       "section": "cheats",
       "title": "Надувной фламинго",
       "hint": "← ↑ → ↓ ← ↓ ↑ ↓. Открыть: уничтожь 50 кокаиновых фламинго.",
-      "confidence": "single",
+      "confidence": "confirmed",
       "sources": [
         {
           "name": "GamesRadar+",
           "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/"
+        },
+        {
+          "name": "GTABOOM",
+          "url": "https://gtaboom.com/gta-6-cheats-9nd6"
         }
       ],
       "added": "2026-11-28",
-      "added_by": "leonida-eggs-daily",
-      "note": "код только у GamesRadar+ (обновлено 2026-11-27); у GTAside пока нет, confirmed после второго источника"
+      "added_by": "leonida-eggs-daily"
     },
     {
       "id": "cheat-taxi",
       "section": "cheats",
       "title": "Такси Vapid Stainer G2",
       "hint": "← ↑ → ↓ ← → → ←. Открыть: 5 спортивных испытаний.",
-      "confidence": "single",
+      "confidence": "confirmed",
       "sources": [
         {
           "name": "GamesRadar+",
           "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/"
+        },
+        {
+          "name": "GTABOOM",
+          "url": "https://gtaboom.com/gta-6-cheats-9nd6"
         }
       ],
       "added": "2026-11-28",
-      "added_by": "leonida-eggs-daily",
-      "note": "код только у GamesRadar+ (обновлено 2026-11-27); у GTAside пока нет, confirmed после второго источника"
+      "added_by": "leonida-eggs-daily"
     },
     {
       "id": "cheat-lazer",
       "section": "cheats",
       "title": "Истребитель Hauners P-996 Lazer",
       "hint": "← ↑ → ↓ ← ↑ ↑ ↓. Открыть: все испытания.",
-      "confidence": "single",
+      "confidence": "confirmed",
       "sources": [
         {
           "name": "GamesRadar+",
           "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/"
+        },
+        {
+          "name": "GTABOOM",
+          "url": "https://gtaboom.com/gta-6-cheats-9nd6"
         }
       ],
       "added": "2026-11-28",
-      "added_by": "leonida-eggs-daily",
-      "note": "код только у GamesRadar+ (обновлено 2026-11-27); у GTAside пока нет, confirmed после второго источника"
+      "added_by": "leonida-eggs-daily"
     },
     {
       "id": "cheat-mallard",
       "section": "cheats",
       "title": "Самолёт Lapwing Mallard",
       "hint": "← ↑ → ↓ ← ↑ ↑ ↑. Открыть: 5 испытаний на транспорте.",
-      "confidence": "single",
+      "confidence": "confirmed",
       "sources": [
         {
           "name": "GamesRadar+",
           "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/"
+        },
+        {
+          "name": "GTABOOM",
+          "url": "https://gtaboom.com/gta-6-cheats-9nd6"
         }
       ],
       "added": "2026-11-28",
-      "added_by": "leonida-eggs-daily",
-      "note": "код только у GamesRadar+ (обновлено 2026-11-27); у GTAside пока нет, confirmed после второго источника"
+      "added_by": "leonida-eggs-daily"
     },
     {
       "id": "cheat-golfer",
       "section": "cheats",
       "title": "Гольф-кар Brimstone Golfer",
       "hint": "← ↑ → ↓ ← → ↑ ↓. Открыть: все спортивные испытания.",
-      "confidence": "single",
+      "confidence": "confirmed",
       "sources": [
         {
           "name": "GamesRadar+",
           "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/"
+        },
+        {
+          "name": "GTABOOM",
+          "url": "https://gtaboom.com/gta-6-cheats-9nd6"
         }
       ],
       "added": "2026-11-28",
-      "added_by": "leonida-eggs-daily",
-      "note": "код только у GamesRadar+ (обновлено 2026-11-27); у GTAside пока нет, confirmed после второго источника"
+      "added_by": "leonida-eggs-daily"
     },
     {
       "id": "cheat-rhino",
       "section": "cheats",
       "title": "Танк Hauners Rhino",
       "hint": "← ↑ → ↓ ← → ← ↑. Открыть: все испытания на выживание.",
-      "confidence": "single",
+      "confidence": "confirmed",
       "sources": [
         {
           "name": "GamesRadar+",
           "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/"
+        },
+        {
+          "name": "GTABOOM",
+          "url": "https://gtaboom.com/gta-6-cheats-9nd6"
         }
       ],
       "added": "2026-11-28",
-      "added_by": "leonida-eggs-daily",
-      "note": "код только у GamesRadar+ (обновлено 2026-11-27); у GTAside пока нет, confirmed после второго источника"
+      "added_by": "leonida-eggs-daily"
     },
     {
       "id": "cheat-sanchez",
       "section": "cheats",
       "title": "Мотоцикл Maibatsu Sanchez",
       "hint": "← ↑ → ↓ ← ← → ↑. Открыть: 5 криминальных испытаний.",
-      "confidence": "single",
+      "confidence": "confirmed",
       "sources": [
         {
           "name": "GamesRadar+",
           "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/"
+        },
+        {
+          "name": "GTABOOM",
+          "url": "https://gtaboom.com/gta-6-cheats-9nd6"
         }
       ],
       "added": "2026-11-28",
-      "added_by": "leonida-eggs-daily",
-      "note": "код только у GamesRadar+ (обновлено 2026-11-27); у GTAside пока нет, confirmed после второго источника"
+      "added_by": "leonida-eggs-daily"
     },
     {
       "id": "cheat-sea-sparrow",
       "section": "cheats",
       "title": "Вертолёт Nagasaki Sea Sparrow",
       "hint": "← ↑ → ↓ ← ↑ ↑ →. Открыть: 5 испытаний на исследование.",
-      "confidence": "single",
+      "confidence": "confirmed",
       "sources": [
         {
           "name": "GamesRadar+",
           "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/"
+        },
+        {
+          "name": "GTABOOM",
+          "url": "https://gtaboom.com/gta-6-cheats-9nd6"
         }
       ],
       "added": "2026-11-28",
-      "added_by": "leonida-eggs-daily",
-      "note": "код только у GamesRadar+ (обновлено 2026-11-27); у GTAside пока нет, confirmed после второго источника"
+      "added_by": "leonida-eggs-daily"
     },
     {
       "id": "cheat-speeder",
       "section": "cheats",
       "title": "Катер Speeder 700 GT",
       "hint": "← ↑ → ↓ ← ↓ ↑ ↑. Открыть: 5 боевых испытаний.",
-      "confidence": "single",
+      "confidence": "confirmed",
       "sources": [
         {
           "name": "GamesRadar+",
           "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/"
+        },
+        {
+          "name": "GTABOOM",
+          "url": "https://gtaboom.com/gta-6-cheats-9nd6"
         }
       ],
       "added": "2026-11-28",
-      "added_by": "leonida-eggs-daily",
-      "note": "код только у GamesRadar+ (обновлено 2026-11-27); у GTAside пока нет, confirmed после второго источника"
+      "added_by": "leonida-eggs-daily"
     },
     {
       "id": "cheat-thrax",
       "section": "cheats",
       "title": "Машина Truffade Thrax",
       "hint": "← ↑ → ↓ ← → ↑ ↑. Открыть: все испытания на покупки.",
-      "confidence": "single",
+      "confidence": "confirmed",
       "sources": [
         {
           "name": "GamesRadar+",
           "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/"
+        },
+        {
+          "name": "GTABOOM",
+          "url": "https://gtaboom.com/gta-6-cheats-9nd6"
         }
       ],
       "added": "2026-11-28",
-      "added_by": "leonida-eggs-daily",
-      "note": "код только у GamesRadar+ (обновлено 2026-11-27); у GTAside пока нет, confirmed после второго источника"
+      "added_by": "leonida-eggs-daily"
     },
     {
       "id": "cheat-bobber",
       "section": "cheats",
       "title": "Мотоцикл Western Zombie Bobber",
       "hint": "← ↑ → ↓ ← ← ↑ ↓. Открыть: все криминальные испытания.",
-      "confidence": "single",
+      "confidence": "confirmed",
       "sources": [
         {
           "name": "GamesRadar+",
           "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/"
+        },
+        {
+          "name": "GTABOOM",
+          "url": "https://gtaboom.com/gta-6-cheats-9nd6"
         }
       ],
       "added": "2026-11-28",
-      "added_by": "leonida-eggs-daily",
-      "note": "код только у GamesRadar+ (обновлено 2026-11-27); у GTAside пока нет, confirmed после второго источника"
+      "added_by": "leonida-eggs-daily"
     },
     {
       "id": "cheat-golden-hour",
       "section": "cheats",
       "title": "Фильтр Golden Hour: золотой свет и широкий кадр",
       "hint": "↓ ↓ ↑ → → ↑ ← ← ↑ ↑. Открыть: 4 часа держись за руки с напарником.",
-      "confidence": "single",
+      "confidence": "confirmed",
       "sources": [
         {
           "name": "GamesRadar+",
           "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/"
+        },
+        {
+          "name": "GTABOOM",
+          "url": "https://gtaboom.com/gta-6-cheats-9nd6"
         }
       ],
       "added": "2026-11-28",
-      "added_by": "leonida-eggs-daily",
-      "note": "код только у GamesRadar+ (обновлено 2026-11-27); у GTAside пока нет, confirmed после второго источника"
+      "added_by": "leonida-eggs-daily"
     },
     {
       "id": "cheat-powdered-sugar",
       "section": "cheats",
       "title": "Фильтр Powdered Sugar: белый мир с блёстками",
       "hint": "↓ ↓ ↑ → → ↑ ← ← ↑ →. Открыть: отсканируй WAiNK весь космический мусор.",
-      "confidence": "single",
+      "confidence": "confirmed",
       "sources": [
         {
           "name": "GamesRadar+",
           "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/"
+        },
+        {
+          "name": "GTABOOM",
+          "url": "https://gtaboom.com/gta-6-cheats-9nd6"
         }
       ],
       "added": "2026-11-28",
-      "added_by": "leonida-eggs-daily",
-      "note": "код только у GamesRadar+ (обновлено 2026-11-27); у GTAside пока нет, confirmed после второго источника"
+      "added_by": "leonida-eggs-daily"
     },
     {
       "id": "cheat-pinhole",
       "section": "cheats",
       "title": "Фильтр Pinhole: камера-обскура",
       "hint": "↓ ↓ ↑ → → ↑ ← ← ↑ ↓. Открыть: зачисти с напарником 25 бандитских точек.",
-      "confidence": "single",
+      "confidence": "confirmed",
       "sources": [
         {
           "name": "GamesRadar+",
           "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/"
+        },
+        {
+          "name": "GTABOOM",
+          "url": "https://gtaboom.com/gta-6-cheats-9nd6"
         }
       ],
       "added": "2026-11-28",
-      "added_by": "leonida-eggs-daily",
-      "note": "код только у GamesRadar+ (обновлено 2026-11-27); у GTAside пока нет, confirmed после второго источника"
+      "added_by": "leonida-eggs-daily"
     },
     {
       "id": "cheat-neon-jungle",
       "section": "cheats",
       "title": "Фильтр Neon Jungle: неоновая подсветка",
       "hint": "↓ ↓ ↑ → → ↑ ← ← ↑ ←. Открыть: найди все 16 машин Girlypop.",
-      "confidence": "single",
+      "confidence": "confirmed",
       "sources": [
         {
           "name": "GamesRadar+",
           "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/"
+        },
+        {
+          "name": "GTABOOM",
+          "url": "https://gtaboom.com/gta-6-cheats-9nd6"
         }
       ],
       "added": "2026-11-28",
-      "added_by": "leonida-eggs-daily",
-      "note": "код только у GamesRadar+ (обновлено 2026-11-27); у GTAside пока нет, confirmed после второго источника"
+      "added_by": "leonida-eggs-daily"
     },
     {
       "id": "cheat-yesteryear",
       "section": "cheats",
       "title": "Фильтр Yesteryear: чёрно-белый телевизор",
       "hint": "↓ ↓ ↑ → → ↑ ← ← → ↑. Открыть: найди Ridgway.",
-      "confidence": "single",
+      "confidence": "confirmed",
       "sources": [
         {
           "name": "GamesRadar+",
           "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/"
+        },
+        {
+          "name": "GTABOOM",
+          "url": "https://gtaboom.com/gta-6-cheats-9nd6"
         }
       ],
       "added": "2026-11-28",
-      "added_by": "leonida-eggs-daily",
-      "note": "код только у GamesRadar+ (обновлено 2026-11-27); у GTAside пока нет, confirmed после второго источника"
+      "added_by": "leonida-eggs-daily"
     },
     {
       "id": "cheat-videotape",
       "section": "cheats",
       "title": "Фильтр Videotape: видеокассета",
       "hint": "↓ ↓ ↑ → → ↑ ← ← → ↓. Открыть: 50 занятий с напарником.",
-      "confidence": "single",
+      "confidence": "confirmed",
       "sources": [
         {
           "name": "GamesRadar+",
           "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/"
+        },
+        {
+          "name": "GTABOOM",
+          "url": "https://gtaboom.com/gta-6-cheats-9nd6"
         }
       ],
       "added": "2026-11-28",
-      "added_by": "leonida-eggs-daily",
-      "note": "код только у GamesRadar+ (обновлено 2026-11-27); у GTAside пока нет, confirmed после второго источника"
+      "added_by": "leonida-eggs-daily"
     },
     {
       "id": "cheat-dark-mirror",
       "section": "cheats",
       "title": "Фильтр Dark Mirror: мир вверх ногами и в чёрном",
       "hint": "↓ ↓ ↑ → → ↑ ← ← → ←. Открыть: заработай $500 000 на продаже машин.",
-      "confidence": "single",
+      "confidence": "confirmed",
       "sources": [
         {
           "name": "GamesRadar+",
           "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/"
+        },
+        {
+          "name": "GTABOOM",
+          "url": "https://gtaboom.com/gta-6-cheats-9nd6"
         }
       ],
       "added": "2026-11-28",
-      "added_by": "leonida-eggs-daily",
-      "note": "код только у GamesRadar+ (обновлено 2026-11-27); у GTAside пока нет, confirmed после второго источника"
+      "added_by": "leonida-eggs-daily"
     },
     {
       "id": "cheat-migraine",
       "section": "cheats",
       "title": "Фильтр Migraine: размытая картинка",
       "hint": "↓ ↓ ↑ → → ↑ ← ← ↓ ↑. Открыть: продержись 6 минут с 6 звёздами розыска.",
-      "confidence": "single",
+      "confidence": "confirmed",
       "sources": [
         {
           "name": "GamesRadar+",
           "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/"
+        },
+        {
+          "name": "GTABOOM",
+          "url": "https://gtaboom.com/gta-6-cheats-9nd6"
         }
       ],
       "added": "2026-11-28",
-      "added_by": "leonida-eggs-daily",
-      "note": "код только у GamesRadar+ (обновлено 2026-11-27); у GTAside пока нет, confirmed после второго источника"
+      "added_by": "leonida-eggs-daily"
     },
     {
       "id": "cheat-bubblegum",
       "section": "cheats",
       "title": "Фильтр Bubblegum: фиолетово-жёлтый мир",
       "hint": "↓ ↓ ↑ → → ↑ ← ← ↓ ↓. Открыть: собери все 24 карточки Vice City Flamingos.",
-      "confidence": "single",
+      "confidence": "confirmed",
       "sources": [
         {
           "name": "GamesRadar+",
           "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/"
+        },
+        {
+          "name": "GTABOOM",
+          "url": "https://gtaboom.com/gta-6-cheats-9nd6"
         }
       ],
       "added": "2026-11-28",
-      "added_by": "leonida-eggs-daily",
-      "note": "код только у GamesRadar+ (обновлено 2026-11-27); у GTAside пока нет, confirmed после второго источника"
+      "added_by": "leonida-eggs-daily"
     },
     {
       "id": "cheat-fast-forward",
       "section": "cheats",
       "title": "Фильтр Fast Forward: смазанное движение",
       "hint": "↓ ↓ ↑ → → ↑ ← ← ↓ ←. Открыть: 50 медитаций.",
-      "confidence": "single",
+      "confidence": "confirmed",
       "sources": [
         {
           "name": "GamesRadar+",
           "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/"
+        },
+        {
+          "name": "GTABOOM",
+          "url": "https://gtaboom.com/gta-6-cheats-9nd6"
         }
       ],
       "added": "2026-11-28",
-      "added_by": "leonida-eggs-daily",
-      "note": "код только у GamesRadar+ (обновлено 2026-11-27); у GTAside пока нет, confirmed после второго источника"
+      "added_by": "leonida-eggs-daily"
     },
     {
       "id": "cheat-fisheye",
       "section": "cheats",
       "title": "Фильтр Fisheye: рыбий глаз",
       "hint": "↓ ↓ ↑ → → ↑ ← ← ← ↑. Открыть: поймай 100 рыб.",
-      "confidence": "single",
+      "confidence": "confirmed",
       "sources": [
         {
           "name": "GamesRadar+",
           "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/"
+        },
+        {
+          "name": "GTABOOM",
+          "url": "https://gtaboom.com/gta-6-cheats-9nd6"
         }
       ],
       "added": "2026-11-28",
-      "added_by": "leonida-eggs-daily",
-      "note": "код только у GamesRadar+ (обновлено 2026-11-27); у GTAside пока нет, confirmed после второго источника"
+      "added_by": "leonida-eggs-daily"
     },
     {
       "id": "cheat-pixel-art",
       "section": "cheats",
       "title": "Фильтр Pixel Art: пиксели",
       "hint": "↓ ↓ ↑ → → ↑ ← ← ← ↓. Открыть: заработай $250 000 на продаже коллекционных предметов.",
-      "confidence": "single",
+      "confidence": "confirmed",
       "sources": [
         {
           "name": "GamesRadar+",
           "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/"
+        },
+        {
+          "name": "GTABOOM",
+          "url": "https://gtaboom.com/gta-6-cheats-9nd6"
         }
       ],
       "added": "2026-11-28",
-      "added_by": "leonida-eggs-daily",
-      "note": "код только у GamesRadar+ (обновлено 2026-11-27); у GTAside пока нет, confirmed после второго источника"
+      "added_by": "leonida-eggs-daily"
     },
     {
       "id": "cheat-hellscape",
       "section": "cheats",
       "title": "Фильтр Hellscape: красно-оранжевый мир в мареве",
       "hint": "↓ ↓ ↑ → → ↑ ← ← ← ←. Открыть: угони 100 полицейских машин.",
-      "confidence": "single",
+      "confidence": "confirmed",
       "sources": [
         {
           "name": "GamesRadar+",
           "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/"
+        },
+        {
+          "name": "GTABOOM",
+          "url": "https://gtaboom.com/gta-6-cheats-9nd6"
         }
       ],
       "added": "2026-11-28",
-      "added_by": "leonida-eggs-daily",
-      "note": "код только у GamesRadar+ (обновлено 2026-11-27); у GTAside пока нет, confirmed после второго источника"
+      "added_by": "leonida-eggs-daily"
     },
     {
       "id": "radio-la-perle",
@@ -4187,6 +4360,61 @@
       "added_by": "claude"
     },
     {
+      "id": "car-cuban-hermes",
+      "section": "cars",
+      "title": "Cuban Hermes из Vice City на острове Дрейпер",
+      "hint": "Доки острова Дрейпер, северо-западнее Порт-Геллхорна. Жёлтый контейнер SCOOP, ищи в режиме Focus (L3 + R3). Лезь через забор: у ворот охрана. Замок режется Cut-Off Tool из миссии Meet the Heders. Регистрируй в Pay 'n' Spray, Moses не возьмёт.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "KeenGamer",
+          "url": "https://www.keengamer.com/articles/guides/gta-6-cuban-hermes-location-and-how-to-get-it/"
+        },
+        {
+          "name": "gameta.gg",
+          "url": "https://gameta.gg/gta6/vehicles/cuban-hermes/"
+        }
+      ],
+      "added": "2026-12-01",
+      "added_by": "leonida-eggs-daily",
+      "chapter": 3,
+      "chapter_note": "после миссии Meet the Heders"
+    },
+    {
+      "id": "car-christine",
+      "section": "cars",
+      "title": "Albany DriveShaft Devanity: «Кристина» Стивена Кинга",
+      "hint": "Север округа Леонард, ферма Butter Collins. Небольшой гараж напротив дома: открой и забирай. Замка и трекера на машине нет.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "Dexerto",
+          "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/christine-stephen-king/"
+        },
+        {
+          "name": "gameta.gg",
+          "url": "https://gameta.gg/gta6/vehicles/driveshaft-devanity/"
+        }
+      ],
+      "added": "2026-12-01",
+      "added_by": "leonida-eggs-daily"
+    },
+    {
+      "id": "car-jurassic",
+      "section": "cars",
+      "title": "Vapid Montagne XL из «Парка юрского периода» в Миллпорте",
+      "hint": "Миллпорт, дома у шоссе, рядом с грунтовкой. Машина на газоне у одноэтажного дома с верандой, детским бассейном и теплицей. Открой Slim Jim или разбей стекло. Регистрация у Moses в главе 2 или в Pay 'n' Spray с главы 3.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "Hold To Reset",
+          "url": "https://holdtoreset.com/how-to-get-the-jurassic-park-explorer-in-gta-6/"
+        }
+      ],
+      "added": "2026-12-01",
+      "added_by": "leonida-eggs-daily"
+    },
+    {
       "id": "merman",
       "section": "water",
       "title": "Острова у Gambit Bay: палатка на белом пляже",
@@ -4373,6 +4601,41 @@
       "added": "2026-11-30",
       "added_by": "claude-daily",
       "kind": "poi"
+    },
+    {
+      "id": "ambrosia-roof",
+      "section": "north",
+      "title": "Амброзия: крыша дома с самодельным шаттлом",
+      "hint": "Запад Амброзии, рядом с магазином алкоголя: на крыше макет шаттла, во дворе рисунок на земле. Приходи после 2 часов ночи. Залезь по лестнице сзади дома, сядь на стул на крыше и подожди.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "Dexerto",
+          "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/ufo-house-easter-egg/"
+        }
+      ],
+      "added": "2026-12-01",
+      "added_by": "leonida-eggs-daily",
+      "note": "Место и лестница: Dexerto. Время и стул: GTA Scoop со ссылкой на Dexerto."
+    },
+    {
+      "id": "killtelligence-road",
+      "section": "north",
+      "title": "Округ Ламмокс: ночная дорога за Killtelligence Provisions",
+      "hint": "Округ Ламмокс, дорога сразу к северу от магазина Killtelligence Provisions. Один, без напарника (команда Split Up), на машине, с 1 до 4 ночи. Езжай медленно. Машина заглохнет - выйди и нажми Call Out. Бывает и на других дорогах севернее Грейсона.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "GameRant",
+          "url": "https://gamerant.com/gta-6-ghost-woman-easter-egg-location-la-llorona/"
+        },
+        {
+          "name": "Hold To Reset",
+          "url": "https://holdtoreset.com/where-to-find-the-la-llorona-ghost-in-gta-6/"
+        }
+      ],
+      "added": "2026-12-01",
+      "added_by": "leonida-eggs-daily"
     },
     {
       "id": "weeknd-house",
@@ -4609,6 +4872,23 @@
       "added": "2026-11-30",
       "added_by": "claude-daily",
       "chapter": 1
+    },
+    {
+      "id": "rialto-garage",
+      "section": "city",
+      "title": "Rialto Islands, северный гараж: Undead Nightmare из RDR",
+      "hint": "Rialto Islands, самое северное здание. Зайди в гараж, осмотри картину.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "KeenGamer",
+          "url": "https://www.keengamer.com/articles/news/gta-6-players-discover-hidden-undead-nightmare-easter-egg/"
+        }
+      ],
+      "added": "2026-12-01",
+      "added_by": "leonida-eggs-daily",
+      "kind": "poi",
+      "note": "Пишут KeenGamer и TheGamer, но оба пересказывают один пост Synth Potato, поэтому single."
     },
     {
       "id": "ult-enduro-kayak",

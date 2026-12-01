@@ -1300,6 +1300,52 @@
       "title": "Gloriana Key: deep water to the southeast",
       "hint": "The water southeast of Gloriana Key, a boat with divers sits over the spot. Take scuba gear, dive by the boat and swim straight to the bottom.",
       "ru": "98a094d0"
+    },
+    "donnie-trailer": {
+      "title": "Key Lento, Donnie's trailer: the Lollipop Girl from GTA IV",
+      "hint": "Key Lento, Donnie's trailer, the story takes you there in Chapter 1. Look at the artwork on the outside.",
+      "ru": "1038bfa0"
+    },
+    "fatal-incursion": {
+      "title": "Key Lento: memorial to Fatal Incursion from GTA Online",
+      "hint": "Southwest tip of Key Lento, off Sunbelt Hwy, west of the Barnacle Beauties salon. The memorial is right by the water. Read the plaque and scan the statues with WAiNK.",
+      "ru": "ab1a10a7"
+    },
+    "donnie-tower": {
+      "title": "Key Lento: the tower by Donnie's trailer",
+      "hint": "South Key Lento. Climb the tower near Donnie's trailer. Scan the decks of the houses below through a sniper scope for a man in a light blue shirt and white shorts.",
+      "ru": "f909d8d4"
+    },
+    "rialto-garage": {
+      "title": "Rialto Islands, northern garage: Undead Nightmare from RDR",
+      "hint": "Rialto Islands, the northernmost building. Go into the garage and look at the painting.",
+      "ru": "784645a9"
+    },
+    "ambrosia-roof": {
+      "title": "Ambrosia: the roof of the house with a homemade shuttle",
+      "hint": "West Ambrosia, near the liquor store: a makeshift shuttle on the roof and a drawing in the garden. Come after 2 AM. Climb the ladder at the back, sit in the rooftop chair and wait.",
+      "ru": "bfcfb9da"
+    },
+    "killtelligence-road": {
+      "title": "Lummox County: the night road past Killtelligence Provisions",
+      "hint": "Lummox County, the road directly north of Killtelligence Provisions. Alone, no partner (use Split Up), by car, 1 to 4 AM. Drive slowly. When the car stalls, get out and use Call Out. It can also happen on other roads north of Grayson.",
+      "ru": "1d83a2d1"
+    },
+    "car-cuban-hermes": {
+      "title": "Cuban Hermes from Vice City on Draper Island",
+      "hint": "Draper Island docks, northwest of Port Gellhorn. A yellow SCOOP container, look in Focus mode (L3 + R3). Climb the fence: the gate is guarded. Cut the lock with the Cut-Off Tool from Meet the Heders. Register it at a Pay 'n' Spray, Moses won't take it.",
+      "note": "after the mission Meet the Heders",
+      "ru": "fd706059"
+    },
+    "car-christine": {
+      "title": "Albany DriveShaft Devanity: Stephen King's Christine",
+      "hint": "North Leonard County, Butter Collins' farmhouse. The small garage opposite the house: open it and take the car. It has no lock and no tracker.",
+      "ru": "58ec0603"
+    },
+    "car-jurassic": {
+      "title": "Vapid Montagne XL from Jurassic Park in Millport",
+      "hint": "Millport, the houses by the highway, off the dirt road. The car is on the lawn of a one-story house with a screened porch, a paddling pool and a greenhouse. Use the Slim Jim or smash a window. Register with Moses in Chapter 2 or at a Pay 'n' Spray from Chapter 3.",
+      "ru": "a6b9c045"
     }
   },
   "waink": {
