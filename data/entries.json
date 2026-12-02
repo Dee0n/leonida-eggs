@@ -3,7 +3,7 @@
     "title": "ЛЕОНИДА",
     "subtitle": "ЛИСТОК ПАСХАЛОК",
     "issue": 1,
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "game": "Grand Theft Auto VI",
     "intro": "Здесь собраны пасхалки GTA 6: где каждая находится и что там нужно сделать. Что именно вы там увидите, не пишем, чтобы не спойлерить. Районы названы по-русски. Улицы, магазины и вывески оставлены по-английски."
   },
@@ -2994,16 +2994,21 @@
       "id": "kalaga-keypad",
       "section": "north",
       "title": "Гора Калага: вышка и домик с кодом",
-      "hint": "Округ Ламмокс, национальный парк «Гора Калага», высокая металлическая вышка у вершины. Код написан на табличках у верхней площадки. Внизу домик с кодовым замком: 69185.",
-      "confidence": "single",
+      "hint": "Округ Ламмокс, национальный парк «Гора Калага», металлическая вышка Stone Hills западнее вершины. Код на стикере у верхней площадки. Внизу домик с кодовым замком: 69185 (в другом источнике 6985, сверь со стикером). Днём замок может не срабатывать, приходи ночью.",
+      "confidence": "confirmed",
       "sources": [
         {
           "name": "Showgamer",
           "url": "https://showgamer.com/en/guides/8037-vse-sekretnye-mesta-v-gta-6-gde-nayti-nlo-tayniki-i-pashalki"
+        },
+        {
+          "name": "Gfinity Esports",
+          "url": "https://www.gfinityesports.com/article/gta-6-gliding-man-easter-egg-explained-all-clues-and-locations-so-far"
         }
       ],
       "added": "2026-11-26",
-      "added_by": "claude-daily"
+      "added_by": "claude-daily",
+      "note": "2026-12-02: Gfinity даёт код 6985, Showgamer 69185"
     },
     {
       "id": "russo-hatch",
@@ -4861,12 +4866,16 @@
       "id": "capri-fountain",
       "section": "city",
       "title": "Капри: фонтан на юге города",
-      "hint": "Юг Капри, рядом с Gun Store. С главы 1, как только появится машина. Подойди к фонтану и попей. Повторить можно через несколько игровых дней.",
-      "confidence": "single",
+      "hint": "Юг Капри, парк в паре кварталов от пляжа, северо-западнее Ammu-Nation в Woodhatch, через дорогу больница с вывеской EMERGENCY. С главы 1, как только появится машина. Беседка с каменной колонкой: Треугольник/Y, Drink. Повторить можно через несколько игровых дней.",
+      "confidence": "confirmed",
       "sources": [
         {
           "name": "GameRant",
           "url": "https://gamerant.com/gta-6-where-find-fountain-of-youth-location/"
+        },
+        {
+          "name": "GTABoom",
+          "url": "https://www.gtaboom.com/where-to-find-the-fountain-of-youth-in-gta-6-0ccc"
         }
       ],
       "added": "2026-11-30",
@@ -5195,6 +5204,82 @@
         "name": "GTA Wiki",
         "url": "https://gta.fandom.com/wiki/File:GTAVI-95-grotti-cheetah-front.jpg"
       }
+    },
+    {
+      "id": "domestobot",
+      "section": "city",
+      "title": "Salton, Levelheaded Co.: Domestobot из Vice City Stories",
+      "hint": "Вайс-Сити, Salton, здание Levelheaded Co. у эстакады, Ammu-Nation чуть севернее. Пройди под эстакадой на задний двор к фурам. Серая дверь справа от деревянного поддона, дальше белые двери у таблички No smoking, последняя комната. Наведись и покажи палец: L2 + R1 / LT + RB. Другой путь: через забор, по красному баку на крышу, запертая дверь справа.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "GTABoom",
+          "url": "https://www.gtaboom.com/how-to-find-domestobot-in-gta-6-and-open-his-secret-loot-da27"
+        }
+      ],
+      "added": "2026-12-02",
+      "added_by": "claude-daily"
+    },
+    {
+      "id": "big-house-storage",
+      "section": "city",
+      "title": "Кросстаун: склад Big House Storage, вторая синяя секция",
+      "hint": "Юг Кросстауна, Big House Storage Inc. севернее хайвея, западнее Panos Plaza. Обойди здание, заходи в стеклянные двери сзади, справа от жёлтой стойки лифты. В лифте выбери Storage Units. Налево, у лестницы снова налево, мимо железной лестницы направо. Вторая синяя роллета слева: Open. Белый стаканчик у таблички SMILE: Drink. Дальше жми подсказку справа внизу сразу, как появится.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "GTABoom",
+          "url": "https://www.gtaboom.com/gta-6-helicopter-prank-storage-unit-easter-egg-96c2"
+        }
+      ],
+      "added": "2026-12-02",
+      "added_by": "claude-daily"
+    },
+    {
+      "id": "capri-beach-tip",
+      "section": "city",
+      "title": "Капри: северная коса пляжа у Capri Sound",
+      "hint": "Юг округа Келли, пляж севернее Капри, самый северный кончик косы у залива Capri Sound, юго-западнее Gellhorn Raceway. Подходи пешком через дюны и спускайся по песку к воде. Кнопки не нужны.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "GTABoom",
+          "url": "https://www.gtaboom.com/gta-6-exploding-whale-location-and-loot-714e"
+        }
+      ],
+      "added": "2026-12-02",
+      "added_by": "claude-daily"
+    },
+    {
+      "id": "moreau-tower",
+      "section": "north",
+      "title": "Moreau: пожарная вышка у MacAlister Gold Mine ночью",
+      "hint": "Округ Ламмокс, вышки вокруг горы Калага, по порядку: Stone Hills западнее вершины (код со стикера наверху, ночью), вышка севернее Kalaga Reservoir (зайди внутрь), Switchback на восточном склоне (залезь наверх). Последняя: севернее горы у MacAlister Gold Mine, в выгоревшем лесу. Поднимись ночью к радио и жди с 22:00 до 3:00.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "Gfinity Esports",
+          "url": "https://www.gfinityesports.com/article/gta-6-gliding-man-easter-egg-explained-all-clues-and-locations-so-far"
+        }
+      ],
+      "added": "2026-12-02",
+      "added_by": "claude-daily"
+    },
+    {
+      "id": "rick-ross-mansion",
+      "section": "city",
+      "kind": "poi",
+      "title": "Особняк Рика Росса: остров Старфиш",
+      "hint": "Вайс-Сити, остров Старфиш, по дамбе с материка. Южная сторона внутреннего кольца, большой современный дом у воды. Внутрь не пускают, по острову ходит охрана.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "GTABoom",
+          "url": "https://www.gtaboom.com/gta-6-rick-ross-mansion-how-to-find-it-on-starfish-island-d203"
+        }
+      ],
+      "added": "2026-12-02",
+      "added_by": "claude-daily"
     }
   ]
 }

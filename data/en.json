@@ -345,8 +345,9 @@
     },
     "kalaga-keypad": {
       "title": "Mount Kalaga: tower and a small house with a code",
-      "hint": "Lummox County, Mount Kalaga National Park, the tall metal tower near the top. The code is on the plates by the upper platform. At the bottom is a small house with a keypad: 69185.",
-      "ru": "f5ddec56"
+      "hint": "Lummox County, Mount Kalaga National Park, the Stone Hills metal tower west of the peak. The code is on a sticky note by the upper platform. At the bottom is a small house with a keypad: 69185 (another source says 6985, check the note). The keypad may not work by day, come at night.",
+      "ru": "71810c97",
+      "note": "2026-12-02: Gfinity gives 6985, Showgamer 69185"
     },
     "russo-hatch": {
       "title": "Big Pine: hatch in the woods",
@@ -1288,8 +1289,8 @@
     },
     "capri-fountain": {
       "title": "Capri: fountain in the south of town",
-      "hint": "South Capri, near the Gun Store. From Chapter 1, as soon as you have a car. Walk up to the fountain and drink. You can repeat it after a few in-game days.",
-      "ru": "c6fb2a98"
+      "hint": "South Capri, a park a couple of blocks from the beach, northwest of the Woodhatch Ammu-Nation, across from the hospital with the EMERGENCY sign. From Chapter 1, as soon as you have a car. Gazebo with a stone spout: {TRI}, Drink. You can repeat it after a few in-game days.",
+      "ru": "90efd102"
     },
     "keylento-garage": {
       "title": "Garage by Jason's house: Dexter",
@@ -1346,6 +1347,31 @@
       "title": "Vapid Montagne XL from Jurassic Park in Millport",
       "hint": "Millport, the houses by the highway, off the dirt road. The car is on the lawn of a one-story house with a screened porch, a paddling pool and a greenhouse. Use the Slim Jim or smash a window. Register with Moses in Chapter 2 or at a Pay 'n' Spray from Chapter 3.",
       "ru": "a6b9c045"
+    },
+    "domestobot": {
+      "title": "Salton, Levelheaded Co.: Domestobot from Vice City Stories",
+      "hint": "Vice City, Salton, the Levelheaded Co. building by the elevated highway, Ammu-Nation just north. Walk under the highway into the back lot with the semis. Gray door right of the wooden pallet, then the white doors by the No smoking sign, last room. Lock on and flip him off: L2 + R1 / LT + RB. Alt route: over the fence, up a red bin to the roof, locked door on the right.",
+      "ru": "3d896fe0"
+    },
+    "big-house-storage": {
+      "title": "Crosstown: Big House Storage, the second blue unit",
+      "hint": "South Crosstown, Big House Storage Inc. north of the expressway, west of Panos Plaza. Go round the back to the glass doors, elevators right of the yellow counter. In the lift pick Storage Units. Left, left again at the ladder, past the metal stairs, right. Second blue shutter on the left: Open. White cup by the SMILE sign: Drink. Then press the prompt in the lower right as soon as it shows.",
+      "ru": "727a85e6"
+    },
+    "capri-beach-tip": {
+      "title": "Capri: the northern beach tip by Capri Sound",
+      "hint": "South Kelly County, the beach north of Capri, the far northern tip of the spit at Capri Sound, southwest of Gellhorn Raceway. Come in on foot over the dunes and walk down the sand toward the water. No buttons needed.",
+      "ru": "56819158"
+    },
+    "moreau-tower": {
+      "title": "Moreau: fire watchtower by MacAlister Gold Mine at night",
+      "hint": "Lummox County, the watchtowers around Mount Kalaga, in order: Stone Hills west of the peak (code on the sticky note up top, at night), the tower north of Kalaga Reservoir (go inside), Switchback on the east slope (climb up). Last one: north of the mountain by MacAlister Gold Mine, in the burnt forest. Climb up at night to the radio and wait from 10 PM to 3 AM.",
+      "ru": "9d459532"
+    },
+    "rick-ross-mansion": {
+      "title": "Rick Ross's mansion: Starfish Island",
+      "hint": "Vice City, Starfish Island, over the causeway from the mainland. South side of the inner loop, the big modern house on the water. You can't get in, and guards patrol the island.",
+      "ru": "146363ca"
     }
   },
   "waink": {
