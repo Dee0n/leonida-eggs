@@ -5543,6 +5543,151 @@
       }
     },
     {
+      "id": "v-bike-hexer",
+      "section": "cars",
+      "title": "Чопперы Hexer в Stab City",
+      "hint": "Blaine County, трейлерный посёлок Stab City у Alamo Sea: Hexer стоят у вагончиков, часто без хозяев. Ещё у клуба The Lost на Bridge Street (East Vinewood) и у Hookies в North Chumash, но там байкеры нападут. Отгони в гараж.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "GTA Wiki",
+          "url": "https://gta.wiki/w/Hexer"
+        }
+      ],
+      "added": "2026-12-04",
+      "added_by": "claude",
+      "note": "Ещё есть в Grand Theft Wiki (grandtheftwiki.com/Hexer), но это, скорее всего, ранняя версия той же статьи."
+    },
+    {
+      "id": "v-bike-bagger",
+      "section": "cars",
+      "title": "Bagger у дома Франклина",
+      "hint": "Франклин: после миссии Repossession Bagger стоит у дома в Strawberry. Ещё один - на северо-западе Stab City, рядом с Hexer.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "GTA Wiki",
+          "url": "https://gta.wiki/w/Bagger"
+        }
+      ],
+      "added": "2026-12-04",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-bike-bati-canyon",
+      "section": "cars",
+      "title": "Bati 801 у прыжка Falling Mouse",
+      "hint": "Raton Canyon, небольшая вершина у парашютного прыжка Falling Mouse: Bati 801 стоит там всегда. Спустись по серпантину и отгони в гараж.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "GTA Wiki",
+          "url": "https://gta.wiki/w/Bati_801"
+        }
+      ],
+      "added": "2026-12-04",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-bike-police",
+      "section": "cars",
+      "title": "Полицейский мотоцикл",
+      "hint": "Strawberry Station под Olympic Freeway на Strawberry Avenue, с 01:00 до 04:00. Днём - у въезда в Dignity Village. Ещё бывает у обочин в Blaine County, рядом стоит коп. Укради, пока не видит.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "GTA Wiki",
+          "url": "https://gta.wiki/w/Police_Bike"
+        },
+        {
+          "name": "GTABase",
+          "url": "https://www.gtabase.com/grand-theft-auto-v/vehicles/western-police-bike"
+        }
+      ],
+      "added": "2026-12-04",
+      "added_by": "claude",
+      "note": "GTABase подтверждает Dignity Village и Blaine County, время и Strawberry Station только в GTA Wiki."
+    },
+    {
+      "id": "v-bike-hakuchou",
+      "section": "cars",
+      "title": "Hakuchou на Vespucci Beach",
+      "hint": "Vespucci Beach, у квартиры Флойда: иногда стоит Hakuchou. В новых версиях он ещё часто ездит в потоке, догони и пересядь.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "GTA Wiki",
+          "url": "https://gta.wiki/w/Hakuchou"
+        },
+        {
+          "name": "GTABase",
+          "url": "https://www.gtabase.com/grand-theft-auto-v/vehicles/shitzu-hakuchou"
+        }
+      ],
+      "added": "2026-12-04",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-bike-double-t",
+      "section": "cars",
+      "title": "Double-T у Lifeinvader",
+      "hint": "Rockford Hills, парковка у здания Lifeinvader (Dorset Drive и South Boulevard Del Perro): изредка стоит Double-T. Ещё чаще появляется в Del Perro, если сам едешь на Bati 801.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "GTA Wiki",
+          "url": "https://gta.wiki/w/Double_T"
+        }
+      ],
+      "added": "2026-12-04",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-bike-akuma",
+      "section": "cars",
+      "title": "Akuma у аэропорта",
+      "hint": "Los Santos International Airport, юго-западная сторона: бывает припаркован Akuma. Ещё иногда ездит у Vespucci Beach.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "GTA Wiki",
+          "url": "https://gta.wiki/w/Akuma"
+        }
+      ],
+      "added": "2026-12-04",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-bike-daemon",
+      "section": "cars",
+      "title": "Daemon с байкеров The Lost",
+      "hint": "Случайная встреча Snatched на South Mo Milton Drive в Vinewood Hills: байкеры The Lost едут на Daemon. Сбей ездока и забери мотоцикл.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "GTA Wiki",
+          "url": "https://gta.wiki/w/Daemon"
+        }
+      ],
+      "added": "2026-12-04",
+      "added_by": "claude"
+    },
+    {
+      "id": "v-bike-sanchez",
+      "section": "cars",
+      "title": "Sanchez у Sandy Shores",
+      "hint": "Случайная встреча Border Patrol в пустыне: реднеки нападают на Sanchez и Blazer. Отбейся и забери мотоцикл. Ещё Sanchez часто ездят по Sandy Shores и у Grapeseed.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "GTA Wiki",
+          "url": "https://gta.wiki/w/Sanchez"
+        }
+      ],
+      "added": "2026-12-04",
+      "added_by": "claude"
+    },
+    {
       "id": "v-gun-prison",
       "section": "weapons",
       "title": "Пулемёт в тюрьме",

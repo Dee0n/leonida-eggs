@@ -4424,6 +4424,114 @@
       "added_by": "leonida-eggs-daily"
     },
     {
+      "id": "car-smokescreen-carbon",
+      "section": "cars",
+      "title": "Мотоцикл Nagasaki Smokescreen Carbon RS на стройке у Порт-Геллхорна",
+      "hint": "Стройка на окраине Порт-Геллхорна, жёлтый контейнер SCOOP. Нужен Cut-Off Tool. Если двери загородили бетонные трубы, сдвинь их бульдозером рядом. На стройке могут дать розыск. Оформи в Pay 'n' Spray, не продавай: второй раз не появится.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "Games.gg",
+          "url": "https://games.gg/grand-theft-auto-vi/guides/where-to-find-nagasaki-smokescreen-carbon-rs/"
+        },
+        {
+          "name": "Insider Gaming",
+          "url": "https://insider-gaming.com/top-10-fastest-motorcycles-gta-6-all-locations/"
+        }
+      ],
+      "added": "2026-12-04",
+      "added_by": "claude",
+      "chapter": 3,
+      "chapter_note": "когда появится Cut-Off Tool"
+    },
+    {
+      "id": "car-burnished-alvino",
+      "section": "cars",
+      "title": "Мотоцикл Principe Burnished Alvino в гараже особняка на острове Старфиш",
+      "hint": "Юго-восток острова Старфиш, гараж у фасада особняка. Открыт, когда доступен округ Вайс-Дейл. По двору ходит охрана: подплыви с воды и перелезь в сад. Заведи напрямую, трекера нет.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "Games.gg",
+          "url": "https://games.gg/grand-theft-auto-vi/guides/where-to-find-principe-burnished-alvino-gta-6/"
+        },
+        {
+          "name": "Insider Gaming",
+          "url": "https://insider-gaming.com/top-10-fastest-motorcycles-gta-6-all-locations/"
+        },
+        {
+          "name": "Dexerto",
+          "url": "https://www.dexerto.com/wikis/gta-6/vehicles/standout/race-bikes/burnished-alvino/"
+        }
+      ],
+      "added": "2026-12-04",
+      "added_by": "claude"
+    },
+    {
+      "id": "car-emilio-lectro",
+      "section": "cars",
+      "title": "Мотоцикл Principe Emilio's Lectro в Emilio's Auto Center (Rockridge)",
+      "hint": "Юго-восток Rockridge, Emilio's Auto Center: задний гараж за мастерской. Взломай ворота, Key Cloner не нужен, трекера нет. Прохожие вызывают полицию, жди, пока улица опустеет.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "Games.gg",
+          "url": "https://games.gg/grand-theft-auto-vi/guides/where-to-find-principe-emilios-lectro-gta-6/"
+        },
+        {
+          "name": "Insider Gaming",
+          "url": "https://insider-gaming.com/top-10-fastest-motorcycles-gta-6-all-locations/"
+        }
+      ],
+      "added": "2026-12-04",
+      "added_by": "claude"
+    },
+    {
+      "id": "car-hellraiser-avarus",
+      "section": "cars",
+      "title": "Чоппер LCC Hellraiser Avarus у бара в Миллпорте",
+      "hint": "Миллпорт, округ Ламмокс: стоит у бара на берегу. Координаты на карте LibertyCity: 2378, 5132.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "LibertyCity",
+          "url": "https://libertycity.net/map/gta6/3409-hellraiser-avarus.html"
+        }
+      ],
+      "added": "2026-12-04",
+      "added_by": "claude"
+    },
+    {
+      "id": "car-memorial-sanchez",
+      "section": "cars",
+      "title": "Мотоцикл Maibatsu Memorial Sanchez в Уэйнинг-Сэндс",
+      "hint": "Уэйнинг-Сэндс, округ Леонард: метка на карте GTABoss. Ищи южнее станции.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "GTABoss",
+          "url": "https://www.gtaboss.gg/gta-6/map/standout-vehicles-maibatsu-memorial-sanchez"
+        }
+      ],
+      "added": "2026-12-04",
+      "added_by": "claude"
+    },
+    {
+      "id": "car-magma-cliffhanger",
+      "section": "cars",
+      "title": "Мотоцикл Magma Cliffhanger у хижин на Sweetbay Rd",
+      "hint": "Округ Марианна, залив Уотсон, Sweetbay Rd: две заброшенные хижины у воды, мотоцикл у южной. Заперт, без сигнализации. Оформи у Мозеса или сними трекер.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "timesaver.gg",
+          "url": "https://timesaver.gg/tools/gta-6/cars/free/magma-cliffhanger"
+        }
+      ],
+      "added": "2026-12-04",
+      "added_by": "claude"
+    },
+    {
       "id": "merman",
       "section": "water",
       "title": "Острова у Gambit Bay: палатка на белом пляже",

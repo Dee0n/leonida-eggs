@@ -1383,6 +1383,37 @@
       "hint": "Northeast of Capri, north of Leonida State Prison, a shed right on the Emerald River. Go as one character (Split Up), it won't work with both. Break the small door next to the big barn door, follow the tunnel to the end, shoot the wooden planks to get out. The photos from the shed point to a garage in a house west of Ambrosia, keypad on the left: 120113.",
       "note": "Dexerto confirms only the garage near Ambrosia (Emancipator Stallion), the tunnel has one source.",
       "ru": "a987f1b4"
+    },
+    "car-smokescreen-carbon": {
+      "title": "Nagasaki Smokescreen Carbon RS bike at the construction site near Port Gellhorn",
+      "hint": "Construction site on the edge of Port Gellhorn, yellow SCOOP container. You need the Cut-Off Tool. If concrete pipes block the doors, push them away with the bulldozer nearby. The site can get you a Wanted level. Register it at Pay 'n' Spray and don't sell it: it won't come back.",
+      "ru": "978e6fad",
+      "note": "once you have the Cut-Off Tool"
+    },
+    "car-burnished-alvino": {
+      "title": "Principe Burnished Alvino bike in a mansion garage on Starfish Island",
+      "hint": "Southeast Starfish Island, garage at the front of a mansion. Available once Vice Dale County is open. Guards walk the grounds: come in by water and climb into the garden. Hotwire it, there's no tracker.",
+      "ru": "537ca9a9"
+    },
+    "car-emilio-lectro": {
+      "title": "Principe Emilio's Lectro bike at Emilio's Auto Center (Rockridge)",
+      "hint": "Southeast Rockridge, Emilio's Auto Center: back garage behind the workshop. Break open a door, no Key Cloner needed, no tracker. Passers-by call the cops, wait for the street to empty.",
+      "ru": "846be5a8"
+    },
+    "car-hellraiser-avarus": {
+      "title": "LCC Hellraiser Avarus chopper by a bar in Millport",
+      "hint": "Millport, Lummox County: parked outside the waterside bar. LibertyCity map coordinates: 2378, 5132.",
+      "ru": "88547e62"
+    },
+    "car-memorial-sanchez": {
+      "title": "Maibatsu Memorial Sanchez bike in Waning Sands",
+      "hint": "Waning Sands, Leonard County: pin on the GTABoss map. Look south of the station.",
+      "ru": "3093ee2b"
+    },
+    "car-magma-cliffhanger": {
+      "title": "Magma Cliffhanger bike by the cabins on Sweetbay Rd",
+      "hint": "Mariana County, Watson Bay, Sweetbay Rd: two abandoned cabins by the water, the bike leans on the southern one. Locked, no alarm. Register it with Moses or remove the tracker.",
+      "ru": "064f10a2"
     }
   },
   "waink": {
