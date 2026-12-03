@@ -499,8 +499,8 @@
     },
     "car-ecto": {
       "title": "Ghostbusters car in Capri",
-      "hint": "Capri: the house decorated for Halloween, the car is in the driveway.",
-      "ru": "3002b174"
+      "hint": "Capri, Fortuna Street, just north of the Woodhatch gun shop: the house with a skeleton on the roof and a graveyard on the lawn. The car is in the driveway. In daytime switch to Focus and scan it with WAiNK, then get in and drive off, there is no tracker.",
+      "ru": "2abccc81"
     },
     "car-buccaneer": {
       "title": "Buccaneer at the M7 base north of Millport",
@@ -1372,6 +1372,17 @@
       "title": "Rick Ross's mansion: Starfish Island",
       "hint": "Vice City, Starfish Island, over the causeway from the mainland. South side of the inner loop, the big modern house on the water. You can't get in, and guards patrol the island.",
       "ru": "146363ca"
+    },
+    "moreau-ruins": {
+      "title": "Moreau: ruins with a waterwheel by the river",
+      "hint": "Southwest edge of Moreau, by the river: ruins with an old waterwheel and wooden walkways. Inside, the table with a purple cloth by the graffiti wall: {TRI}. Look up at the middle of the three brick uprights, climb the brick pillar by the walkway, stand under the pipe and jump: {CRS}. Then check the brickwork by the wheel: {TRI}.",
+      "ru": "8417bf24"
+    },
+    "prison-shed": {
+      "title": "Leonida State Prison: the shed by the Emerald River",
+      "hint": "Northeast of Capri, north of Leonida State Prison, a shed right on the Emerald River. Go as one character (Split Up), it won't work with both. Break the small door next to the big barn door, follow the tunnel to the end, shoot the wooden planks to get out. The photos from the shed point to a garage in a house west of Ambrosia, keypad on the left: 120113.",
+      "note": "Dexerto confirms only the garage near Ambrosia (Emancipator Stallion), the tunnel has one source.",
+      "ru": "a987f1b4"
     }
   },
   "waink": {
