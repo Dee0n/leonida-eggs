@@ -1414,6 +1414,11 @@
       "title": "Magma Cliffhanger bike by the cabins on Sweetbay Rd",
       "hint": "Mariana County, Watson Bay, Sweetbay Rd: two abandoned cabins by the water, the bike leans on the southern one. Locked, no alarm. Register it with Moses or remove the tracker.",
       "ru": "064f10a2"
+    },
+    "ctl-combat-focus": {
+      "title": "Turn on Combat Focus",
+      "hint": "In a gunfight press L3 + R3 together. Handy at shooting ranges when there are lots of targets.",
+      "ru": "eee0ef0b"
     }
   },
   "waink": {

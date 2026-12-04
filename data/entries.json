@@ -1651,6 +1651,22 @@
       "note": "наводка из комментария yaboroda на Пикабу"
     },
     {
+      "id": "ctl-combat-focus",
+      "section": "controls",
+      "title": "Включить Combat Focus",
+      "hint": "В перестрелке нажми L3 + R3 одновременно. Выручает в тирах, когда мишеней много.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "gmtreks: Shooting Range Guide",
+          "url": "https://gmtreks.com/gta6/page/01M7SG9XCV8SFR47EST7YS6XMV"
+        }
+      ],
+      "added": "2026-12-04",
+      "added_by": "claude",
+      "note": "Владелец листка проверил в игре 2026-12-04."
+    },
+    {
       "id": "cheat-how",
       "section": "cheats",
       "title": "Как вводить коды",
