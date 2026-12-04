@@ -1419,6 +1419,41 @@
       "title": "Turn on Combat Focus",
       "hint": "In a gunfight press L3 + R3 together. Handy at shooting ranges when there are lots of targets.",
       "ru": "eee0ef0b"
+    },
+    "old-goliath": {
+      "title": "Ambrosia: the big Old Goliath tree",
+      "hint": "North-western edge of Ambrosia, a big tree next to the gun store and the gas station. Bring both characters, buy any knife at the gun store, walk up to the trunk, pick a free spot and press {TRI}/Y.",
+      "ru": "3b409a81"
+    },
+    "hamlet-trailer": {
+      "title": "Hamlet: green trailer on Grisette Ave",
+      "hint": "West Hamlet, Grisette Ave towards Boone Speedway, just north-west of the gas station: a fenced yard with a green trailer. Go as Jason and save first. Knock on the door, step back, knock again. Don't shoot.",
+      "ru": "f0e24d7d"
+    },
+    "manifest-tower": {
+      "title": "Manifest Canyon: fenced cell tower",
+      "hint": "Manifest Canyon, a tall red and white cell tower on high ground. Step inside the fence and wait for a call. Come back after 2-3 in-game days (you can sleep at home): the hut is open, the code on the monitor is 6156. It fits a garage on the shore north-east of Grayson, towards Moreau.",
+      "ru": "eab5fbcf"
+    },
+    "selkie-hole": {
+      "title": "Emerald Springs: Selkie Hole flooded cave",
+      "hint": "South Kelly County, western edge of Emerald Springs: a blue pool with a wooden dive shack. Take the scuba gear and flashlight at the shack. Dive and swim north along the yellow rope, past the warning sign, and watch the floor.",
+      "ru": "7740fa11"
+    },
+    "washington-beach-parking": {
+      "title": "Washington Beach: top deck of a car park at night",
+      "hint": "Vice City, Northside Ave, the multi-storey car park by the Aichi Condominiums. Roughly 21:00 to 03:00. Go to the top deck, walk up to the man by the blue convertible and let him talk. Then check the high-rise roofs nearby. Nobody there - come another night.",
+      "ru": "4446d827"
+    },
+    "frampton-keypad": {
+      "title": "Frampton Islands: door with a keypad",
+      "hint": "Frampton Islands off the north-eastern corner of Lummox County, the very top of the map. Get there by water and find the bunker entrance. Keypad code: 3612. It's dark inside, bring a flashlight.",
+      "ru": "db7c07f1"
+    },
+    "car-pixel-elegy": {
+      "title": "Annis Pixel Elegy (Skyline) in a container at a Capri construction yard",
+      "hint": "South Capri, a construction yard by the beach near the long pier, a yellow container with a pelican logo. You need the Cut-Off Tool (after the Meet the Heders mission). Use the bulldozer to push the toilets and pallet off the doors, hold R2/RT on the padlock. Then check for a tracker in Focus and remove it at Pay 'n' Spray.",
+      "ru": "4563ead1"
     }
   },
   "waink": {

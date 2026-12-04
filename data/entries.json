@@ -3,7 +3,7 @@
     "title": "ЛЕОНИДА",
     "subtitle": "ЛИСТОК ПАСХАЛОК",
     "issue": 1,
-    "date": "2026-12-03",
+    "date": "2026-12-04",
     "game": "Grand Theft Auto VI",
     "intro": "Здесь собраны пасхалки GTA 6: где каждая находится и что там нужно сделать. Что именно вы там увидите, не пишем, чтобы не спойлерить. Районы названы по-русски. Улицы, магазины и вывески оставлены по-английски."
   },
@@ -5368,11 +5368,15 @@
       "section": "city",
       "title": "Капри: северная коса пляжа у Capri Sound",
       "hint": "Юг округа Келли, пляж севернее Капри, самый северный кончик косы у залива Capri Sound, юго-западнее Gellhorn Raceway. Подходи пешком через дюны и спускайся по песку к воде. Кнопки не нужны.",
-      "confidence": "single",
+      "confidence": "confirmed",
       "sources": [
         {
           "name": "GTABoom",
           "url": "https://www.gtaboom.com/gta-6-exploding-whale-location-and-loot-714e"
+        },
+        {
+          "name": "GTASide",
+          "url": "https://gtaside.com/tips/gta6/easter-eggs/"
         }
       ],
       "added": "2026-12-02",
@@ -5444,6 +5448,140 @@
       ],
       "added": "2026-12-02",
       "added_by": "claude-daily"
+    },
+    {
+      "id": "old-goliath",
+      "section": "north",
+      "title": "Амброзия: большое дерево Old Goliath",
+      "hint": "Северо-западный край Амброзии, большое дерево рядом с оружейным и заправкой. Приведи туда обоих героев, купи в оружейном любой нож, подойди к стволу, выбери свободное место и жми △/Y.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "PlayStation LifeStyle",
+          "url": "https://www.playstationlifestyle.net/2026/12/03/gta-6-old-goliath-relationship-boost-easter-egg"
+        },
+        {
+          "name": "TheGamer",
+          "url": "https://www.thegamer.com/grand-theft-auto-6-gta-all-easter-eggs-secrets-location-guide/"
+        }
+      ],
+      "added": "2026-12-04",
+      "added_by": "leonida-eggs-daily"
+    },
+    {
+      "id": "hamlet-trailer",
+      "section": "north",
+      "title": "Хэмлет: зелёный трейлер на Grisette Ave",
+      "hint": "Запад Хэмлета, Grisette Ave в сторону Boone Speedway, чуть северо-западнее заправки: огороженный двор с зелёным трейлером. Иди за Джейсона и сначала сохранись. Постучи в дверь, отойди, постучи ещё раз. Не стреляй.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "GTA6 Bugs",
+          "url": "https://gta6bugs.com/easter-eggs/backyard-wrestling-ring-gentrifier-luchador-mask"
+        },
+        {
+          "name": "Pro-Gamer",
+          "url": "https://pro-gamer.gg/gta-6-backyard-wrestling-guide-hamlet-location-beat-gentrifier-luchador-mask/"
+        }
+      ],
+      "added": "2026-12-04",
+      "added_by": "leonida-eggs-daily"
+    },
+    {
+      "id": "manifest-tower",
+      "section": "north",
+      "title": "Каньон Манифест: огороженная вышка связи",
+      "hint": "Каньон Манифест, высокая красно-белая вышка связи на возвышенности. Зайди за ограду и дождись звонка. Вернись через 2-3 игровых дня (можно проспать дома): будка открыта, код на мониторе 6156. Он от гаража на берегу северо-восточнее Грейсона, в сторону Moreau.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "Game Rant",
+          "url": "https://gamerant.com/gta-6-nancy-garage-lock-up-location-manifest-canyon-cell-tower-code/"
+        },
+        {
+          "name": "Showgamer",
+          "url": "https://showgamer.com/en/guides/8358-gde-nayti-garazh-nensi-v-gta-6-kod-i-sekret-radiovyshki-v-kanone"
+        }
+      ],
+      "added": "2026-12-04",
+      "added_by": "leonida-eggs-daily"
+    },
+    {
+      "id": "selkie-hole",
+      "section": "north",
+      "title": "Эмералд-Спрингс: затопленная пещера Selkie Hole",
+      "hint": "Юг округа Келли, западный край Эмералд-Спрингс: голубая заводь с деревянной хижиной дайверов. Акваланг и фонарь бери в хижине. Ныряй и плыви на север вдоль жёлтого троса, дальше предупреждающего знака, смотри на дно.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "GTASide",
+          "url": "https://gtaside.com/tips/gta6/easter-eggs/"
+        },
+        {
+          "name": "Dexerto",
+          "url": "https://www.dexerto.com/wikis/gta-6/weapons/melee-weapons/explorers-knife/"
+        }
+      ],
+      "added": "2026-12-04",
+      "added_by": "leonida-eggs-daily"
+    },
+    {
+      "id": "washington-beach-parking",
+      "section": "city",
+      "title": "Вашингтон-Бич: верхний этаж парковки ночью",
+      "hint": "Вайс-Сити, Northside Ave, многоэтажная парковка у Aichi Condominiums. Примерно с 21:00 до 03:00. Поднимись на верхний этаж, подойди к человеку у синего кабриолета и дай ему поговорить. Потом обойди крыши высоток по соседству. Пусто - приди в другую ночь.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "GTASide",
+          "url": "https://gtaside.com/tips/gta6/easter-eggs/"
+        },
+        {
+          "name": "Leonida Hub",
+          "url": "https://leonidahub.org/en/news/the-ufo-and-the-3-snipers-of-washington-beach-in-gta-6-where-it-starts-and-where-the-rifles-are"
+        }
+      ],
+      "added": "2026-12-04",
+      "added_by": "leonida-eggs-daily"
+    },
+    {
+      "id": "frampton-keypad",
+      "section": "water",
+      "title": "Острова Frampton: дверь с кейпадом",
+      "hint": "Острова Frampton у северо-восточного угла округа Ламмокс, самый верх карты. Добирайся по воде, найди вход в бункер. Код на кейпаде: 3612. Внутри темно, возьми фонарик.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "GTASide",
+          "url": "https://gtaside.com/tips/gta6/easter-eggs/"
+        },
+        {
+          "name": "GTA6 House",
+          "url": "https://gta6.house/guides/gta-6-frampton-island-bunker-code"
+        }
+      ],
+      "added": "2026-12-04",
+      "added_by": "leonida-eggs-daily"
+    },
+    {
+      "id": "car-pixel-elegy",
+      "section": "cars",
+      "title": "Annis Pixel Elegy (Skyline) в контейнере на стройке в Капри",
+      "hint": "Юг Капри, стройка у пляжа рядом с длинным пирсом, жёлтый контейнер с пеликаном. Нужен Cut-Off Tool (после миссии Meet the Heders). Бульдозером отодвинь биотуалеты и поддон от дверей, на замке зажми R2/RT. Потом проверь трекер в Focus и сними его в Pay 'n' Spray.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "GTASide",
+          "url": "https://gtaside.com/tips/gta6/easter-eggs/"
+        },
+        {
+          "name": "GTABoom",
+          "url": "https://www.gtaboom.com/how-to-get-the-free-skyline-in-gta-6-the-annis-pixel-elegy-57b2"
+        }
+      ],
+      "added": "2026-12-04",
+      "added_by": "leonida-eggs-daily",
+      "chapter": 3
     }
   ]
 }
