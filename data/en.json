@@ -1454,6 +1454,12 @@
       "title": "Annis Pixel Elegy (Skyline) in a container at a Capri construction yard",
       "hint": "South Capri, a construction yard by the beach near the long pier, a yellow container with a pelican logo. You need the Cut-Off Tool (after the Meet the Heders mission). Use the bulldozer to push the toilets and pallet off the doors, hold R2/RT on the padlock. Then check for a tracker in Focus and remove it at Pay 'n' Spray.",
       "ru": "4563ead1"
+    },
+    "ctl-stash-bag-dupe": {
+      "title": "Raise the value of a stash bag (glitch)",
+      "hint": "Save to a separate slot. Take a full stash bag, crouch and stay still. Loadout menu: Items, Stash Bags, drop it. Without touching the left stick, turn the camera to the bag and pick it up. Repeat 8-12 times while the value keeps rising. Sell at Brian's Lockup (Key Lento, code 7700) or at Donnie's trailer.",
+      "note": "works on patch 1.003.000",
+      "ru": "4dc10d25"
     }
   },
   "waink": {

@@ -1667,6 +1667,28 @@
       "note": "Владелец листка проверил в игре 2026-12-04."
     },
     {
+      "id": "ctl-stash-bag-dupe",
+      "section": "controls",
+      "title": "Поднять цену сумки с добычей (глитч)",
+      "hint": "Сохранись в отдельный слот. Возьми полную сумку добычи, присядь и не двигайся. Меню снаряжения: Items, Stash Bags, выброси. Не трогая левый стик, наведи камеру на сумку и подбери. Повторяй 8-12 раз, пока сумма растёт. Продай в Brian's Lockup (Ки-Ленто, код 7700) или у трейлера Донни.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "GTABoom",
+          "url": "https://www.gtaboom.com/the-gta-6-stash-money-glitch-still-works-after-update-5969"
+        },
+        {
+          "name": "Stealthy Gaming",
+          "url": "https://stealthygaming.com/gta-6-money-glitch/"
+        }
+      ],
+      "added": "2026-12-04",
+      "added_by": "claude",
+      "chapter": 2,
+      "chapter_note": "работает на патче 1.003.000",
+      "note": "Сумма может упасть до нуля, поэтому сохранение. Rockstar может закрыть глитч следующим патчем: проверить и убрать запись."
+    },
+    {
       "id": "cheat-how",
       "section": "cheats",
       "title": "Как вводить коды",
