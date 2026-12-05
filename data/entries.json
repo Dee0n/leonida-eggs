@@ -3,7 +3,7 @@
     "title": "ЛЕОНИДА",
     "subtitle": "ЛИСТОК ПАСХАЛОК",
     "issue": 1,
-    "date": "2026-12-04",
+    "date": "2026-12-05",
     "game": "Grand Theft Auto VI",
     "intro": "Здесь собраны пасхалки GTA 6: где каждая находится и что там нужно сделать. Что именно вы там увидите, не пишем, чтобы не спойлерить. Районы названы по-русски. Улицы, магазины и вывески оставлены по-английски."
   },
@@ -517,6 +517,44 @@
       ],
       "added": "2026-12-01",
       "added_by": "leonida-eggs-daily"
+    },
+    {
+      "id": "pelican-notepad",
+      "section": "keys",
+      "title": "Пеликан-Вэлли: берег болот без метки",
+      "hint": "Пеликан-Вэлли, болота Грассриверс, северо-западнее Ки-Ленто. Найди на берегу разбитый самолёт и прочитай блокнот в кабине. Дальше в бухту Bobcat Key на западном краю болот и оттуда на лодке строго на запад.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "Shacknews",
+          "url": "https://www.shacknews.com/article/151472/find-bobcat-key-map-stash-gta-6"
+        }
+      ],
+      "added": "2026-12-05",
+      "added_by": "leonida-eggs-daily",
+      "chapter": 1,
+      "chapter_note": "самолёт видно в миссии Swamped"
+    },
+    {
+      "id": "mandy-yard",
+      "section": "keys",
+      "title": "Ки-Ленто, Peach Palm Drive: двор Мэнди",
+      "hint": "Север Ки-Ленто, у Gambit Bay: голубой деревянный дом с белыми перилами рядом с жёлтым домом с флагом США. Сначала миссия Pipework. Потом вернись, обойди задний двор, загляни в багажник машины и осмотри стол в домашнем кабинете.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "KeenGamer",
+          "url": "https://www.keengamer.com/articles/guides/gta-6-mandys-house-location-and-hidden-secrets/"
+        },
+        {
+          "name": "Insider Gaming",
+          "url": "https://insider-gaming.com/mandys-sink-gta-6/"
+        }
+      ],
+      "added": "2026-12-05",
+      "added_by": "leonida-eggs-daily",
+      "chapter": 1,
+      "chapter_note": "после миссии Pipework"
     },
     {
       "id": "dexter",
@@ -2920,7 +2958,7 @@
       "id": "sunlite-motel",
       "section": "city",
       "title": "Оушен-Бич: номер в Sunlite Motel",
-      "hint": "Оушен-Бич, мотель Sunlite. С 12:00 до 13:00. Дёрни дверь первого номера на втором этаже. Пройди по балкону, спустись по лестнице и вернись к той же двери.",
+      "hint": "Оушен-Бич, мотель Sunlite напротив зала Sandy Muscles. Один, с 12:00 до 13:00 (в части гайдов окно до 15:00). Поднимись по лестнице у кафе, дёрни первую дверь справа. Пройди по балкону, спустись по дальней лестнице, выйди к дороге и вернись по первой лестнице к той же двери.",
       "confidence": "confirmed",
       "sources": [
         {
@@ -2934,6 +2972,14 @@
         {
           "name": "VICE",
           "url": "https://www.vice.com/en/article/gta-6-scarface-easter-egg-little-friend-smg/"
+        },
+        {
+          "name": "Beebom",
+          "url": "https://beebom.com/gta-6-scarface-easter-egg-little-friend-smg-location/"
+        },
+        {
+          "name": "GTA BOOM",
+          "url": "https://www.gtaboom.com/gta-6-scarface-easter-egg-little-friend-w10-be00"
         }
       ],
       "added": "2026-11-26",
@@ -4777,7 +4823,7 @@
       "id": "killtelligence-road",
       "section": "north",
       "title": "Округ Ламмокс: ночная дорога за Killtelligence Provisions",
-      "hint": "Округ Ламмокс, дорога сразу к северу от магазина Killtelligence Provisions. Один, без напарника (команда Split Up), на машине, с 1 до 4 ночи. Езжай медленно. Машина заглохнет - выйди и нажми Call Out. Бывает и на других дорогах севернее Грейсона.",
+      "hint": "Округ Ламмокс, дорога сразу к северу от магазина Killtelligence Provisions. Один, без напарника (команда Split Up), на машине, с 1 до 4 ночи. Езжай медленно. Машина заглохнет - выйди и нажми Call Out. Бывает и на других дорогах севернее Грейсона. Ещё: Sassafras Road на востоке округа, с 2:30 до 3:00.",
       "confidence": "confirmed",
       "sources": [
         {
@@ -4787,6 +4833,10 @@
         {
           "name": "Hold To Reset",
           "url": "https://holdtoreset.com/where-to-find-the-la-llorona-ghost-in-gta-6/"
+        },
+        {
+          "name": "GTA BOOM",
+          "url": "https://www.gtaboom.com/how-to-trigger-the-gta-6-ghost-lady-in-lummox-county-9d7f"
         }
       ],
       "added": "2026-12-01",
@@ -5604,6 +5654,56 @@
       "added": "2026-12-04",
       "added_by": "leonida-eggs-daily",
       "chapter": 3
+    },
+    {
+      "id": "car-splattered-vitello",
+      "section": "cars",
+      "title": "Заляпанный краской Pegassi Splattered Vitello в Капри",
+      "hint": "Капри, жилой квартал на северо-западном побережье: машина на подъезде к дому, тоже забрызганному краской. Нужен Key Cloner (глава 3). Сигнализация и продвинутый трекер. Регистрация $43 750.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "Insider Gaming",
+          "url": "https://insider-gaming.com/pegassi-splattered-vitello-gta-6/"
+        },
+        {
+          "name": "GAMES.GG",
+          "url": "https://games.gg/grand-theft-auto-vi/guides/where-to-find-pegassi-splattered-vitello-in-gta-6/"
+        },
+        {
+          "name": "gameta.gg",
+          "url": "https://gameta.gg/gta6/vehicles/splattered-vitello/"
+        }
+      ],
+      "added": "2026-12-05",
+      "added_by": "leonida-eggs-daily",
+      "chapter": 3,
+      "chapter_note": "Key Cloner"
+    },
+    {
+      "id": "car-enforcer-coquette",
+      "section": "cars",
+      "title": "Invetero Enforcer Coquette на постаменте у полиции Капри",
+      "hint": "Капри, главный участок полиции: машина стоит на постаменте у входа. Нужен Key Cloner. Есть сигнализация и продвинутый трекер: сними его до регистрации у Moses.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "Dexerto",
+          "url": "https://www.dexerto.com/wikis/gta-6/vehicles/standout/law-order/enforcer-coquette/"
+        },
+        {
+          "name": "gameta.gg",
+          "url": "https://gameta.gg/gta6/vehicles/enforcer-coquette/"
+        },
+        {
+          "name": "Timesaver",
+          "url": "https://timesaver.gg/tools/gta-6/cars/free/enforcer-coquette"
+        }
+      ],
+      "added": "2026-12-05",
+      "added_by": "leonida-eggs-daily",
+      "chapter": 3,
+      "chapter_note": "Key Cloner"
     }
   ]
 }

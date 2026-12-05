@@ -313,8 +313,8 @@
     },
     "sunlite-motel": {
       "title": "Ocean Beach: room at the Sunlite Motel",
-      "hint": "Ocean Beach, Sunlite motel. 12:00 to 13:00. Try the door of the first room on the second floor. Walk along the balcony, go down the stairs and come back to the same door.",
-      "ru": "6111095e"
+      "hint": "Ocean Beach, Sunlite motel across from the Sandy Muscles gym. Alone, 12:00 to 13:00 (some guides give until 15:00). Climb the stairs by the cafe and try the first door on the right. Walk along the balcony, take the far stairs down, step out to the road and go back up the first stairs to the same door.",
+      "ru": "166482b6"
     },
     "capri-halloween": {
       "title": "Capri: Halloween house on Fortuna Street",
@@ -1329,8 +1329,8 @@
     },
     "killtelligence-road": {
       "title": "Lummox County: the night road past Killtelligence Provisions",
-      "hint": "Lummox County, the road directly north of Killtelligence Provisions. Alone, no partner (use Split Up), by car, 1 to 4 AM. Drive slowly. When the car stalls, get out and use Call Out. It can also happen on other roads north of Grayson.",
-      "ru": "1d83a2d1"
+      "hint": "Lummox County, the road directly north of Killtelligence Provisions. Alone, no partner (use Split Up), by car, 1 to 4 AM. Drive slowly. When the car stalls, get out and use Call Out. It can also happen on other roads north of Grayson. Also: Sassafras Road in the east of the county, 2:30 to 3 AM.",
+      "ru": "b77623e7"
     },
     "car-cuban-hermes": {
       "title": "Cuban Hermes from Vice City on Draper Island",
@@ -1460,6 +1460,30 @@
       "hint": "Save to a separate slot. Take a full stash bag, crouch and stay still. Loadout menu: Items, Stash Bags, drop it. Without touching the left stick, turn the camera to the bag and pick it up. Repeat 8-12 times while the value keeps rising. Sell at Brian's Lockup (Key Lento, code 7700) or at Donnie's trailer.",
       "note": "works on patch 1.003.000",
       "ru": "4dc10d25"
+    },
+    "pelican-notepad": {
+      "title": "Pelican Valley: unmarked swamp bank",
+      "hint": "Pelican Valley, Grassrivers swamps, northwest of Key Lento. Find the crashed plane on the bank and read the notepad in the cockpit. Then go to the Bobcat Key inlet on the far west of the swamps and take a boat straight west.",
+      "chapter_note": "the plane is visible during the mission Swamped",
+      "ru": "7bccd286"
+    },
+    "mandy-yard": {
+      "title": "Key Lento, Peach Palm Drive: Mandy's yard",
+      "hint": "North Key Lento, near Gambit Bay: a light blue wooden house with a white porch railing, next to a yellow house with a US flag. Do the mission Pipework first. Then come back, walk round the backyard, check the car trunk and the desk in the home office.",
+      "chapter_note": "after the mission Pipework",
+      "ru": "757e8460"
+    },
+    "car-splattered-vitello": {
+      "title": "Paint-splashed Pegassi Splattered Vitello in Capri",
+      "hint": "Capri, the residential area on the northwest coast: the car is in the driveway of a house that is also splashed with paint. You need the Key Cloner (chapter 3). Alarm and advanced tracker. Registration costs $43,750.",
+      "chapter_note": "Key Cloner",
+      "ru": "ff28d467"
+    },
+    "car-enforcer-coquette": {
+      "title": "Invetero Enforcer Coquette on a pedestal at Capri police",
+      "hint": "Capri, the police headquarters: the car stands on a pedestal by the entrance. You need the Key Cloner. It has an alarm and an advanced tracker: remove it before registering at Moses.",
+      "chapter_note": "Key Cloner",
+      "ru": "8c289f0f"
     }
   },
   "waink": {
