@@ -361,9 +361,9 @@
     },
     "car-how": {
       "title": "How to keep a car",
-      "hint": "Drive the car to Moses's shop in Port Gellhorn and register it. The shop opens at the start of chapter 2. Moses won't take cars with an advanced tracker, those can be removed from chapter 3. Some cars open only with a Key Cloner.",
+      "hint": "Drive the car to Moses's shop in Port Gellhorn and register it, the shop opens at the start of chapter 2. Pay 'n' Spray removes a standard tracker from chapter 3. An advanced one too, but only after you deliver the Declasse Mamba GT to Randy and he calls back. Until then drive fast: an advanced tracker gives you away only when you stop or drive slowly. Some cars open only with a Key Cloner.",
       "note": "Moses's shop",
-      "ru": "1b1bbad2"
+      "ru": "73fa8098"
     },
     "car-swap": {
       "title": "Swap cars: Jason and Lucia",
@@ -1484,6 +1484,16 @@
       "hint": "Capri, the police headquarters: the car stands on a pedestal by the entrance. You need the Key Cloner. It has an alarm and an advanced tracker: remove it before registering at Moses.",
       "chapter_note": "Key Cloner",
       "ru": "8c289f0f"
+    },
+    "ctl-range-gold": {
+      "title": "Shooting ranges: how to get gold",
+      "hint": "Rent a gun for $10, you don't need your own. Griffin (timed): shoot fast, don't aim for the bullseye. Rodgers Ranch (scored): two in the body and a third to the head or pelvis on every bandit, that builds the multiplier. A miss is worse than a skip. Market Range: ignore the red bullseyes, hit everything. Don't shoot civilians or cops. Reload between waves.",
+      "ru": "296213a5"
+    },
+    "phone-yasmani-jobs": {
+      "title": "Yasmani's jobs: where to find the one you took",
+      "hint": "Yasmani calls Jason and Lucia together. A job you took shows as a map pin with the store name and the item he wants. No pin - switch to the other character or check the call log and Yasmani's messages. Order: jewelry stores, ATMs, payday loans, security van tips.",
+      "ru": "3323bc85"
     }
   },
   "waink": {

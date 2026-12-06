@@ -1727,6 +1727,29 @@
       "note": "Сумма может упасть до нуля, поэтому сохранение. Rockstar может закрыть глитч следующим патчем: проверить и убрать запись."
     },
     {
+      "id": "ctl-range-gold",
+      "section": "controls",
+      "title": "Тиры: как взять золото",
+      "hint": "Арендуй ствол за $10, своего не надо. Griffin (на время): стреляй быстро, в яблочко не целься. Rodgers Ranch (на очки): каждому бандиту два в корпус и третий в голову или таз, так растёт множитель. Промах хуже пропуска. Market Range: красные яблочки не трогай, сбивай всё подряд. По мирным и копам не стреляй. Перезаряжайся между волнами.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "PowerPyx",
+          "url": "https://www.powerpyx.com/gta-6-all-shooting-range-gold-medal-challenges/"
+        },
+        {
+          "name": "Game Rant",
+          "url": "https://gamerant.com/gta-6-all-shooting-ranges-challenges-gold-medals/"
+        },
+        {
+          "name": "Insider Gaming",
+          "url": "https://insider-gaming.com/gold-medals-gta-6-shooting-challenges/"
+        }
+      ],
+      "added": "2026-12-06",
+      "added_by": "claude"
+    },
+    {
       "id": "cheat-how",
       "section": "cheats",
       "title": "Как вводить коды",
@@ -2921,6 +2944,22 @@
       "chapter": 3
     },
     {
+      "id": "phone-yasmani-jobs",
+      "section": "phone",
+      "title": "Задания Ясмани: где искать взятое",
+      "hint": "Ясмани звонит сразу Джейсону и Люсии. Взятое задание висит меткой на карте с названием магазина и нужной вещью. Нет метки - переключись на второго героя или открой журнал звонков и сообщения от Ясмани. Порядок: ювелирные, банкоматы, микрозаймы, наводки на инкассаторов.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "outputlag",
+          "url": "https://outputlag.com/guides/gta-6-yasmani-jobs/"
+        }
+      ],
+      "note": "Ещё tech4gamers: https://gta.tech4gamers.com/gta-6/characters/yasmani/ . Про переключение героя - вывод из групповых звонков, в игре не проверено.",
+      "added": "2026-12-06",
+      "added_by": "claude"
+    },
+    {
       "id": "tallaloko-drain",
       "section": "north",
       "title": "Миллпорт: водосток у плотины Таллалоко",
@@ -3133,18 +3172,27 @@
       "id": "car-how",
       "section": "cars",
       "title": "Как оставить машину себе",
-      "hint": "Отгони машину в мастерскую Moses в Порт-Геллхорне и зарегистрируй. Мастерская открывается в начале главы 2. Машины с продвинутым трекером Moses не возьмёт, трекеры снимают с главы 3. Часть машин открывается только Key Cloner.",
-      "confidence": "single",
+      "hint": "Отгони машину в мастерскую Moses в Порт-Геллхорне и зарегистрируй, она открывается в начале главы 2. Обычный трекер снимает Pay 'n' Spray с главы 3. Продвинутый тоже Pay 'n' Spray, но только после того, как сдашь Рэнди Declasse Mamba GT и он перезвонит. До этого гони быстро: продвинутый трекер выдаёт, только когда стоишь или едешь медленно. Часть машин открывается только Key Cloner.",
+      "confidence": "confirmed",
       "sources": [
         {
           "name": "DETONATED",
           "url": "https://detonated.com/gta-6-best-car-locations/"
+        },
+        {
+          "name": "Shacknews",
+          "url": "https://www.shacknews.com/article/151426/stealing-cars-explained-gta6"
+        },
+        {
+          "name": "Rare Thief",
+          "url": "https://rarethief.com/gta-vi-how-to-remove-advanced-trackers-steal-the-declasse-mamba-gt/"
         }
       ],
       "added": "2026-11-27",
       "added_by": "lead",
       "chapter": 2,
-      "chapter_note": "мастерская Moses"
+      "chapter_note": "мастерская Moses",
+      "note": "С какой главы снимают продвинутый трекер, гайды расходятся: 3 или 4."
     },
     {
       "id": "car-swap",
