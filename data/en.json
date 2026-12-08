@@ -1494,6 +1494,41 @@
       "title": "Yasmani's jobs: where to find the one you took",
       "hint": "Yasmani calls Jason and Lucia together. A job you took shows as a map pin with the store name and the item he wants. No pin - switch to the other character or check the call log and Yasmani's messages. Order: jewelry stores, ATMs, payday loans, security van tips.",
       "ru": "3323bc85"
+    },
+    "liberty-postcard": {
+      "title": "Starlet Motel reception: Liberty City postcard from GTA IV",
+      "hint": "Kelly County, the Starlet Motel east of Port Gellhorn. From chapter 2. Go into reception and look at the key rack behind the desk: the seventh slot, numbered 107.",
+      "ru": "afbefb00"
+    },
+    "lockup-spider-sign": {
+      "title": "Key Lento, Brian's Lockup: a sign about the RDR 2 spider mystery",
+      "hint": "Key Lento, Brian's Lockup. The back room where Jason drops off a car. Read the sign on the wall and what is written under it.",
+      "ru": "aa9c35aa"
+    },
+    "dawson-dam": {
+      "title": "Mount Kalaga: the control building at Dawson Dam",
+      "hint": "Lummox County, Kalaga Reservoir, the small building on the slope by the water. Come without your partner. The door is locked: climb onto the roof and drop through the open hatch. Set the panel to LOW and pull the lever. Sleep for 6-7 in-game days and come back to the south-west bank, south of the dam.",
+      "ru": "c54660b2"
+    },
+    "burg-labs": {
+      "title": "The sea around the Keys: five yellow platforms",
+      "hint": "Bring a boat and scuba gear. Platforms: west and north of Mile Zero Air Station, west of Wild Hog Point, by Little Hardin Island, east of Key Lento. Dive under the platform and enter through the hatch from below. At the Key Lento one read the WhatUp chats on the computer, then head to the one west of Mile Zero. Safe code there: 80085.",
+      "ru": "77be648c"
+    },
+    "car-hot-hustler": {
+      "title": "Vapid Red Hot Hustler at La Costa Hotel in west Capri",
+      "hint": "West coast of Capri, Vela Rota Drive, the La Costa Hotel parking lot: the far end of the south lot by the tall hedge. The car is locked and alarmed: break in or smash the window. No tracker. Register it to keep it in your collection.",
+      "ru": "f2022b31"
+    },
+    "car-shamal": {
+      "title": "Cellerica Shamal jet at Chateau Cellerica north of Belville",
+      "hint": "Lucia only, from chapter 3: finish Andy's whole questline and answer every text he sends afterwards. Then drive to the Chateau Cellerica estate north of Belville, coming in from the north. On the runway look for lit stairs at the front door. No jet: call Andy, go through every conversation and restart the game.",
+      "ru": "dc3512a2"
+    },
+    "car-waxman-manana": {
+      "title": "Red Albany Manana convertible in south-east Waxman Island",
+      "hint": "First do the Sunlite Motel room (the Ocean Beach entry, 12:00 to 13:00). Then: the south-east corner of Waxman Island, the boat yard by the water next to The Savannah Restaurant & Bar, among the boat trailers. No tracker. Register it at the Pay 'n' Spray on Waxman or with Moses.",
+      "ru": "ae823475"
     }
   },
   "waink": {

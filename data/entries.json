@@ -3,7 +3,7 @@
     "title": "ЛЕОНИДА",
     "subtitle": "ЛИСТОК ПАСХАЛОК",
     "issue": 1,
-    "date": "2026-12-05",
+    "date": "2026-12-08",
     "game": "Grand Theft Auto VI",
     "intro": "Здесь собраны пасхалки GTA 6: где каждая находится и что там нужно сделать. Что именно вы там увидите, не пишем, чтобы не спойлерить. Районы названы по-русски. Улицы, магазины и вывески оставлены по-английски."
   },
@@ -5752,6 +5752,115 @@
       "added_by": "leonida-eggs-daily",
       "chapter": 3,
       "chapter_note": "Key Cloner"
+    },
+    {
+      "id": "liberty-postcard",
+      "section": "north",
+      "title": "Мотель Starlet, ресепшен: открытка Liberty City из GTA IV",
+      "hint": "Округ Келли, мотель Starlet восточнее Порт-Геллхорна. С главы 2. Зайди на ресепшен и посмотри на стеллаж с ключами за стойкой: седьмая ячейка, с номером 107.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "PlayStation LifeStyle",
+          "url": "https://www.playstationlifestyle.net/2026/12/07/gta-6-chapter-2-easter-egg-gta-7-setting"
+        }
+      ],
+      "added": "2026-12-08",
+      "added_by": "claude-daily",
+      "chapter": 2,
+      "kind": "poi"
+    },
+    {
+      "id": "lockup-spider-sign",
+      "section": "keys",
+      "title": "Ки-Ленто, Brian's Lockup: табличка про тайну пауков из RDR 2",
+      "hint": "Ки-Ленто, Brian's Lockup. Задняя комната, куда Джейсон загоняет машину. Прочитай табличку на стене и приписку под ней.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "Dexerto",
+          "url": "https://www.dexerto.com/gta/red-dead-redemption-2s-biggest-mystery-continues-in-gta-6-as-new-clues-discovered-3434473/"
+        }
+      ],
+      "added": "2026-12-08",
+      "added_by": "claude-daily",
+      "kind": "poi"
+    },
+    {
+      "id": "dawson-dam",
+      "section": "north",
+      "title": "Гора Калага: диспетчерская у плотины Dawson Dam",
+      "hint": "Округ Ламмокс, водохранилище Калага, домик на склоне у воды. Приходи без напарника. Дверь заперта: залезь на крышу и спрыгни в открытый люк. Поставь панель на LOW и дёрни рычаг. Проспи 6-7 игровых дней и вернись на юго-западный берег южнее плотины.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "Hold To Reset",
+          "url": "https://holdtoreset.com/how-to-drain-the-kalaga-reservoir-in-gta-6/"
+        }
+      ],
+      "added": "2026-12-08",
+      "added_by": "claude-daily"
+    },
+    {
+      "id": "burg-labs",
+      "section": "water",
+      "title": "Море вокруг Кис: пять жёлтых платформ",
+      "hint": "Нужны лодка и акваланг. Платформы: западнее и севернее Mile Zero Air Station, западнее Wild Hog Point, у острова Литл-Хардин, восточнее Ки-Ленто. Ныряй под платформу, вход через люк снизу. На платформе у Ки-Ленто прочитай переписку WhatUp на компьютере, потом плыви на западную от Mile Zero. Код сейфа там: 80085.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "The Click",
+          "url": "https://www.theclick.gg/gta-6-underwater-research-lab/"
+        }
+      ],
+      "added": "2026-12-08",
+      "added_by": "claude-daily"
+    },
+    {
+      "id": "car-hot-hustler",
+      "section": "cars",
+      "title": "Vapid Red Hot Hustler у La Costa Hotel на западе Капри",
+      "hint": "Западный берег Капри, Vela Rota Drive, парковка La Costa Hotel: дальний конец южной стоянки, у высокой живой изгороди. Машина заперта и с сигнализацией: вскрой или разбей стекло. Трекера нет. Зарегистрируй, чтобы осталась в коллекции.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "ShowGamer",
+          "url": "https://showgamer.com/en/guides/8723-gta-6-tayna-doma-na-kapri-i-gde-nayti-vapid-red-hot-hustler"
+        }
+      ],
+      "added": "2026-12-08",
+      "added_by": "claude-daily"
+    },
+    {
+      "id": "car-shamal",
+      "section": "cars",
+      "title": "Самолёт Cellerica Shamal на Chateau Cellerica севернее Белвилла",
+      "hint": "Только за Люсию, с главы 3: пройди всю цепочку Andy и ответь на все его сообщения после неё. Потом езжай в поместье Chateau Cellerica севернее Белвилла, заезд с севера. На полосе ищи трап с подсветкой у передней двери. Нет самолёта: позвони Andy, пройди все разговоры и перезапусти игру.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "GTA Scoop",
+          "url": "https://gtascoop.com/guides/gta-6-free-private-jet/"
+        }
+      ],
+      "added": "2026-12-08",
+      "added_by": "claude-daily",
+      "chapter": 3
+    },
+    {
+      "id": "car-waxman-manana",
+      "section": "cars",
+      "title": "Красный кабриолет Albany Manana на юго-востоке острова Ваксман",
+      "hint": "Сначала сходи в номер мотеля Sunlite (запись про Оушен-Бич, с 12:00 до 13:00). Потом: юго-восточный угол острова Ваксман, лодочный двор у воды рядом с The Savannah Restaurant & Bar, среди прицепов для катеров. Трекера нет. Зарегистрируй в Pay 'n' Spray на Ваксмане или у Moses.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "GTA Scoop",
+          "url": "https://gtascoop.com/guides/gta-6-tony-montana-car-location/"
+        }
+      ],
+      "added": "2026-12-08",
+      "added_by": "claude-daily"
     }
   ]
 }
