@@ -3,7 +3,7 @@
     "title": "ЛЕОНИДА",
     "subtitle": "ЛИСТОК ПАСХАЛОК",
     "issue": 1,
-    "date": "2026-12-08",
+    "date": "2026-12-14",
     "game": "Grand Theft Auto VI",
     "intro": "Здесь собраны пасхалки GTA 6: где каждая находится и что там нужно сделать. Что именно вы там увидите, не пишем, чтобы не спойлерить. Районы названы по-русски. Улицы, магазины и вывески оставлены по-английски."
   },
@@ -5815,6 +5815,30 @@
       ],
       "added": "2026-12-08",
       "added_by": "claude-daily"
+    },
+    {
+      "id": "platypus-ship",
+      "section": "water",
+      "title": "Миллпорт, грузовой порт: корабль Platypus из GTA IV",
+      "hint": "Округ Ламмокс, Миллпорт, грузовые причалы на восточной набережной. Ориентиры: скульптура Mother Rushwood и трамплин Millport Harbor. Найди большой контейнеровоз у причала и подойди к корме.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "VGTimes",
+          "url": "https://vgtimes.com/gaming-news/177428-a-gta-4-and-2028-hint-mysterious-ship-discovered-in-gta-6.html"
+        },
+        {
+          "name": "The Click",
+          "url": "https://www.theclick.gg/gta-6-platypus-iv-location/"
+        },
+        {
+          "name": "PlayStation LifeStyle",
+          "url": "https://www.playstationlifestyle.net/2026/12/10/gta-6-liberty-city-clue-gta-4-comeback"
+        }
+      ],
+      "added": "2026-12-14",
+      "added_by": "leonida-eggs-daily",
+      "kind": "poi"
     },
     {
       "id": "car-hot-hustler",
