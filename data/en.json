@@ -1545,6 +1545,72 @@
       "title": "Belpoint Island: capsized yacht by the south point",
       "hint": "Belpoint is a narrow island west of Capri, across Capri Sound. Southern tip, the hooked point at the mouth of the bay: a white yacht lies on its side in the shallows. Climb in through the opening in the middle of the hull. Safe: 731997.",
       "ru": "9fe36a5a"
+    },
+    "cemetery-wilson": {
+      "title": "Cemetery in South Vice-Dale: Wilson the volleyball from Cast Away and a Max Payne grave",
+      "hint": "South Vice-Dale County, the cemetery in the south of the county. Find Wilson's grave. In the same row is Genesis Payne's headstone reading \"Until We Meet Again\".",
+      "ru": "dc2970d5"
+    },
+    "lummox-footpath": {
+      "title": "Lummox County: footpath in the south-west woods",
+      "hint": "South-west Lummox County. Find the footpath leading deep into the woods and follow it to the end.",
+      "ru": "4dbb4518"
+    },
+    "deep-roots": {
+      "title": "Deep Roots memorial north of Hamlet: a wall for the developers' lost relatives",
+      "hint": "Just north of Hamlet, Deep Roots Memorial Sanctuary. Walk up to the wall of names.",
+      "ru": "8bb144dd"
+    },
+    "sharleen-sale": {
+      "title": "Key Lento: Ms. Sharleen's yard sale",
+      "hint": "Key Lento, the yard sale at Ms. Sharleen's. Next to her armchair. Lock on (L2) to what's by the chair and pick an action.",
+      "ru": "34cfc2a4"
+    },
+    "jason-stairs": {
+      "title": "Key Lento, Jason's house: under the stairs after Chapter 1",
+      "hint": "Once Chapter 1 is over, go back to Jason's house on Key Lento. Look under the stairs that lead to the workout corner.",
+      "ru": "b2252e52",
+      "note": "after Chapter 1"
+    },
+    "skeeters-bar": {
+      "title": "Skeeter's bar in south Hamlet: a South Park reference",
+      "hint": "Southern Hamlet, on the water. Skeeter's bar is marked on the map.",
+      "ru": "a77522f9"
+    },
+    "grayson-psychic": {
+      "title": "Grayson: roadside psychic",
+      "hint": "Grayson, Lummox County. Scarlet Sun's psychic tent by the road. Talk to her and say yes to everything she offers.",
+      "ru": "8067bf60"
+    },
+    "pelican-riverbank": {
+      "title": "Mariana County: Pelican River bank",
+      "hint": "Mariana County, the bank of the Pelican River. Look by the water for someone filming themselves on a phone and walk up.",
+      "ru": "fc833b34"
+    },
+    "circles-house": {
+      "title": "Port Gellhorn: the Circles of Hell house at night",
+      "hint": "Port Gellhorn, the Circles of Hell house. Come at night and talk to the teens by the house. Agree to ride with them to a bonfire in the woods and do what they suggest. Wait until dawn.",
+      "ru": "cb2d4393"
+    },
+    "rad-dads-flyer": {
+      "title": "Key Lento noticeboard: Rad Dads Redemption Tour flyer, an RDR joke",
+      "hint": "Key Lento, the noticeboard. Walk up and look at the Rad Dads Redemption Tour flyer.",
+      "ru": "f1d04b04"
+    },
+    "jesse-jetta": {
+      "title": "Jesse's Jetta from The Fast and the Furious: Vice City street race rentals",
+      "hint": "Vice City, the street race car rental: pick it from the list. It is also parked at the racers' meetup spot.",
+      "ru": "35c7df5c"
+    },
+    "moreau-cabin": {
+      "title": "Moreau: caved-in cabin in the woods",
+      "hint": "Moreau woods, north of Mount Kalaga NP. Outlaw's Cabin with a caved-in roof. Find the rusty pistol inside and inspect it.",
+      "ru": "fe129649"
+    },
+    "kalaga-flag": {
+      "title": "Mount Kalaga: hiker with a flag on the trail",
+      "hint": "The trail up Mount Kalaga. Find the hiker carrying an American flag, take the flag and carry it to the summit. Plant it there.",
+      "ru": "a57081f1"
     }
   },
   "waink": {

@@ -26,13 +26,13 @@ SECTIONS = {
 INTRO = ("GTA 6 easter eggs: where each one is and what to do there. We don't say what you will see, so nothing is spoiled.")
 NEWS_TITLE = "What's new in issue #2 (since Nov 24)"
 NEWS = [
-    "52 entries before, 302 now.",
-    "New Vehicles section, 80 entries: the whole Randy's Wish List, donks, motorcycles, hidden cars and how to keep a car.",
+    "52 entries before, 315 now.",
+    "New Vehicles section, 81 entries: the whole Randy's Wish List, donks, motorcycles, hidden cars and how to keep a car.",
     "New Cheats section, 62 lines: arrow codes and how to unlock each one.",
     "New Controls section, 20 lines: hidden buttons, shooting range gold, the stash bag glitch.",
     "New Ultimate bonuses section, 17 entries: where everything from the edition is.",
     "WAiNK: all 35 spots instead of 12.",
-    "Easter eggs: +28 in the north, +26 in Vice City (Tyrone's labs included), +8 in the Keys, +7 on the water, +2 on the phone.",
+    "Easter eggs: +36 in the north, +27 in Vice City (Tyrone's labs included), +11 in the Keys, +7 on the water, +2 on the phone.",
     "By chapter: what opens up in which chapter.",
     "Found-it checkmarks synced across devices with a sheet code, and polls.",
     "Modern view, English version and the same sheet for GTA 5.",

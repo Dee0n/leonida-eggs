@@ -7,13 +7,13 @@
     "game": "Grand Theft Auto VI",
     "news_title": "Что нового в выпуске №2 (с 24.11)",
     "news": [
-      "Было 52 записи, стало 302.",
-      "Новый раздел «Машины», 80 записей: весь список Рэнди, донки, мотоциклы, спрятанные машины и как оставить машину себе.",
+      "Было 52 записи, стало 315.",
+      "Новый раздел «Машины», 81 запись: весь список Рэнди, донки, мотоциклы, спрятанные машины и как оставить машину себе.",
       "Новый раздел «Читы», 62 строки: коды стрелками и условия, как открыть каждый.",
       "Новый раздел «Управление», 20 строк: неочевидные кнопки, тиры на золото, глитч с сумкой добычи.",
       "Новый раздел «Бонусы Ultimate», 17 записей: где лежит всё из издания.",
       "WAiNK: все 35 точек вместо 12.",
-      "Пасхалки: +28 на севере, +26 в Вайс-Сити (включая лабы Тайрона), +8 на Кис, +7 на воде, +2 в телефоне.",
+      "Пасхалки: +36 на севере, +27 в Вайс-Сити (включая лабы Тайрона), +11 на Кис, +7 на воде, +2 в телефоне.",
       "Раздел «По главам»: что доступно с какой главы.",
       "Отметки найденного, общие для всех устройств по коду листка, и опросы.",
       "Современный вид, английская версия и такой же листок для GTA 5."
@@ -5678,6 +5678,26 @@
       "added_by": "leonida-eggs-daily"
     },
     {
+      "id": "cemetery-wilson",
+      "section": "city",
+      "title": "Кладбище на юге Вайс-Дейла: мяч Уилсон из «Изгоя» и могила из Max Payne",
+      "hint": "Округ Саут-Вайс-Дейл, кладбище на юге округа. Найди могилу Уилсона. В том же ряду надгробие Genesis Payne с надписью «Until We Meet Again».",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "Vice City DB",
+          "url": "https://vicecitydb.org/easter-eggs"
+        },
+        {
+          "name": "Sports.ru",
+          "url": "https://cyber.sports.ru/games/blogs/3664093.html"
+        }
+      ],
+      "added": "2026-12-15",
+      "added_by": "claude",
+      "kind": "poi"
+    },
+    {
       "id": "frampton-keypad",
       "section": "water",
       "title": "Острова Frampton: дверь с кейпадом",
@@ -5800,6 +5820,66 @@
       "kind": "poi"
     },
     {
+      "id": "sharleen-sale",
+      "section": "keys",
+      "title": "Ки-Ленто: гаражная распродажа Ms. Sharleen",
+      "hint": "Ки-Ленто, распродажа во дворе у Ms. Sharleen. Рядом с её креслом. Возьми в фокус (L2) то, что стоит у кресла, и выбери действие.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "Vice City DB",
+          "url": "https://vicecitydb.org/easter-eggs"
+        },
+        {
+          "name": "Sports.ru",
+          "url": "https://cyber.sports.ru/games/blogs/3664093.html"
+        }
+      ],
+      "added": "2026-12-15",
+      "added_by": "claude"
+    },
+    {
+      "id": "jason-stairs",
+      "section": "keys",
+      "title": "Ки-Ленто, дом Джейсона: под лестницей после главы 1",
+      "hint": "Когда закончится глава 1, вернись к дому Джейсона на Ки-Ленто. Загляни под лестницу, которая ведёт к уголку с тренажёрами.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "Vice City DB",
+          "url": "https://vicecitydb.org/easter-eggs"
+        },
+        {
+          "name": "Sports.ru",
+          "url": "https://cyber.sports.ru/games/blogs/3664093.html"
+        }
+      ],
+      "added": "2026-12-15",
+      "added_by": "claude",
+      "chapter": 2,
+      "chapter_note": "после главы 1"
+    },
+    {
+      "id": "rad-dads-flyer",
+      "section": "keys",
+      "title": "Ки-Ленто, доска объявлений: флаер Rad Dads Redemption Tour, шутка про RDR",
+      "hint": "Ки-Ленто, доска объявлений. Подойди и посмотри на флаер Rad Dads Redemption Tour.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "Vice City DB",
+          "url": "https://vicecitydb.org/easter-eggs"
+        },
+        {
+          "name": "Sports.ru",
+          "url": "https://cyber.sports.ru/games/blogs/3664093.html"
+        }
+      ],
+      "added": "2026-12-15",
+      "added_by": "claude",
+      "kind": "poi"
+    },
+    {
       "id": "dawson-dam",
       "section": "north",
       "title": "Гора Калага: диспетчерская у плотины Dawson Dam",
@@ -5829,6 +5909,144 @@
       "added": "2026-12-15",
       "added_by": "leonida-eggs-daily",
       "note": "Похоже на глитч, могут закрыть патчем."
+    },
+    {
+      "id": "lummox-footpath",
+      "section": "north",
+      "title": "Округ Ламмокс: пешая тропа в лесу на юго-западе",
+      "hint": "Юго-запад округа Ламмокс. Найди пешую тропу, уходящую в глубь леса, и иди по ней до конца.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "Vice City DB",
+          "url": "https://vicecitydb.org/easter-eggs"
+        }
+      ],
+      "added": "2026-12-15",
+      "added_by": "claude"
+    },
+    {
+      "id": "deep-roots",
+      "section": "north",
+      "title": "Мемориал Deep Roots севернее Хэмлета: стена памяти родных разработчиков",
+      "hint": "Сразу к северу от Хэмлета, Deep Roots Memorial Sanctuary. Подойди к стене с именами.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "Vice City DB",
+          "url": "https://vicecitydb.org/easter-eggs"
+        }
+      ],
+      "added": "2026-12-15",
+      "added_by": "claude",
+      "kind": "poi"
+    },
+    {
+      "id": "skeeters-bar",
+      "section": "north",
+      "title": "Бар Skeeter's на юге Хэмлета: отсылка к «Южному парку»",
+      "hint": "Юг Хэмлета, у воды. Бар Skeeter's отмечен на карте.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "GameRant",
+          "url": "https://gamerant.com/gta-6-south-park-easter-egg/"
+        },
+        {
+          "name": "Vice City DB",
+          "url": "https://vicecitydb.org/easter-eggs"
+        }
+      ],
+      "added": "2026-12-15",
+      "added_by": "claude",
+      "kind": "poi"
+    },
+    {
+      "id": "grayson-psychic",
+      "section": "north",
+      "title": "Грейсон: гадалка у дороги",
+      "hint": "Грейсон, округ Ламмокс. Палатка гадалки Scarlet Sun у дороги. Поговори с ней и соглашайся на всё, что предложит.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "Vice City DB",
+          "url": "https://vicecitydb.org/easter-eggs"
+        }
+      ],
+      "added": "2026-12-15",
+      "added_by": "claude"
+    },
+    {
+      "id": "pelican-riverbank",
+      "section": "north",
+      "title": "Округ Марианна: берег Pelican River",
+      "hint": "Округ Марианна, берег реки Pelican River. Ищи у воды человека с телефоном, который снимает себя, и подойди ближе.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "Vice City DB",
+          "url": "https://vicecitydb.org/easter-eggs"
+        },
+        {
+          "name": "Sports.ru",
+          "url": "https://cyber.sports.ru/games/blogs/3664093.html"
+        }
+      ],
+      "added": "2026-12-15",
+      "added_by": "claude"
+    },
+    {
+      "id": "circles-house",
+      "section": "north",
+      "title": "Порт-Геллхорн: дом Circles of Hell ночью",
+      "hint": "Порт-Геллхорн, дом Circles of Hell. Приходи ночью и поговори с подростками у дома. Соглашайся ехать с ними к костру в лес и делай, что предложат. Дождись рассвета.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "Vice City DB",
+          "url": "https://vicecitydb.org/easter-eggs"
+        },
+        {
+          "name": "Sports.ru",
+          "url": "https://cyber.sports.ru/games/blogs/3664093.html"
+        }
+      ],
+      "added": "2026-12-15",
+      "added_by": "claude"
+    },
+    {
+      "id": "moreau-cabin",
+      "section": "north",
+      "title": "Moreau: хижина с провалившейся крышей в лесу",
+      "hint": "Леса Moreau, к северу от национального парка Kalaga. Хижина Outlaw's Cabin с провалившейся крышей. Найди внутри ржавый пистолет и осмотри его.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "Vice City DB",
+          "url": "https://vicecitydb.org/easter-eggs"
+        },
+        {
+          "name": "Sports.ru",
+          "url": "https://cyber.sports.ru/games/blogs/3664093.html"
+        }
+      ],
+      "added": "2026-12-15",
+      "added_by": "claude"
+    },
+    {
+      "id": "kalaga-flag",
+      "section": "north",
+      "title": "Гора Калага: турист с флагом на тропе",
+      "hint": "Тропа на гору Калага. Найди туриста с американским флагом, забери флаг и донеси до вершины. Воткни его там.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "Vice City DB",
+          "url": "https://vicecitydb.org/easter-eggs"
+        }
+      ],
+      "added": "2026-12-15",
+      "added_by": "claude"
     },
     {
       "id": "burg-labs",
@@ -5937,6 +6155,25 @@
       ],
       "added": "2026-12-08",
       "added_by": "claude-daily"
+    },
+    {
+      "id": "jesse-jetta",
+      "section": "cars",
+      "title": "Jetta Джесси из «Форсажа»: прокат для уличных гонок в Вайс-Сити",
+      "hint": "Вайс-Сити, прокат машин для уличных гонок: выбери её в списке. Ещё она стоит на точке сбора гонщиков.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "Vice City DB",
+          "url": "https://vicecitydb.org/easter-eggs"
+        },
+        {
+          "name": "Sports.ru",
+          "url": "https://cyber.sports.ru/games/blogs/3664093.html"
+        }
+      ],
+      "added": "2026-12-15",
+      "added_by": "claude"
     }
   ]
 }
