@@ -1534,6 +1534,17 @@
       "title": "Millport, cargo port: the Platypus ship from GTA IV",
       "hint": "Lummox County, Millport, the cargo docks on the eastern waterfront. Landmarks: the Mother Rushwood sculpture and the Millport Harbor stunt jump. Find the big container ship at the dock and go to its stern.",
       "ru": "6951ef59"
+    },
+    "bluegrass-hangar": {
+      "title": "Bluegrass: hangar at the construction site under the railroad bridge",
+      "hint": "South Vice-Dale County, Bluegrass. Construction site under the railroad bridge, a hangar with a big blue sliding door. Stand right at the door and switch between Jason and Lucia several times in a row. May not work in Chapter 4 while the two are apart.",
+      "note": "Looks like a glitch, may be patched.",
+      "ru": "4925a397"
+    },
+    "belpoint-yacht": {
+      "title": "Belpoint Island: capsized yacht by the south point",
+      "hint": "Belpoint is a narrow island west of Capri, across Capri Sound. Southern tip, the hooked point at the mouth of the bay: a white yacht lies on its side in the shallows. Climb in through the opening in the middle of the hull. Safe: 731997.",
+      "ru": "9fe36a5a"
     }
   },
   "waink": {

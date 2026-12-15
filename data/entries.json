@@ -3,7 +3,7 @@
     "title": "ЛЕОНИДА",
     "subtitle": "ЛИСТОК ПАСХАЛОК",
     "issue": 1,
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "game": "Grand Theft Auto VI",
     "intro": "Здесь собраны пасхалки GTA 6: где каждая находится и что там нужно сделать. Что именно вы там увидите, не пишем, чтобы не спойлерить. Районы названы по-русски. Улицы, магазины и вывески оставлены по-английски."
   },
@@ -5802,15 +5802,35 @@
       "added_by": "claude-daily"
     },
     {
+      "id": "bluegrass-hangar",
+      "section": "north",
+      "title": "Bluegrass: ангар на стройке под железнодорожным мостом",
+      "hint": "Округ Саут-Вайс-Дейл, Bluegrass. Стройка под железнодорожным мостом, ангар с большой синей раздвижной дверью. Встань вплотную к двери и несколько раз подряд переключись между Джейсоном и Люсией. В главе 4, пока герои порознь, может не сработать.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "GameRant",
+          "url": "https://gamerant.com/gta-6-hidden-warehouse-weapons-vice-dale-location/"
+        }
+      ],
+      "added": "2026-12-15",
+      "added_by": "leonida-eggs-daily",
+      "note": "Похоже на глитч, могут закрыть патчем."
+    },
+    {
       "id": "burg-labs",
       "section": "water",
       "title": "Море вокруг Кис: пять жёлтых платформ",
       "hint": "Нужны лодка и акваланг. Платформы: западнее и севернее Mile Zero Air Station, западнее Wild Hog Point, у острова Литл-Хардин, восточнее Ки-Ленто. Ныряй под платформу, вход через люк снизу. На платформе у Ки-Ленто прочитай переписку WhatUp на компьютере, потом плыви на западную от Mile Zero. Код сейфа там: 80085.",
-      "confidence": "single",
+      "confidence": "confirmed",
       "sources": [
         {
           "name": "The Click",
           "url": "https://www.theclick.gg/gta-6-underwater-research-lab/"
+        },
+        {
+          "name": "Screen Rant",
+          "url": "https://screenrant.com/gta-6-underwater-secret-area/"
         }
       ],
       "added": "2026-12-08",
@@ -5839,6 +5859,25 @@
       "added": "2026-12-14",
       "added_by": "leonida-eggs-daily",
       "kind": "poi"
+    },
+    {
+      "id": "belpoint-yacht",
+      "section": "water",
+      "title": "Остров Belpoint: перевёрнутая яхта у южного мыса",
+      "hint": "Belpoint - узкий остров к западу от Капри, за Capri Sound. Южная оконечность, загнутый мыс у входа в бухту: белая яхта лежит на боку на мелководье. Залезай через проём посередине корпуса. Сейф: 731997.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "Followchain",
+          "url": "https://www.followchain.org/gta-6-belpoint-shipwreck-safe-code/"
+        },
+        {
+          "name": "LibertyCity, карта GTA 6",
+          "url": "https://libertycity.net/map/gta6/3872-safe-belpoint.html"
+        }
+      ],
+      "added": "2026-12-15",
+      "added_by": "leonida-eggs-daily"
     },
     {
       "id": "car-hot-hustler",
