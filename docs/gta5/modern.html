@@ -16,6 +16,7 @@
 function setTheme(t) { try { localStorage.setItem("theme", t); } catch (e) {} }
 </script>
 <style>
+  details.news { margin: 0; padding: 6px 14px; background: rgba(0,0,0,.25); color: #fff; font: 14px/1.4 var(--ui); } details.news summary { cursor: pointer; font-weight: 700; } details.news ul { margin: 6px 0 2px 18px; padding: 0; }
   /* меню паузы: карта-вода фоном, тёмные панели, выбранная строка инвертируется, подсказки кнопок внизу */
   :root { --water: #1d5674; --water2: #153f57; --panel: rgba(11, 17, 32, .9); --panel2: rgba(22, 30, 52, .92); --line: rgba(255,255,255,.12);
           --text: #f2f4f8; --mute: #9aa6b8; --sel: #ffffff; --seltext: #0d1220; --pink: #ff4f9a; --ok: #46c27a; --warn: #f0b23a;

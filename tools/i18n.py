@@ -24,6 +24,19 @@ SECTIONS = {
     "cheats": "IX. Cheats (after the story only)", "waink": "X. WAiNK: what to scan with your phone",
 }
 INTRO = ("GTA 6 easter eggs: where each one is and what to do there. We don't say what you will see, so nothing is spoiled.")
+NEWS_TITLE = "What's new in issue #2 (since Nov 24)"
+NEWS = [
+    "52 entries before, 302 now.",
+    "New Vehicles section, 80 entries: the whole Randy's Wish List, donks, motorcycles, hidden cars and how to keep a car.",
+    "New Cheats section, 62 lines: arrow codes and how to unlock each one.",
+    "New Controls section, 20 lines: hidden buttons, shooting range gold, the stash bag glitch.",
+    "New Ultimate bonuses section, 17 entries: where everything from the edition is.",
+    "WAiNK: all 35 spots instead of 12.",
+    "Easter eggs: +28 in the north, +26 in Vice City (Tyrone's labs included), +8 in the Keys, +7 on the water, +2 on the phone.",
+    "By chapter: what opens up in which chapter.",
+    "Found-it checkmarks synced across devices with a sheet code, and polls.",
+    "Modern view, English version and the same sheet for GTA 5.",
+]
 SOURCES = {"Проверено в игре": "Checked in game", "Игромания": "Igromania"}
 POLLS = {
     "best-gta": ("Which GTA is the best?", None), "site": ("How do you like our site?", ["Great!", "It's fine", "Could be better", "It sucks"]),
@@ -123,6 +136,8 @@ def localize(data: dict) -> dict:
     """Копия данных на английском. Записи без перевода пропускаются."""
     en, d = load(), copy.deepcopy(data)
     d["meta"]["intro"] = INTRO
+    if d["meta"].get("news"):
+        d["meta"]["news_title"], d["meta"]["news"] = NEWS_TITLE, NEWS
     d["entries"] = [e for e in d["entries"] if e["id"] in en["entries"]]
     for e in d["entries"]:
         t = en["entries"][e["id"]]

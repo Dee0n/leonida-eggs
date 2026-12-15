@@ -113,6 +113,7 @@ SITE_CSS = """
   h1 { font: bold 16px Verdana, sans-serif; color: #003366; margin: 4px 0; }
   .info { font-size: 10px; color: #555; margin-bottom: 6px; }
   .intro { margin: 0 0 8px; padding: 5px 7px; background: #f0f4f8; border: 1px dashed #99aacc; }
+  .news { margin: 0 0 8px; padding: 5px 7px; background: #ffffe0; border: 1px solid #cc9; } .news ul { margin: 3px 0 0 18px; padding: 0; }
   .codes { width: 100%; margin: 10px 0 2px; border: 1px solid #99aacc; }
   .codes th, .codes td { border: 1px solid #99aacc; padding: 3px 5px; vertical-align: top; text-align: left; }
   .codes .sech { background: #003366; color: #ffcc00; font-size: 12px; text-transform: uppercase; letter-spacing: 1px; }
@@ -481,6 +482,15 @@ def chapter_item(e: dict) -> str:
     return f'<a href="#e-{esc(e["id"])}">{iconize(esc(e["title"]))}</a>{note}'
 
 
+def news_html(meta: dict, cls: str = "news") -> str:
+    """Блок «Что нового в выпуске» из meta.news; пусто, если его нет."""
+    items = meta.get("news") or []
+    if not items:
+        return ""
+    lis = "".join(f"<li>{esc(x)}</li>" for x in items)
+    return f'<div class="{cls}"><b>{esc(meta.get("news_title", "Что нового"))}</b><ul>{lis}</ul></div>\n'
+
+
 def _new_ids(data: dict, days: int = 2) -> set[str]:
     """Записи, добавленные за последние days дней от meta.date — помечаются NEW!"""
     from datetime import date, timedelta
@@ -619,6 +629,7 @@ def render_html(data: dict, links: dict | None = None, img_prefix: str = "../",
     pr = f' | {lnk("Версия для печати", "[Версия для печати]")}' if links.get("Версия для печати") else ""
     add(f'<div class="info">Добавлено: {d}.{m}.{y} | Выпуск №{meta["issue"]} | Записей: {len(numbered)}{pr}</div>\n')
     add(f'<p class="intro">{esc(meta["intro"])}</p>\n')
+    add(news_html(meta))
 
     groups = chapter_groups(data)
     if groups:
@@ -838,6 +849,7 @@ GFONTS = ('<link rel="preconnect" href="https://fonts.googleapis.com"><link rel=
           '&display=swap&subset=cyrillic" rel="stylesheet">\n')
 
 MODERN_CSS = """
+  details.news { margin: 0; padding: 6px 14px; background: rgba(0,0,0,.25); color: #fff; font: 14px/1.4 var(--ui); } details.news summary { cursor: pointer; font-weight: 700; } details.news ul { margin: 6px 0 2px 18px; padding: 0; }
   /* меню паузы: карта-вода фоном, тёмные панели, выбранная строка инвертируется, подсказки кнопок внизу */
   :root { --water: #1d5674; --water2: #153f57; --panel: rgba(11, 17, 32, .9); --panel2: rgba(22, 30, 52, .92); --line: rgba(255,255,255,.12);
           --text: #f2f4f8; --mute: #9aa6b8; --sel: #ffffff; --seltext: #0d1220; --pink: #ff4f9a; --ok: #46c27a; --warn: #f0b23a;
@@ -999,6 +1011,7 @@ MODERN_PRINT_CSS = """
                     padding: 1.2mm 2.6mm; }
   .hud .tabs span:first-child { background: #ff4f9a; color: #fff; }
   .lead { margin: 0 0 1.6mm; }
+  .news { margin: 0 0 2mm; } .news ul { margin: .5mm 0 0 4mm; padding: 0; }
   .legend { font: 700 7.5pt "PT Sans Narrow", Arial, sans-serif; text-transform: uppercase; color: #556; margin-bottom: 3mm; letter-spacing: .03em; }
   .cols { column-count: 2; column-gap: 7mm; }
   h2 { font: 700 11pt/1 "PT Sans Narrow", Arial, sans-serif; text-transform: uppercase; letter-spacing: .04em; margin: 3mm 0 1.4mm;
@@ -1073,6 +1086,7 @@ def render_modern(data: dict, links: dict | None = None, img_prefix: str = "../"
             f'<span class="meta">Выпуск №{meta["issue"]} · {d}.{m}.{y} · <b>{len(numbered)} записей</b></span></div>'
             '<div class="tabs">' + "".join(f"<span>{esc(name[s_['id']])}</span>" for s_ in secs) + "</div></div>\n")
         add(f'<p class="lead">{esc(meta["intro"])}</p>\n')
+        add(news_html(meta))
         add('<div class="legend">● зелёная точка: подтверждено двумя источниками и больше · ● жёлтая: пока один источник</div>\n<div class="cols">\n')
         groups = chapter_groups(data)
         if groups:
@@ -1194,6 +1208,9 @@ def render_modern(data: dict, links: dict | None = None, img_prefix: str = "../"
         f'<a class="opt" href="{esc(links.get("Печать", "#"))}">Печать</a><a class="opt" href="{esc(links.get("PDF", "#"))}">PDF</a>'
         f'<a class="opt" href="{esc(links.get("Прислать пасхалку", "#"))}">Прислать свою</a>'
         '<a href="#" data-mopen>Отметки</a><a href="index.html">Старый вид</a></div></header>\n')
+    if meta.get("news"):
+        add('<details class="news"><summary>' + esc(meta.get("news_title", "Что нового")) + '</summary><ul>'
+            + "".join(f"<li>{esc(x)}</li>" for x in meta["news"]) + '</ul></details>\n')
     add('<nav class="tabs" role="tablist">' + "".join(
         f'<button class="tab" role="tab" data-f="{k}" aria-selected="{"true" if k == "egg" else "false"}">{t}<b>{n}</b></button>'
         for k, t, n in tabs) + "</nav>\n")
@@ -1303,6 +1320,7 @@ PRINT_CSS = """
   body { font-family: Verdana, Tahoma, sans-serif; color: #000; font-size: 9.6pt; line-height: 1.32; }
   h1 { font: bold 13pt Verdana, Tahoma, sans-serif; margin: 0 0 2mm; }
   .intro { margin: 0 0 1mm; }
+  .news { margin: 0 0 1mm; } .news ul { margin: 0 0 0 4mm; padding: 0; }
   .legend { margin: 0 0 3mm; }
   h3 { font: bold 9.6pt Verdana, Tahoma, sans-serif; margin: 2mm 0 1mm; break-after: avoid; }
   h2 { font: bold 10.5pt Verdana, Tahoma, sans-serif; text-decoration: underline; margin: 3.6mm 0 1.4mm; break-after: avoid; }
@@ -1458,6 +1476,7 @@ def render_print_html(data: dict, images: bool = True, links: dict | None = None
     add(f"<h1>Коды и пасхалки к игре {esc(meta['game'])}</h1>\n")
     add(f'<div class="info">Добавлено: {d}.{m}.{y} | Выпуск №{meta["issue"]} | Записей: {len(numbered)}</div>\n')
     add(f'<p class="intro">{esc(meta["intro"])}</p>\n')
+    add(news_html(meta))
     add(
         '<p class="legend">'
         + " &nbsp; ".join(f"{CONFIDENCE_TAGS[k]} {esc(CONFIDENCE_NAMES[k])}" for k in CONFIDENCE_TAGS)
@@ -1533,6 +1552,10 @@ def render_txt(data: dict) -> str:
     lines.append(f"{meta['date']} · {meta['game']}")
     lines.append("")
     lines.append(meta["intro"])
+    if meta.get("news"):
+        lines.append("")
+        lines.append(meta.get("news_title", "Что нового"))
+        lines.extend("- " + x for x in meta["news"])
     lines.append("● подтверждено, ○ одно сообщение, ◇ слух")
     lines.append("=" * 62)
 
