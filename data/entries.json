@@ -3,7 +3,7 @@
     "title": "ЛЕОНИДА",
     "subtitle": "ЛИСТОК ПАСХАЛОК",
     "issue": 2,
-    "date": "2026-12-15",
+    "date": "2026-12-16",
     "game": "Grand Theft Auto VI",
     "news_title": "Что нового в выпуске №2 (с 24.11)",
     "news": [
@@ -5898,17 +5898,41 @@
       "id": "bluegrass-hangar",
       "section": "north",
       "title": "Bluegrass: ангар на стройке под железнодорожным мостом",
-      "hint": "Округ Саут-Вайс-Дейл, Bluegrass. Стройка под железнодорожным мостом, ангар с большой синей раздвижной дверью. Встань вплотную к двери и несколько раз подряд переключись между Джейсоном и Люсией. В главе 4, пока герои порознь, может не сработать.",
-      "confidence": "single",
+      "hint": "Округ Саут-Вайс-Дейл, Bluegrass, северо-запад. Боковая дорога у железной дороги, стройка под мостом, ангар с большой синей раздвижной дверью. Встань вплотную к двери и несколько раз подряд переключись между Джейсоном и Люсией. Не вышло - угони экскаватор рядом и пару раз ударь ковшом в стену, пока дверь не откроется. В главе 4, пока герои порознь, переключение может не сработать.",
+      "confidence": "confirmed",
       "sources": [
         {
           "name": "GameRant",
           "url": "https://gamerant.com/gta-6-hidden-warehouse-weapons-vice-dale-location/"
+        },
+        {
+          "name": "Screen Rant",
+          "url": "https://screenrant.com/gta-6-hidden-warehouse-secret-weapons/"
         }
       ],
       "added": "2026-12-15",
       "added_by": "leonida-eggs-daily",
-      "note": "Похоже на глитч, могут закрыть патчем."
+      "note": "Переключение героев похоже на глитч, могут закрыть патчем. Screen Rant предлагает экскаватор."
+    },
+    {
+      "id": "mill-station-radar",
+      "section": "north",
+      "title": "Грассриверс: радарная база Mill Station севернее залива Уотсон",
+      "hint": "Округ Марианна, Грассриверс, дорога на север от залива Уотсон. Развалины базы, там охрана: возьми оружие с глушителем. В главные ворота не иди. Подойди с севера, с мусорного бака запрыгни на крышу разрушенной будки охраны, спустись к чёрному багги, за ним лестница. Наверху открытый люк, прыгай в него. Можно с главы 1.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "GameRant",
+          "url": "https://gamerant.com/gta-6-mill-station-radar-base-key-valuable-locations/"
+        },
+        {
+          "name": "GTA 6 Map (gta6map.city)",
+          "url": "https://gta6map.city/secrets/grassrivers-secret-lab-permanent-health-syringe/"
+        }
+      ],
+      "added": "2026-12-16",
+      "added_by": "leonida-eggs-daily",
+      "chapter": 1
     },
     {
       "id": "lummox-footpath",

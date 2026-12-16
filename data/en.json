@@ -1537,9 +1537,9 @@
     },
     "bluegrass-hangar": {
       "title": "Bluegrass: hangar at the construction site under the railroad bridge",
-      "hint": "South Vice-Dale County, Bluegrass. Construction site under the railroad bridge, a hangar with a big blue sliding door. Stand right at the door and switch between Jason and Lucia several times in a row. May not work in Chapter 4 while the two are apart.",
-      "note": "Looks like a glitch, may be patched.",
-      "ru": "4925a397"
+      "hint": "South Vice-Dale County, northwest Bluegrass. Side road by the railroad tracks, construction site under the bridge, a hangar with a big blue sliding door. Stand right at the door and switch between Jason and Lucia several times in a row. If that fails, steal the excavator nearby and hit the wall a couple of times until the door pops. In Chapter 4, while the two are apart, switching may not work.",
+      "note": "Character switching looks like a glitch, may be patched. Screen Rant suggests the excavator.",
+      "ru": "54ce45bf"
     },
     "belpoint-yacht": {
       "title": "Belpoint Island: capsized yacht by the south point",
@@ -1611,6 +1611,11 @@
       "title": "Mount Kalaga: hiker with a flag on the trail",
       "hint": "The trail up Mount Kalaga. Find the hiker carrying an American flag, take the flag and carry it to the summit. Plant it there.",
       "ru": "a57081f1"
+    },
+    "mill-station-radar": {
+      "title": "Grassrivers: Mill Station Radar Base north of Watson Bay",
+      "hint": "Mariana County, Grassrivers, the road north out of Watson Bay. Ruined base with guards: bring a suppressed weapon. Skip the main gate. Come from the north, use the trash can to jump onto the ruined guard hut roof, drop down to the black buggy, the ladder is behind it. Up top there's an open hatch, drop through. Possible from Chapter 1.",
+      "ru": "e1590e63"
     }
   },
   "waink": {
