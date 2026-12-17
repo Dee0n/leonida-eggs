@@ -1616,6 +1616,12 @@
       "title": "Grassrivers: Mill Station Radar Base north of Watson Bay",
       "hint": "Mariana County, Grassrivers, the road north out of Watson Bay. Ruined base with guards: bring a suppressed weapon. Skip the main gate. Come from the north, use the trash can to jump onto the ruined guard hut roof, drop down to the black buggy, the ladder is behind it. Up top there's an open hatch, drop through. Possible from Chapter 1.",
       "ru": "e1590e63"
+    },
+    "lake-bonner-night": {
+      "title": "Waning Sands: Lake Bonner neighborhood after midnight",
+      "hint": "Leonard County, southern Waning Sands: the houses on Mamey Circle around Lake Bonner. Come after midnight. Examine and read in order: south end, behind a house by the wall; north, a garage (shutter or side door); south-west, by the pool. Then the construction site south-west of the neighborhood: SCOOP container next to the bulldozer, cut the lock with the Cut-Off Tool. Finally the house in the north-west, go in through the side door.",
+      "note": "The Cut-Off Tool comes from the mission Meet the Heders",
+      "ru": "8cf779d2"
     }
   },
   "waink": {

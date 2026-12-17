@@ -3,7 +3,7 @@
     "title": "ЛЕОНИДА",
     "subtitle": "ЛИСТОК ПАСХАЛОК",
     "issue": 2,
-    "date": "2026-12-16",
+    "date": "2026-12-17",
     "game": "Grand Theft Auto VI",
     "news_title": "Что нового в выпуске №2 (с 24.11)",
     "news": [
@@ -6071,6 +6071,27 @@
       ],
       "added": "2026-12-15",
       "added_by": "claude"
+    },
+    {
+      "id": "lake-bonner-night",
+      "section": "north",
+      "title": "Уэйнинг-Сэндс: посёлок у озера Боннер после полуночи",
+      "hint": "Округ Леонард, юг Уэйнинг-Сэндс: дома на Mamey Circle вокруг озера Боннер. Приходи после полуночи. Осмотри и прочитай по порядку: юг посёлка, за домом у стены; север, гараж (ворота или боковая дверь); юго-запад, у бассейна. Потом стройка юго-западнее посёлка: контейнер SCOOP у бульдозера, замок режь Cut-Off Tool. В конце дом на северо-западе, заходи через боковую дверь.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "Hold To Reset",
+          "url": "https://holdtoreset.com/how-to-find-the-lake-bonner-serial-killer-in-gta-6/"
+        },
+        {
+          "name": "Magic Game World",
+          "url": "https://www.magicgameworld.com/gta-6-killer-karen-guide-four-victims-and-lake-bonner-house-location/"
+        }
+      ],
+      "added": "2026-12-17",
+      "added_by": "claude-daily",
+      "chapter": 3,
+      "chapter_note": "Cut-Off Tool дают в миссии Meet the Heders"
     },
     {
       "id": "burg-labs",
