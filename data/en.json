@@ -1622,6 +1622,21 @@
       "hint": "Leonard County, southern Waning Sands: the houses on Mamey Circle around Lake Bonner. Come after midnight. Examine and read in order: south end, behind a house by the wall; north, a garage (shutter or side door); south-west, by the pool. Then the construction site south-west of the neighborhood: SCOOP container next to the bulldozer, cut the lock with the Cut-Off Tool. Finally the house in the north-west, go in through the side door.",
       "note": "The Cut-Off Tool comes from the mission Meet the Heders",
       "ru": "8cf779d2"
+    },
+    "manifest-cave": {
+      "title": "Cave by the railway tunnel in Manifest Canyon: a Stranger Things reference",
+      "hint": "Manifest Canyon, north-east of Port Gellhorn, the railway tunnel near the bridge over the highway. Climb the rock to the right of the tunnel entrance and look for a narrow crack with a red glow. Squeeze through, use the planks to climb onto the ledge, turn right and crouch through the low round tunnel. Works with either character, any time.",
+      "ru": "af749f6c"
+    },
+    "gellhorn-eager-beaver": {
+      "title": "Port Gellhorn: Eager Beaver gas station on the main road",
+      "hint": "Kelly County, Port Gellhorn, the Eager Beaver gas station on the town's main street. Get into a car next to the station. It's a random event: if nothing happens, leave and come back later. Works with either character.",
+      "ru": "9b5d789b"
+    },
+    "braithwaite-doghouse": {
+      "title": "Gertrude the poodle's doghouse in Capri: Braithwaite Manor from RDR 2",
+      "hint": "Western tip of Capri, end of Coconut Cove Ct, a yellow villa with a car out front. Walk past the house and garage into the back garden facing the gulf; the doghouse is past the pool and the bar. A small wooden ramp on its side lets you climb onto the roof.",
+      "ru": "abecbb5f"
     }
   },
   "waink": {

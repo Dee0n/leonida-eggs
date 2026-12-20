@@ -3,7 +3,7 @@
     "title": "ЛЕОНИДА",
     "subtitle": "ЛИСТОК ПАСХАЛОК",
     "issue": 2,
-    "date": "2026-12-17",
+    "date": "2026-12-20",
     "game": "Grand Theft Auto VI",
     "news_title": "Что нового в выпуске №2 (с 24.11)",
     "news": [
@@ -4773,6 +4773,21 @@
       }
     },
     {
+      "id": "gellhorn-eager-beaver",
+      "section": "north",
+      "title": "Порт-Геллхорн: заправка Eager Beaver на главной дороге",
+      "hint": "Округ Келли, Порт-Геллхорн, заправка Eager Beaver на главной улице городка. Сядь в машину рядом с заправкой. Событие случайное: не сработало - уезжай и вернись позже. Подходят оба героя.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "Dexerto",
+          "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/older-jason-and-lucia-easter-egg/"
+        }
+      ],
+      "added": "2026-12-20",
+      "added_by": "leonida-eggs-daily"
+    },
+    {
       "id": "tallaloko-cabin",
       "section": "north",
       "title": "Озеро Таллалоко: запертая комната в доме на западном берегу",
@@ -5159,6 +5174,30 @@
       "added_by": "leonida-eggs-daily",
       "kind": "poi",
       "note": "Пишут KeenGamer и TheGamer, но оба пересказывают один пост Synth Potato, поэтому single."
+    },
+    {
+      "id": "braithwaite-doghouse",
+      "section": "city",
+      "title": "Будка пуделя Gertrude в Капри: поместье Брейтуэйтов из RDR 2",
+      "hint": "Западная оконечность Капри, конец Coconut Cove Ct, жёлтая вилла с машиной у входа. Пройди мимо дома и гаража в сад со стороны залива, за бассейном и баром у стены будка. Сбоку у будки деревянный пандус, по нему можно залезть на крышу.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "Dexerto",
+          "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/braithwaite-manor/"
+        },
+        {
+          "name": "Gfinity",
+          "url": "https://www.gfinityesports.com/article/gta-6-how-to-find-the-red-dead-redemption-2-manor"
+        },
+        {
+          "name": "NoobFeed",
+          "url": "https://www.noobfeed.com/articles/gta-6-braithwaite-manor-easter-egg"
+        }
+      ],
+      "added": "2026-12-20",
+      "added_by": "leonida-eggs-daily",
+      "kind": "poi"
     },
     {
       "id": "ult-enduro-kayak",
@@ -5638,6 +5677,30 @@
       ],
       "added": "2026-12-04",
       "added_by": "leonida-eggs-daily"
+    },
+    {
+      "id": "manifest-cave",
+      "section": "north",
+      "title": "Пещера у ж/д туннеля в каньоне Манифест: отсылка к «Очень странным делам»",
+      "hint": "Каньон Манифест, северо-восточнее Порт-Геллхорна, туннель железной дороги у моста над трассой. Залезь на скалу справа от входа в туннель, ищи узкую трещину с красным светом. Протиснись, по доскам залезь на уступ, сверни направо и пройди пригнувшись в низкий круглый лаз. Подходят оба героя, в любое время.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "Dexerto",
+          "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/stranger-things-easter-egg/"
+        },
+        {
+          "name": "Gfinity",
+          "url": "https://www.gfinityesports.com/article/gta-6-how-to-find-the-stranger-things-cave"
+        },
+        {
+          "name": "Journal du Geek",
+          "url": "https://www.journaldugeek.com/2026/12/14/gta-6-ou-trouver-la-grotte-de-stranger-things/"
+        }
+      ],
+      "added": "2026-12-20",
+      "added_by": "leonida-eggs-daily",
+      "kind": "poi"
     },
     {
       "id": "selkie-hole",
