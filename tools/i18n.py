@@ -88,7 +88,7 @@ UI = {
     "Скопировано.": "Copied.", "Перепиши вручную.": "Copy it by hand.", "Закрыть": "Close", '"новое"': '"new"', ">новое<": ">new<",
     "Всего ответов: ": "Total votes: ", "Всего ответов": "Total votes", "Спасибо, ваш голос учтён!": "Thanks, your vote is counted!",
     "Вы уже голосовали.": "You have already voted.", "Выберите вариант ответа!": "Pick an option!", "Загрузка...": "Loading...",
-    "Отметить найденным": "Mark as found", "Печать": "Print", "Отметки": "Checkmarks", "Назад": "Back", "Выбрать": "Select", "Поиск": "Search",
+    "Отметить найденным": "Mark as found", "Печать": "Print", "Отметки": "Checkmarks", "Назад": "Back", "Выбрать": "Select", "Поиск": "Search", "Карта": "Map",
     "Сбросить": "Reset", "Пред.": "Prev", "К списку": "List", "След.": "Next", "[показать]": "[show]", "[скрыть]": "[hide]", "гл. ": "ch. ",
     "Треугольник": "Triangle", "Круг": "Circle", "Квадрат": "Square", "Крест": "Cross",
     "зелёная точка: подтверждено двумя источниками и больше": "green dot: confirmed by two or more sources",

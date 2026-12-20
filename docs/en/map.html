@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<meta name="theme-color" content="#0b1622">
+<title>GTA 6 Interactive Easter Eggs Map — LEONIDA</title>
+<style>
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; height: 100%; background: #0b1622; color: #e8ecf1;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; overflow: hidden; }
+.wrap { display: flex; flex-direction: column; height: 100vh; height: 100dvh; }
+.top { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; padding: 8px 12px;
+  background: #12161f; border-bottom: 1px solid #242b38; z-index: 20; }
+.brand { font-weight: 700; font-size: 16px; color: #f4c542; white-space: nowrap; }
+.brand small { display: block; font-size: 11px; font-weight: 400; color: #8c96a8; }
+.filters { display: flex; flex-wrap: wrap; gap: 5px; align-items: center; }
+.fbtn { background: #1c222e; border: 1px solid #2d3646; color: #cdd4e0; border-radius: 6px;
+  padding: 5px 9px; font-size: 12px; cursor: pointer; display: inline-flex; align-items: center; gap: 5px; }
+.fbtn:hover { border-color: #4b5870; }
+.fbtn.on { background: #262f40; border-color: #f4c542; color: #fff; }
+.fbtn i { width: 8px; height: 8px; border-radius: 50%; display: inline-block; }
+.tools { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-left: auto; font-size: 12px; }
+.tools input[type="search"] { background: #1c222e; border: 1px solid #2d3646; color: #fff;
+  border-radius: 6px; padding: 5px 9px; font-size: 13px; width: 170px; outline: none; }
+.tools input[type="search"]:focus { border-color: #f4c542; }
+.chk { display: inline-flex; align-items: center; gap: 5px; color: #b8c1d1; cursor: pointer; user-select: none; }
+.nav { display: inline-flex; gap: 6px; }
+.nav a { color: #b8c1d1; text-decoration: none; border: 1px solid #2d3646; border-radius: 6px;
+  padding: 5px 8px; font-size: 12px; background: #181d27; }
+.nav a:hover { border-color: #f4c542; color: #fff; }
+
+.body { position: relative; flex: 1; display: flex; min-height: 0; overflow: hidden; }
+.stage { position: relative; flex: 1; overflow: hidden; background: #0b2e4a; cursor: grab; touch-action: none; user-select: none; }
+.stage.drag { cursor: grabbing; }
+.world { position: absolute; top: 0; left: 0; width: 3240px; height: 3600px; transform-origin: 0 0; will-change: transform; }
+.world img.bg { display: block; width: 3240px; height: 3600px; pointer-events: none; user-select: none; }
+
+.pin { position: absolute; width: 18px; height: 18px; border-radius: 50%; border: 2px solid #0b1622;
+  box-shadow: 0 1px 4px rgba(0,0,0,.65); cursor: pointer; padding: 0;
+  transform: translate(-50%, -50%) scale(calc(1 / var(--s, 1)));
+  transition: box-shadow .15s, opacity .15s; z-index: 2; }
+.pin:hover { z-index: 5; box-shadow: 0 0 0 3px rgba(255,255,255,.55); }
+.pin.sel { z-index: 6; box-shadow: 0 0 0 3px #fff, 0 0 12px rgba(244,197,66,.9); }
+.pin.done { opacity: .42; }
+.pin::after { content: ""; position: absolute; inset: 4px; border-radius: 50%; background: rgba(0,0,0,.28); }
+.pin.done::after { background: #fff; }
+
+.zoomctrl { position: absolute; left: 12px; bottom: 28px; display: flex; flex-direction: column; gap: 4px; z-index: 10; }
+.zoomctrl button { width: 34px; height: 34px; border-radius: 8px; border: 1px solid #2d3646;
+  background: rgba(18,22,31,.92); color: #fff; font-size: 17px; cursor: pointer; }
+.zoomctrl button:hover { border-color: #f4c542; }
+.zoomctrl button.rst { font-size: 11px; font-weight: 600; }
+.attr { position: absolute; left: 12px; bottom: 6px; font-size: 11px; color: #9db0c7;
+  background: rgba(11,22,34,.75); padding: 2px 7px; border-radius: 4px; z-index: 10; }
+.attr a { color: #c8dcf2; }
+
+.side { width: 350px; max-width: 100%; background: #141923; border-left: 1px solid #242b38;
+  padding: 16px; overflow-y: auto; display: flex; flex-direction: column; gap: 10px; z-index: 15; }
+.side .empty { color: #8c96a8; font-size: 14px; line-height: 1.5; margin-top: 20px; }
+.card-top { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.badge { font-size: 11px; padding: 2px 7px; border-radius: 4px; background: #202736; color: #b8c1d1; }
+.close-card { background: none; border: 1px solid #2d3646; color: #b8c1d1; border-radius: 6px;
+  padding: 2px 8px; cursor: pointer; font-size: 14px; display: none; }
+.card h2 { margin: 0; font-size: 17px; line-height: 1.35; color: #fff; }
+.card .meta { font-size: 12px; color: #8c96a8; }
+.card .hint { font-size: 14px; line-height: 1.55; color: #d8dee9; background: #19202c;
+  padding: 10px 12px; border-radius: 8px; border: 1px solid #252e3f; }
+.card img.shot { width: 100%; border-radius: 8px; border: 1px solid #252e3f; display: block; }
+.card .cap { font-size: 11px; color: #8c96a8; margin-top: 4px; }
+.card .cap a { color: #9db8e0; }
+.card .acts { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 4px; }
+.btn-mark { flex: 1; padding: 9px 12px; border-radius: 8px; border: 1px solid #354156;
+  background: #1e2636; color: #fff; font-size: 13px; font-weight: 600; cursor: pointer; }
+.btn-mark.on { background: #1d4d2f; border-color: #3da362; color: #c8f7d6; }
+.btn-link { padding: 9px 12px; border-radius: 8px; border: 1px solid #354156;
+  background: #181e2b; color: #f4c542; font-size: 13px; text-decoration: none; text-align: center; }
+.btn-link:hover { border-color: #f4c542; }
+
+@media (max-width: 820px) {
+  .tools input[type="search"] { width: 130px; }
+  .side { position: absolute; left: 0; right: 0; bottom: 0; width: 100%; max-height: 55vh;
+    border-left: none; border-top: 1px solid #2d3646; border-radius: 14px 14px 0 0;
+    box-shadow: 0 -8px 24px rgba(0,0,0,.55); display: none; }
+  .side.open { display: flex; }
+  .close-card { display: inline-block; }
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <div class="brand">Leonida Map<small>spoiler-free pins · <span id="fcnt">0</span>/87</small></div>
+    <div class="filters"><button class="fbtn on" data-sec="all">All <b>87</b></button><button class="fbtn" data-sec="keys"><i style="background:#f4c542"></i>Leonida Keys <b>18</b></button><button class="fbtn" data-sec="city"><i style="background:#ff6b9d"></i>Vice City <b>23</b></button><button class="fbtn" data-sec="north"><i style="background:#5fd17a"></i>The north and backcountry <b>28</b></button><button class="fbtn" data-sec="water"><i style="background:#4cc9f0"></i>The sea <b>6</b></button><button class="fbtn" data-sec="cars"><i style="background:#fb8500"></i>Cars: where to get them <b>2</b></button><button class="fbtn" data-sec="ultimate"><i style="background:#c77dff"></i>Ultimate Edition bonuses: where everything is <b>10</b></button></div>
+    <div class="tools">
+      <input id="mq" type="search" placeholder="Search map..." autocomplete="off">
+      <label class="chk"><input id="mhide" type="checkbox"> Hide found</label>
+      <nav class="nav">
+        <a href="./">Leaflet</a>
+        <a href="old.html">Old-school</a>
+        <a href="../map.html">RU</a>
+      </nav>
+    </div>
+  </header>
+  <div class="body">
+    <div class="stage" id="stage">
+      <div class="world" id="world">
+        <img class="bg" src="../leonida-map.webp" alt="Leonida map" draggable="false">
+      </div>
+      <div class="zoomctrl">
+        <button type="button" id="zin" title="+">+</button>
+        <button type="button" id="zout" title="-">−</button>
+        <button type="button" class="rst" id="zrst" title="Reset">100%</button>
+      </div>
+      <div class="attr">Map: <a href="https://map.gtadb.org" target="_blank" rel="noopener">GTA VI Map Tiles (CC BY 4.0)</a></div>
+    </div>
+    <aside class="side" id="side">
+      <div class="empty">Click any pin on the map to see the spot and spoiler-free hint.</div>
+    </aside>
+  </div>
+</div>
+<script>
+(function() {
+  var DATA = {"pins": [{"n": 1, "id": "tommy-tower", "sec": "keys", "sec_name": "Leonida Keys", "color": "#f4c542", "title": "Key Lento: Badger R&D radio tower", "hint": "Key Lento, the whole map must be open. Go up to the control room, pull the power lever down, press the button on the wall and wait by the TV.", "conf": "confirmed", "chapter": null, "chapter_note": "", "x": 429.3, "y": 700.5, "img": "", "img_src": null}, {"n": 5, "id": "michael-boat", "sec": "keys", "sec_name": "Leonida Keys", "color": "#f4c542", "title": "Key Lento, Jason's yard: Michael's yacht from GTA V", "hint": "Key Lento, Jason's yard, from the start of chapter 1. Climb onto the boat and point your phone camera or binoculars at the navigator screen.", "conf": "confirmed", "chapter": 1, "chapter_note": "", "x": 438.6, "y": 685.4, "img": "../images/michael-boat.jpg", "img_src": {"name": "Beebom", "url": "https://beebom.com/gta-6-easter-eggs/"}}, {"n": 6, "id": "parrot", "sec": "keys", "sec_name": "Leonida Keys", "color": "#f4c542", "title": "Key Lento, Three Sheets Liquor: Ken Rosenberg's parrot from San Andreas", "hint": "Key Lento, behind the Three Sheets Liquor store, chapter 1. Talk to it and ask about Kingfisher's money.", "conf": "single", "chapter": 1, "chapter_note": "", "x": 434.6, "y": 698.7, "img": "../images/parrot.jpeg", "img_src": {"name": "Beebom", "url": "https://beebom.com/gta-6-easter-eggs/"}}, {"n": 9, "id": "base-jump", "sec": "keys", "sec_name": "Leonida Keys", "color": "#f4c542", "title": "Mile Zero Air Station: jump over the fence", "hint": "Mile Zero Air Station, southwest Mariana County. Use the dirt pile by the fence along the highway as a ramp, or ram the main gate. You get 4 stars as soon as you are on the base.", "conf": "confirmed", "chapter": null, "chapter_note": "", "x": 289.5, "y": 718.2, "img": "", "img_src": null}, {"n": 10, "id": "sos-island", "sec": "keys", "sec_name": "Leonida Keys", "color": "#f4c542", "title": "Leonida Keys: mangrove islet with an SOS", "hint": "A small mangrove islet in the Leonida Keys, west of the main group. Pick the phone up off the sand and watch the video.", "conf": "single", "chapter": null, "chapter_note": "", "x": 284.9, "y": 634.8, "img": "../images/sos-island.jpg", "img_src": {"name": "Beebom", "url": "https://beebom.com/gta-6-easter-eggs/"}}, {"n": 11, "id": "crab-lab", "sec": "keys", "sec_name": "Leonida Keys", "color": "#f4c542", "title": "Pelican Valley: crab lab in the swamp", "hint": "Pelican Valley, the Grassrivers swamps north of the Leonida Keys. First turn on the breaker box outside. The computer password is carved on the wood in the cabin. Safe: 00072. Boathouse: 0212.", "conf": "confirmed", "chapter": null, "chapter_note": "", "x": 388.2, "y": 640.2, "img": "../images/crab-lab.jpg", "img_src": {"name": "Beebom", "url": "https://beebom.com/gta-6-easter-eggs/"}}, {"n": 13, "id": "donnie-tower", "sec": "keys", "sec_name": "Leonida Keys", "color": "#f4c542", "title": "Key Lento: the tower by Donnie's trailer", "hint": "South Key Lento. Climb the tower near Donnie's trailer. Scan the decks of the houses below through a sniper scope for a man in a light blue shirt and white shorts.", "conf": "single", "chapter": null, "chapter_note": "", "x": 429.3, "y": 700.6, "img": "", "img_src": null}, {"n": 16, "id": "sharleen-sale", "sec": "keys", "sec_name": "Leonida Keys", "color": "#f4c542", "title": "Key Lento: Ms. Sharleen's yard sale", "hint": "Key Lento, the yard sale at Ms. Sharleen's. Next to her armchair. Lock on (L2) to what's by the chair and pick an action.", "conf": "confirmed", "chapter": null, "chapter_note": "", "x": 441.6, "y": 686.2, "img": "", "img_src": null}, {"n": 17, "id": "jason-stairs", "sec": "keys", "sec_name": "Leonida Keys", "color": "#f4c542", "title": "Key Lento, Jason's house: under the stairs after Chapter 1", "hint": "Once Chapter 1 is over, go back to Jason's house on Key Lento. Look under the stairs that lead to the workout corner.", "conf": "confirmed", "chapter": 2, "chapter_note": "after Chapter 1", "x": 438.4, "y": 684.9, "img": "", "img_src": null}, {"n": 18, "id": "jason-magazine", "sec": "keys", "sec_name": "Leonida Keys", "color": "#f4c542", "title": "Key Lento, Jason's house: magazine on the terrace, Fabien the yoga teacher from GTA V", "hint": "Jason's house, the small table by the bench press. Body Copy magazine, page 3.", "conf": "single", "chapter": null, "chapter_note": "", "x": 438.6, "y": 684.5, "img": "", "img_src": null}, {"n": 19, "id": "jason-book", "sec": "keys", "sec_name": "Leonida Keys", "color": "#f4c542", "title": "Key Lento, Jason's house: book by the back door, a gangster's memoir from GTA IV", "hint": "Jason's house, the small table by the back door, chapter 1. Read it.", "conf": "single", "chapter": 1, "chapter_note": "", "x": 438.4, "y": 684.9, "img": "", "img_src": null}, {"n": 20, "id": "joystation", "sec": "keys", "sec_name": "Leonida Keys", "color": "#f4c542", "title": "Key Lento, Jason's house: JoyStation, a Clair Obscur nod", "hint": "Jason's house. Start the game Tenebrae Lux.", "conf": "confirmed", "chapter": null, "chapter_note": "", "x": 438.4, "y": 684.9, "img": "", "img_src": null}, {"n": 22, "id": "brians-marina", "sec": "keys", "sec_name": "Leonida Keys", "color": "#f4c542", "title": "Key Lento, Brian's Marina: a book about Flaco Hernández from RDR 2", "hint": "Key Lento, Brian's Marina. Find the book inside and read it.", "conf": "single", "chapter": null, "chapter_note": "", "x": 432.2, "y": 695.1, "img": "", "img_src": null}, {"n": 24, "id": "keylento-garage", "sec": "keys", "sec_name": "Leonida Keys", "color": "#f4c542", "title": "Garage by Jason's house: Dexter", "hint": "Key Lento, the garage by Jason's house. Walk up as Jason or Lucia and lift the white door. Look at the tables.", "conf": "single", "chapter": null, "chapter_note": "", "x": 425.4, "y": 715.2, "img": "", "img_src": null}, {"n": 25, "id": "donnie-trailer", "sec": "keys", "sec_name": "Leonida Keys", "color": "#f4c542", "title": "Key Lento, Donnie's trailer: the Lollipop Girl from GTA IV", "hint": "Key Lento, Donnie's trailer, the story takes you there in Chapter 1. Look at the artwork on the outside.", "conf": "single", "chapter": null, "chapter_note": "", "x": 428.2, "y": 701.2, "img": "../images/donnie-trailer.jpg", "img_src": {"name": "GameRant", "url": "https://gamerant.com/grand-theft-auto-6-easter-eggs-gta-4-girl/"}}, {"n": 26, "id": "fatal-incursion", "sec": "keys", "sec_name": "Leonida Keys", "color": "#f4c542", "title": "Key Lento: memorial to Fatal Incursion from GTA Online", "hint": "Southwest tip of Key Lento, off Sunbelt Hwy, west of the Barnacle Beauties salon. The memorial is right by the water. Read the plaque and scan the statues with WAiNK.", "conf": "single", "chapter": null, "chapter_note": "", "x": 406.0, "y": 726.2, "img": "", "img_src": null}, {"n": 27, "id": "lockup-spider-sign", "sec": "keys", "sec_name": "Leonida Keys", "color": "#f4c542", "title": "Key Lento, Brian's Lockup: a sign about the RDR 2 spider mystery", "hint": "Key Lento, Brian's Lockup. The back room where Jason drops off a car. Read the sign on the wall and what is written under it.", "conf": "single", "chapter": null, "chapter_note": "", "x": 410.4, "y": 716.8, "img": "", "img_src": null}, {"n": 28, "id": "rad-dads-flyer", "sec": "keys", "sec_name": "Leonida Keys", "color": "#f4c542", "title": "Key Lento noticeboard: Rad Dads Redemption Tour flyer, an RDR joke", "hint": "Key Lento, the noticeboard. Walk up and look at the Rad Dads Redemption Tour flyer.", "conf": "confirmed", "chapter": null, "chapter_note": "", "x": 434.4, "y": 698.6, "img": "", "img_src": null}, {"n": 30, "id": "marbelle", "sec": "city", "sec_name": "Vice City", "color": "#ff6b9d", "title": "Crosstown: abandoned Marbelle hotel", "hint": "Vice City, south Crosstown. The front is boarded up: go in from the back and take the stairs to the roof, where a sheet with the code is. Safe in the basement: 955214.", "conf": "confirmed", "chapter": null, "chapter_note": "", "x": 491.8, "y": 490.8, "img": "../images/marbelle.jpg", "img_src": {"name": "Beebom", "url": "https://beebom.com/gta-6-easter-eggs/"}}, {"n": 31, "id": "russo", "sec": "city", "sec_name": "Vice City", "color": "#ff6b9d", "title": "Downtown: Friends of Freedom memorial", "hint": "East Downtown, Catalan Blvd, the Friends of Freedom memorial. In the daytime, talk to the veteran by the wall: ask \"What really happened?\", then \"Russo?\". Then go to Little Cuba, NW 4th Avenue: pink house with Cuban flags, right staircase, second door on the right. Look at the photo by the fridge.", "conf": "confirmed", "chapter": null, "chapter_note": "", "x": 500.9, "y": 514.4, "img": "../images/russo.jpg", "img_src": {"name": "Beebom", "url": "https://beebom.com/gta-6-free-tank-secret-bunker-location/"}}, {"n": 33, "id": "vault-poster", "sec": "city", "sec_name": "Vice City", "color": "#ff6b9d", "title": "Downtown, The Vault club: poster, secret station", "hint": "Downtown, The Vault club, the red poster right past the entrance. From chapter 1. Scan it with WAiNK (R1 / RB), and The Vault Radio will appear on the radio.", "conf": "confirmed", "chapter": 1, "chapter_note": "", "x": 487.7, "y": 497.0, "img": "", "img_src": null}, {"n": 36, "id": "capri-halloween", "sec": "city", "sec_name": "Vice City", "color": "#ff6b9d", "title": "Capri: Halloween house on Fortuna Street", "hint": "Southeast Capri, the corner of Fortuna Street and Viola Street, just south of Tortoise Lake. From chapter 2, once Moses's shop is open. Get into what is parked in the driveway and drive off. Scan both the house and the vehicle with WAiNK.", "conf": "confirmed", "chapter": 2, "chapter_note": "after Moses's shop opens", "x": 304.3, "y": 510.6, "img": "", "img_src": null}, {"n": 38, "id": "bayside-night", "sec": "city", "sec_name": "Vice City", "color": "#ff6b9d", "title": "Bayside: the intersection by Jack of Hearts at night", "hint": "Vice City, Bayside, just east of the Jack of Hearts club, at night, by car. Not every night. When you see a crowd of cops around one pedestrian, drive up, D-pad up, Offer Ride. Then take them where they say.", "conf": "single", "chapter": null, "chapter_note": "", "x": 490.6, "y": 474.7, "img": "", "img_src": null}, {"n": 40, "id": "tyrone-balsero", "sec": "city", "sec_name": "Vice City", "color": "#ff6b9d", "title": "Balsero: three Kitty Litter labs", "hint": "1) A garage in the building on the north edge of the area, three armed men inside. 2) A garage in the building in the middle: keypad on the wall, code 1999 (also on the billboard nearby). 3) The second trailer from the south, a guard and a Spin On This van at the entrance. Open the door with the Snap Gun or break it down.", "conf": "confirmed", "chapter": 3, "chapter_note": "after the mission Here, Kitty Kitty", "x": 429.4, "y": 492.8, "img": "", "img_src": null}, {"n": 41, "id": "tyrone-rockridge", "sec": "city", "sec_name": "Vice City", "color": "#ff6b9d", "title": "Central Rockridge: dark garage in the center", "hint": "A garage in the center of the area, darker on the map than the buildings around it. Go in from the alley on the west.", "conf": "confirmed", "chapter": 3, "chapter_note": "after the mission Here, Kitty Kitty", "x": 473.9, "y": 480.9, "img": "", "img_src": null}, {"n": 42, "id": "tyrone-crosstown", "sec": "city", "sec_name": "Vice City", "color": "#ff6b9d", "title": "Crosstown: three Kitty Litter labs", "hint": "1) An apartment on the 2nd floor, north side: a Spin On This van and pink canisters by the door. A fire may break out when you break in. 2) A garage behind Cross My Heart Tattoos, a guard outside. 3) A garage on the east side of the central building. Question the cook inside for another address.", "conf": "confirmed", "chapter": 3, "chapter_note": "after the mission Here, Kitty Kitty", "x": 490.4, "y": 482.8, "img": "", "img_src": null}, {"n": 43, "id": "tyrone-decor", "sec": "city", "sec_name": "Vice City", "color": "#ff6b9d", "title": "Decor District: garage by the highway", "hint": "The northwest building by the highway, garage. Question the cook inside for another address.", "conf": "confirmed", "chapter": 3, "chapter_note": "after the mission Here, Kitty Kitty", "x": 499.5, "y": 445.9, "img": "", "img_src": null}, {"n": 44, "id": "tyrone-little-cuba", "sec": "city", "sec_name": "Vice City", "color": "#ff6b9d", "title": "Little Cuba: long building in the center", "hint": "The long building in the center of the area. Open the door with the Snap Gun or break it down.", "conf": "confirmed", "chapter": 3, "chapter_note": "after the mission Here, Kitty Kitty", "x": 479.9, "y": 507.7, "img": "", "img_src": null}, {"n": 45, "id": "tyrone-salton", "sec": "city", "sec_name": "Vice City", "color": "#ff6b9d", "title": "Salton: locked apartment in a big building", "hint": "A big building covering the whole area, the apartment is locked. Climb in through the open window on the east side. Two cooks inside: if you start shooting, they may set the lab on fire.", "conf": "confirmed", "chapter": 3, "chapter_note": "after the mission Here, Kitty Kitty", "x": 466.9, "y": 552.4, "img": "", "img_src": null}, {"n": 46, "id": "tyrone-tequesta", "sec": "city", "sec_name": "Vice City", "color": "#ff6b9d", "title": "Tequesta: C-shaped motel", "hint": "The eastern C-shaped motel, top floor. Open the door with the Snap Gun or break it down. The cook may throw a flask.", "conf": "confirmed", "chapter": 3, "chapter_note": "after the mission Here, Kitty Kitty", "x": 476.8, "y": 542.5, "img": "", "img_src": null}, {"n": 47, "id": "tyrone-vice-dale", "sec": "city", "sec_name": "Vice City", "color": "#ff6b9d", "title": "Vice-Dale: trailer in the center", "hint": "A trailer in the center of the area, the doors are locked. Climb in through the window on the east side.", "conf": "confirmed", "chapter": 3, "chapter_note": "after the mission Here, Kitty Kitty", "x": 464.1, "y": 533.2, "img": "", "img_src": null}, {"n": 48, "id": "decor-shutter", "sec": "city", "sec_name": "Vice City", "color": "#ff6b9d", "title": "Decor District: warehouse on NE 17th Street at night", "hint": "Vice City, Decor District, NE 17th Street, by an ATM and a bus stop. At night and as Jason: the shutter is slightly open. Crawl in and check the desk. Be ready to mash Квадрат/X.", "conf": "single", "chapter": null, "chapter_note": "", "x": 505.8, "y": 448.5, "img": "../images/decor-shutter.jpg", "img_src": {"name": "GameRant", "url": "https://gamerant.com/gta-6-killer-sex-robot-factory-sex-dolls-grand-theft-auto-6/"}}, {"n": 49, "id": "electric-fang-arcade", "sec": "city", "sec_name": "Vice City", "color": "#ff6b9d", "title": "Stockyard, Electric Fang: the arcade machine at night", "hint": "Ultimate Edition required. Vice City, Stockyard, Coral Avenue, Electric Fang in the Hub Gallery building. Come at night. Inside, interact with the DELUXX arcade machine and wait until the parlor looks normal again. Second visit: after buying something in the parlor, start the machine again and wait for the lobster on screen. Then check Stock 305.", "conf": "confirmed", "chapter": 2, "chapter_note": "", "x": 499.9, "y": 454.8, "img": "", "img_src": null}, {"n": 50, "id": "capri-fountain", "sec": "city", "sec_name": "Vice City", "color": "#ff6b9d", "title": "Capri: fountain in the south of town", "hint": "South Capri, a park a couple of blocks from the beach, northwest of the Woodhatch Ammu-Nation, across from the hospital with the EMERGENCY sign. From Chapter 1, as soon as you have a car. Gazebo with a stone spout: Треугольник, Drink. You can repeat it after a few in-game days.", "conf": "confirmed", "chapter": 1, "chapter_note": "", "x": 298.3, "y": 514.0, "img": "../images/capri-fountain.jpg", "img_src": {"name": "GameRant", "url": "https://gamerant.com/gta-6-where-find-fountain-of-youth-location/"}}, {"n": 51, "id": "domestobot", "sec": "city", "sec_name": "Vice City", "color": "#ff6b9d", "title": "Salton, Levelheaded Co.: Domestobot from Vice City Stories", "hint": "Vice City, Salton, the Levelheaded Co. building by the elevated highway, Ammu-Nation just north. Walk under the highway into the back lot with the semis. Gray door right of the wooden pallet, then the white doors by the No smoking sign, last room. Lock on and flip him off: L2 + R1 / LT + RB. Alt route: over the fence, up a red bin to the roof, locked door on the right.", "conf": "single", "chapter": null, "chapter_note": "", "x": 457.8, "y": 501.4, "img": "", "img_src": null}, {"n": 56, "id": "dexter", "sec": "city", "sec_name": "Vice City", "color": "#ff6b9d", "title": "Dexter Morgan's apartment: Trinity Apartments", "hint": "Washington Island, next to the Top Fun Drones store. You can't get inside, climb to the roof.", "conf": "confirmed", "chapter": null, "chapter_note": "", "x": 556.7, "y": 443.2, "img": "../images/dexter.jpg", "img_src": {"name": "Beebom", "url": "https://beebom.com/gta-6-easter-eggs/"}}, {"n": 57, "id": "vercetti-mansion", "sec": "city", "sec_name": "Vice City", "color": "#ff6b9d", "title": "Tommy Vercetti's mansion on Starfish Island", "hint": "Starfish Island, the mansion by the water. You can't get in, look from outside.", "conf": "single", "chapter": null, "chapter_note": "", "x": 540.3, "y": 491.3, "img": "../images/vercetti-mansion.jpg", "img_src": {"name": "Beebom", "url": "https://beebom.com/gta-6-easter-eggs/"}}, {"n": 59, "id": "capri-tent", "sec": "city", "sec_name": "Vice City", "color": "#ff6b9d", "title": "House under a fumigation tent in Capri: Breaking Bad", "hint": "Southeast Capri, east of the stadium and south of Tortoise Lake. A house under a green and yellow tent with a Bugstars van next to it. You can get under the tent from the back, but you lose health inside.", "conf": "confirmed", "chapter": null, "chapter_note": "", "x": 307.1, "y": 513.3, "img": "", "img_src": null}, {"n": 60, "id": "fake-tunnel", "sec": "city", "sec_name": "Vice City", "color": "#ff6b9d", "title": "Painted tunnel in Decor District: Looney Tunes", "hint": "Vice City, Decor District, the wall beside the overpass on the way out to Leonard County. The tunnel is painted: don't drive into it at speed.", "conf": "single", "chapter": null, "chapter_note": "", "x": 505.7, "y": 444.6, "img": "", "img_src": null}, {"n": 62, "id": "rialto-garage", "sec": "city", "sec_name": "Vice City", "color": "#ff6b9d", "title": "Rialto Islands, northern garage: Undead Nightmare from RDR", "hint": "Rialto Islands, the northernmost building. Go into the garage and look at the painting.", "conf": "single", "chapter": null, "chapter_note": "", "x": 528.5, "y": 466.6, "img": "", "img_src": null}, {"n": 66, "id": "vcia-gary-plauche", "sec": "city", "sec_name": "Vice City", "color": "#ff6b9d", "title": "Vice City Airport (VCIA): passerby in a striped polo, Gary Plauche nod", "hint": "Vice City International Airport (VCIA), around the terminals. Look for a man in a white striped polo shirt, white baseball cap, and sunglasses.", "conf": "confirmed", "chapter": null, "chapter_note": "", "x": 437.8, "y": 536.2, "img": "", "img_src": null}, {"n": 67, "id": "egg-tower", "sec": "north", "sec_name": "The north and backcountry", "color": "#5fd17a", "title": "Hamlet: the tallest tower to the north", "hint": "South Vice-Dale County, the tallest tower north of Hamlet. The climb takes about seven minutes. At the top: Треугольник/Y to pick up, L2 + R2 to throw.", "conf": "confirmed", "chapter": null, "chapter_note": "", "x": 432.3, "y": 585.0, "img": "../images/egg-tower.jpeg", "img_src": {"name": "Beebom", "url": "https://beebom.com/gta-6-easter-eggs/"}}, {"n": 71, "id": "trilogy-house", "sec": "north", "sec_name": "The north and backcountry", "color": "#5fd17a", "title": "Belville: the house from a San Andreas Definitive Edition photo", "hint": "Leonard County, southwest of Belville. Go in through the garage. Easiest after chapters 2-3.", "conf": "confirmed", "chapter": 2, "chapter_note": "", "x": 465.0, "y": 419.0, "img": "../images/trilogy-house.jpeg", "img_src": {"name": "Beebom", "url": "https://beebom.com/gta-6-easter-eggs/"}}, {"n": 72, "id": "cowboy-hat", "sec": "north", "sec_name": "The north and backcountry", "color": "#5fd17a", "title": "Port Gellhorn, Orchard Avenue: Arthur Morgan's hat from RDR 2", "hint": "South Port Gellhorn, Orchard Avenue, by Dirt Merchants. Blue house with a fence, white couch. Chapter 2.", "conf": "confirmed", "chapter": 2, "chapter_note": "", "x": 308.7, "y": 419.8, "img": "../images/cowboy-hat.jpeg", "img_src": {"name": "Beebom", "url": "https://beebom.com/gta-6-easter-eggs/"}}, {"n": 73, "id": "mario", "sec": "north", "sec_name": "The north and backcountry", "color": "#5fd17a", "title": "Mount Kalaga: paper mill ruins", "hint": "Moreau area, the Lawton Co. Paper Mill ruins north of Mount Kalaga, a meditation spot. Purple tarp: interact, then look up and jump off the ruins.", "conf": "confirmed", "chapter": null, "chapter_note": "", "x": 384.4, "y": 281.0, "img": "../images/mario.jpg", "img_src": {"name": "Beebom", "url": "https://beebom.com/gta-6-easter-eggs/"}}, {"n": 74, "id": "starlet-flyer", "sec": "north", "sec_name": "The north and backcountry", "color": "#5fd17a", "title": "Kelly County: flyer at the Starlet motel", "hint": "Chapter 2. Starlet motel, by the reception, the Pilot Wanted flyer. Or a post on the in-game Instagram: McKittrick is looking for a pilot to help. Then the McKittrick farm in Frogswater. He calls back later with one or two more missions. Take them all.", "conf": "single", "chapter": 2, "chapter_note": "", "x": 344.7, "y": 403.8, "img": "", "img_src": null}, {"n": 75, "id": "farm-fix-return", "sec": "north", "sec_name": "The north and backcountry", "color": "#5fd17a", "title": "Leonard County: back to Farm Fix", "hint": "Finish the whole McKittrick chain and let Kyle live in the Buddy...? mission. Then go back on your own to the Farm Fix Meth Lab north of Belville, where you picked up the chemicals: there is no marker. Large building left of the gate, head for the stairs. Nothing there? Leave and return in a day or two. Safe in the upstairs office: 2121.", "conf": "confirmed", "chapter": 3, "chapter_note": "after the Buddy...? mission", "x": 475.5, "y": 395.1, "img": "", "img_src": null}, {"n": 76, "id": "tootsie", "sec": "north", "sec_name": "The north and backcountry", "color": "#5fd17a", "title": "Ambrosia: farmer by the road to the west", "hint": "West of Ambrosia, south of Frogswater. Play as Lucia. A farmer is crying by the road: catch up with the cow.", "conf": "confirmed", "chapter": null, "chapter_note": "", "x": 372.5, "y": 445.7, "img": "../images/tootsie.jpg", "img_src": {"name": "Beebom", "url": "https://beebom.com/gta-6-easter-eggs/"}}, {"n": 77, "id": "hyde-island", "sec": "north", "sec_name": "The north and backcountry", "color": "#5fd17a", "title": "Hyde Island: southern edge", "hint": "By the Moreau River, Lummox County. Just get there.", "conf": "confirmed", "chapter": null, "chapter_note": "", "x": 432.3, "y": 247.7, "img": "../images/hyde-island.jpeg", "img_src": {"name": "Beebom", "url": "https://beebom.com/gta-6-easter-eggs/"}}, {"n": 84, "id": "russo-hatch", "sec": "north", "sec_name": "The north and backcountry", "color": "#5fd17a", "title": "Big Pine: hatch in the woods", "hint": "The south of North Mariana County, the woods south of the Ammu-Nation on the highway, west of Big Pine. Leave the locked building alone and look for a hatch in the ground. Keypad on the tree behind you: 085355. Below, take a flashlight to the breaker box and turn on the light, then press the red button in the control room.", "conf": "confirmed", "chapter": null, "chapter_note": "", "x": 452.8, "y": 262.5, "img": "../images/russo-hatch.jpg", "img_src": {"name": "Beebom", "url": "https://beebom.com/gta-6-free-tank-secret-bunker-location/"}}, {"n": 85, "id": "grayson-pet-cemetery", "sec": "north", "sec_name": "The north and backcountry", "color": "#5fd17a", "title": "Grayson: Benson Real Estate at night and the woods to the south", "hint": "Lummox County, Grayson. Spot the black cat in town twice: by the first store on the main road, behind the Pay 'n' Spray and gas station, or on the path up the slope. Then at night, after 9 PM, go into Benson Real Estate northeast of the bait shop. Scan the item under the desk with WAiNK. On the way out, follow the cat into the woods to the south, by State Route 73. Light the remaining candles at the altar.", "conf": "confirmed", "chapter": null, "chapter_note": "2026-12-20: was a point of interest, now an easter egg with a chain of steps; neutral title.", "x": 333.8, "y": 299.7, "img": "", "img_src": null}, {"n": 87, "id": "gellhorn-posters", "sec": "north", "sec_name": "The north and backcountry", "color": "#5fd17a", "title": "Port Gellhorn: posters at the Starlet Motel", "hint": "Poster at the Starlet Motel reception, then the warehouse across from Moses' garage: crawl in from the side and look at the photos. The places: junkyard east of Pay 'n' Spray, pink car PRTYGRL; trailer under the water tower in the north, floorboard; car in the pond by Wild Hog Point. Call the Tip Line after each. Do the finale while both Jason and Lucia are available.", "conf": "confirmed", "chapter": 2, "chapter_note": "", "x": 344.7, "y": 403.8, "img": "../images/gellhorn-posters.jpg", "img_src": {"name": "GTA Wiki", "url": "https://gta.fandom.com/wiki/File:OfficialScreenshots-GTAVI-PromotionalWebsite-PortGellhorn-SS1.jpg"}}, {"n": 88, "id": "gellhorn-eager-beaver", "sec": "north", "sec_name": "The north and backcountry", "color": "#5fd17a", "title": "Port Gellhorn: Eager Beaver gas station on the main road", "hint": "Kelly County, Port Gellhorn, the Eager Beaver gas station on the town's main street. Get into a car next to the station. It's a random event: if nothing happens, leave and come back later. Works with either character.", "conf": "single", "chapter": null, "chapter_note": "", "x": 314.1, "y": 425.3, "img": "", "img_src": null}, {"n": 89, "id": "tallaloko-cabin", "sec": "north", "sec_name": "The north and backcountry", "color": "#5fd17a", "title": "Lake Tallaloko: locked room in the house on the west shore", "hint": "First read and photograph two emails: in the sunken lab southwest of the military base (scuba gear from Kenton, enter from below) and on the computer at Poppers, Watson Bay, back door. Then the house on the west shore of the lake, upstairs, keypad: 7304.", "conf": "confirmed", "chapter": null, "chapter_note": "", "x": 452.1, "y": 293.3, "img": "", "img_src": null}, {"n": 92, "id": "cherry-popper", "sec": "north", "sec_name": "The north and backcountry", "color": "#5fd17a", "title": "Grassrivers: Cherry Popper truck, a brand from Vice City", "hint": "Corner of Sweetbay Road and Seabell Avenue, daytime. Red truck in the lot by the building with the giant cone. Open both rear doors and look inside. No truck: come back another day.", "conf": "confirmed", "chapter": null, "chapter_note": "", "x": 385.2, "y": 591.1, "img": "", "img_src": null}, {"n": 93, "id": "ambrosia-roof", "sec": "north", "sec_name": "The north and backcountry", "color": "#5fd17a", "title": "Ambrosia: the roof of the house with a homemade shuttle", "hint": "West Ambrosia, near the liquor store: a makeshift shuttle on the roof and a drawing in the garden. Come after 2 AM. Climb the ladder at the back, sit in the rooftop chair and wait.", "conf": "single", "chapter": null, "chapter_note": "", "x": 412.2, "y": 384.7, "img": "", "img_src": null}, {"n": 94, "id": "killtelligence-road", "sec": "north", "sec_name": "The north and backcountry", "color": "#5fd17a", "title": "Lummox County: the night road past Killtelligence Provisions", "hint": "Lummox County, the road directly north of Killtelligence Provisions. Alone, no partner (use Split Up), by car, 1 to 4 AM. Drive slowly. When the car stalls, get out and use Call Out. It can also happen on other roads north of Grayson. Also: Sassafras Road in the east of the county, 2:30 to 3 AM.", "conf": "confirmed", "chapter": null, "chapter_note": "", "x": 425.9, "y": 276.9, "img": "../images/killtelligence-road.jpg", "img_src": {"name": "GameRant", "url": "https://gamerant.com/gta-6-ghost-woman-easter-egg-location-la-llorona/"}}, {"n": 95, "id": "moreau-tower", "sec": "north", "sec_name": "The north and backcountry", "color": "#5fd17a", "title": "Moreau: fire watchtower by MacAlister Gold Mine at night", "hint": "Lummox County, the watchtowers around Mount Kalaga, in order: Stone Hills west of the peak (code on the sticky note up top, at night), the tower north of Kalaga Reservoir (go inside), Switchback on the east slope (climb up). Last one: north of the mountain by MacAlister Gold Mine, in the burnt forest. Climb up at night to the radio and wait from 10 PM to 3 AM.", "conf": "single", "chapter": null, "chapter_note": "", "x": 393.4, "y": 268.8, "img": "", "img_src": null}, {"n": 98, "id": "old-goliath", "sec": "north", "sec_name": "The north and backcountry", "color": "#5fd17a", "title": "Ambrosia: the big Old Goliath tree", "hint": "North-western edge of Ambrosia, a big tree next to the gun store and the gas station. Bring both characters, buy any knife at the gun store, walk up to the trunk, pick a free spot and press Треугольник/Y.", "conf": "confirmed", "chapter": null, "chapter_note": "", "x": 407.2, "y": 379.2, "img": "", "img_src": null}, {"n": 101, "id": "selkie-hole", "sec": "north", "sec_name": "The north and backcountry", "color": "#5fd17a", "title": "Emerald Springs: Selkie Hole flooded cave", "hint": "South Kelly County, western edge of Emerald Springs: a blue pool with a wooden dive shack. Take the scuba gear and flashlight at the shack. Dive and swim north along the yellow rope, past the warning sign, and watch the floor.", "conf": "confirmed", "chapter": null, "chapter_note": "", "x": 370.4, "y": 428.3, "img": "", "img_src": null}, {"n": 104, "id": "mill-station-radar", "sec": "north", "sec_name": "The north and backcountry", "color": "#5fd17a", "title": "Grassrivers: Mill Station Radar Base north of Watson Bay", "hint": "Mariana County, Grassrivers, the road north out of Watson Bay. Ruined base with guards: bring a suppressed weapon. Skip the main gate. Come from the north, use the trash can to jump onto the ruined guard hut roof, drop down to the black buggy, the ladder is behind it. Up top there's an open hatch, drop through. Possible from Chapter 1.", "conf": "confirmed", "chapter": 1, "chapter_note": "", "x": 357.4, "y": 591.6, "img": "", "img_src": null}, {"n": 108, "id": "circles-house", "sec": "north", "sec_name": "The north and backcountry", "color": "#5fd17a", "title": "Port Gellhorn: the Circles of Hell house at night", "hint": "Port Gellhorn, the Circles of Hell house. Come at night and talk to the teens by the house. Agree to ride with them to a bonfire in the woods and do what they suggest. Wait until dawn.", "conf": "confirmed", "chapter": null, "chapter_note": "", "x": 314.0, "y": 375.3, "img": "", "img_src": null}, {"n": 109, "id": "moreau-cabin", "sec": "north", "sec_name": "The north and backcountry", "color": "#5fd17a", "title": "Moreau: caved-in cabin in the woods", "hint": "Moreau woods, north of Mount Kalaga NP. Outlaw's Cabin with a caved-in roof. Find the rusty pistol inside and inspect it.", "conf": "confirmed", "chapter": null, "chapter_note": "", "x": 401.0, "y": 257.2, "img": "", "img_src": null}, {"n": 114, "id": "mini-golf", "sec": "north", "sec_name": "The north and backcountry", "color": "#5fd17a", "title": "Leonard County, mini golf on Valentine Drive: Arthur Morgan from RDR 2", "hint": "Leonard County, next to the Hot Skidz go-karts. Walk along the wooden deck and look under your feet.", "conf": "confirmed", "chapter": null, "chapter_note": "", "x": 503.0, "y": 395.2, "img": "../images/mini-golf.jpg", "img_src": {"name": "Beebom", "url": "https://beebom.com/gta-6-easter-eggs/"}}, {"n": 116, "id": "jacobs", "sec": "north", "sec_name": "The north and backcountry", "color": "#5fd17a", "title": "Millport, Jacob's tavern: a western about New Austin from RDR", "hint": "Millport. Find the book and read it.", "conf": "single", "chapter": null, "chapter_note": "", "x": 478.9, "y": 309.2, "img": "", "img_src": null}, {"n": 119, "id": "ambrosia-pizza", "sec": "north", "sec_name": "The north and backcountry", "color": "#5fd17a", "title": "Pizza on a roof in Ambrosia: Breaking Bad", "hint": "Western edge of Ambrosia, the arched road past the Gun Store. Green house with a water tower behind it. Look at the left side of the roof.", "conf": "confirmed", "chapter": null, "chapter_note": "", "x": 405.6, "y": 381.4, "img": "../images/ambrosia-pizza.jpg", "img_src": {"name": "GameRant", "url": "https://gamerant.com/gta-6-where-find-breaking-bad-easter-eggs-location/"}}, {"n": 121, "id": "liberty-postcard", "sec": "north", "sec_name": "The north and backcountry", "color": "#5fd17a", "title": "Starlet Motel reception: Liberty City postcard from GTA IV", "hint": "Kelly County, the Starlet Motel east of Port Gellhorn. From chapter 2. Go into reception and look at the key rack behind the desk: the seventh slot, numbered 107.", "conf": "single", "chapter": 2, "chapter_note": "", "x": 344.7, "y": 403.8, "img": "", "img_src": null}, {"n": 122, "id": "deep-roots", "sec": "north", "sec_name": "The north and backcountry", "color": "#5fd17a", "title": "Deep Roots memorial north of Hamlet: a wall for the developers' lost relatives", "hint": "Just north of Hamlet, Deep Roots Memorial Sanctuary. Walk up to the wall of names.", "conf": "single", "chapter": null, "chapter_note": "", "x": 440.9, "y": 579.5, "img": "", "img_src": null}, {"n": 123, "id": "skeeters-bar", "sec": "north", "sec_name": "The north and backcountry", "color": "#5fd17a", "title": "Skeeter's bar in south Hamlet: a South Park reference", "hint": "Southern Hamlet, on the water. Skeeter's bar is marked on the map.", "conf": "confirmed", "chapter": null, "chapter_note": "", "x": 430.8, "y": 633.5, "img": "", "img_src": null}, {"n": 124, "id": "russo-bunker", "sec": "water", "sec_name": "The sea", "color": "#4cc9f0", "title": "Sharktooth Island: door with a code", "hint": "An islet north of Waning Sands, northeast Leonard County, reachable only by boat. Do the Russo memorial first. Door at the back of the island: 010317. Inside, turn on the light on the right, the office is on the left: sit in the chair, open the drawer, pick up the receiver and listen to the whole tape. Safe: 2975.", "conf": "confirmed", "chapter": null, "chapter_note": "", "x": 516.2, "y": 346.2, "img": "../images/russo-bunker.jpg", "img_src": {"name": "Beebom", "url": "https://beebom.com/gta-6-free-tank-secret-bunker-location/"}}, {"n": 126, "id": "lighthouse", "sec": "water", "sec_name": "The sea", "color": "#4cc9f0", "title": "Little Hardin Island: St. Lucia lighthouse", "hint": "Little Hardin Island, the north side, at night. Then come back to the lighthouse after midnight, climb up and around 01:30 look at the sea through binoculars.", "conf": "confirmed", "chapter": null, "chapter_note": "", "x": 533.0, "y": 314.1, "img": "", "img_src": null}, {"n": 131, "id": "frampton-keypad", "sec": "water", "sec_name": "The sea", "color": "#4cc9f0", "title": "Frampton Islands: door with a keypad", "hint": "Frampton Islands off the north-eastern corner of Lummox County, the very top of the map. Get there by water and find the bunker entrance. Keypad code: 3612. It's dark inside, bring a flashlight.", "conf": "confirmed", "chapter": null, "chapter_note": "", "x": 455.8, "y": 245.7, "img": "", "img_src": null}, {"n": 133, "id": "belpoint-yacht", "sec": "water", "sec_name": "The sea", "color": "#4cc9f0", "title": "Belpoint Island: capsized yacht by the south point", "hint": "Belpoint is a narrow island west of Capri, across Capri Sound. Southern tip, the hooked point at the mouth of the bay: a white yacht lies on its side in the shallows. Climb in through the opening in the middle of the hull. Safe: 731997.", "conf": "confirmed", "chapter": null, "chapter_note": "", "x": 250.7, "y": 521.7, "img": "", "img_src": null}, {"n": 135, "id": "keylento-sunken-hotel", "sec": "water", "sec_name": "The sea", "color": "#4cc9f0", "title": "Key Lento: submerged building off the north coast", "hint": "Mariana County, shallow water just off the northern coast of Key Lento. Put on scuba gear, swim inside through the holes in the walls, and check the bathrooms.", "conf": "confirmed", "chapter": null, "chapter_note": "", "x": 418.4, "y": 708.6, "img": "", "img_src": null}, {"n": 136, "id": "platypus-ship", "sec": "water", "sec_name": "The sea", "color": "#4cc9f0", "title": "Millport, cargo port: the Platypus ship from GTA IV", "hint": "Lummox County, Millport, the cargo docks on the eastern waterfront. Landmarks: the Mother Rushwood sculpture and the Millport Harbor stunt jump. Find the big container ship at the dock and go to its stern.", "conf": "confirmed", "chapter": null, "chapter_note": "", "x": 489.5, "y": 295.4, "img": "", "img_src": null}, {"n": 216, "id": "car-jurassic", "sec": "cars", "sec_name": "Cars: where to get them", "color": "#fb8500", "title": "Vapid Montagne XL from Jurassic Park in Millport", "hint": "Millport, the houses by the highway, off the dirt road. The car is on the lawn of a one-story house with a screened porch, a paddling pool and a greenhouse. Use the Slim Jim or smash a window. Register with Moses in Chapter 2 or at a Pay 'n' Spray from Chapter 3.", "conf": "single", "chapter": null, "chapter_note": "", "x": 477.3, "y": 313.5, "img": "", "img_src": null}, {"n": 221, "id": "car-memorial-sanchez", "sec": "cars", "sec_name": "Cars: where to get them", "color": "#fb8500", "title": "Maibatsu Memorial Sanchez bike in Waning Sands", "hint": "Waning Sands, Leonard County: pin on the GTABoss map. Look south of the station.", "conf": "single", "chapter": null, "chapter_note": "", "x": 509.7, "y": 399.5, "img": "", "img_src": null}, {"n": 231, "id": "ult-ganado", "sec": "ultimate", "sec_name": "Ultimate Edition bonuses: where everything is", "color": "#c77dff", "title": "Retro kit for the Ganado", "hint": "Coastal Auto Care shop in Key Lento, fitted for free. On the map: Vehicle > Mod Shops.", "conf": "single", "chapter": 1, "chapter_note": "", "x": 415.6, "y": 718.6, "img": "", "img_src": null}, {"n": 232, "id": "ult-es9", "sec": "ultimate", "sec_name": "Ultimate Edition bonuses: where everything is", "color": "#c77dff", "title": "Jason's personalized Girardi ES9 pistol", "hint": "Any Ammu-Nation, the weapon locker, Variants tab.", "conf": "single", "chapter": 1, "chapter_note": "", "x": 434.2, "y": 700.8, "img": "", "img_src": null}, {"n": 233, "id": "ult-goodtime", "sec": "ultimate", "sec_name": "Ultimate Edition bonuses: where everything is", "color": "#c77dff", "title": "Goodtime Gear clothing", "hint": "Wonder Whale store in Key Lento. On the map: Style > Souvenir & Swimwear.", "conf": "single", "chapter": 1, "chapter_note": "", "x": 420.3, "y": 712.3, "img": "", "img_src": null}, {"n": 234, "id": "ult-willies", "sec": "ultimate", "sec_name": "Ultimate Edition bonuses: where everything is", "color": "#c77dff", "title": "One-Eyed Willie's shop", "hint": "Lake Leonida. On the map: Vehicle > Mod Shops.", "conf": "confirmed", "chapter": 1, "chapter_note": "", "x": 454.3, "y": 335.2, "img": "", "img_src": null}, {"n": 235, "id": "ult-rideout", "sec": "ultimate", "sec_name": "Ultimate Edition bonuses: where everything is", "color": "#c77dff", "title": "Rideout Customs shop", "hint": "Vice City, on the map: Vehicle > Mod Shops. Sources name different districts: Crosstown or Little Cuba.", "conf": "single", "chapter": 1, "chapter_note": "", "x": 485.0, "y": 481.5, "img": "", "img_src": null}, {"n": 236, "id": "ult-stock305", "sec": "ultimate", "sec_name": "Ultimate Edition bonuses: where everything is", "color": "#c77dff", "title": "Stock 305 streetwear store", "hint": "Stockyard. On the map: Style > Casual & Street.", "conf": "single", "chapter": 1, "chapter_note": "", "x": 501.7, "y": 456.8, "img": "../images/ult-stock305.jpg", "img_src": {"name": "GTA Wiki", "url": "https://gta.fandom.com/wiki/File:GTAVI-Stock305-SaySorryBeNice.jpg"}}, {"n": 237, "id": "ult-saras", "sec": "ultimate", "sec_name": "Ultimate Edition bonuses: where everything is", "color": "#c77dff", "title": "Sara's Unisex Salon", "hint": "Hamlet. On the map: Style > Hair & Beauty. From chapter 2 more haircuts appear there.", "conf": "confirmed", "chapter": 1, "chapter_note": "", "x": 431.9, "y": 618.3, "img": "", "img_src": null}, {"n": 238, "id": "ult-electric-fang", "sec": "ultimate", "sec_name": "Ultimate Edition bonuses: where everything is", "color": "#c77dff", "title": "Electric Fang tattoo parlor", "hint": "Stockyard. On the map: Style > Tattoos.", "conf": "confirmed", "chapter": 1, "chapter_note": "", "x": 500.2, "y": 454.5, "img": "", "img_src": null}, {"n": 239, "id": "ult-youngins", "sec": "ultimate", "sec_name": "Ultimate Edition bonuses: where everything is", "color": "#c77dff", "title": "PTT Youngin$ gang hideout", "hint": "Southside, opens after your first visit to the district. On the map: Robberies > Illegal Operations.", "conf": "confirmed", "chapter": 1, "chapter_note": "", "x": 458.4, "y": 569.1, "img": "", "img_src": null}, {"n": 241, "id": "ult-dominator", "sec": "ultimate", "sec_name": "Ultimate Edition bonuses: where everything is", "color": "#c77dff", "title": "Vapid Dominator '67 buggy and a garage", "hint": "Go to the Mud Club with Wyman. Garage: Paradise Garage by Watson Bay.", "conf": "single", "chapter": 2, "chapter_note": "", "x": 387.4, "y": 605.8, "img": "", "img_src": null}], "bounds": {"minX": 128, "minY": 160, "width": 576, "height": 640}, "ui": {"title": "GTA 6 Interactive Easter Eggs Map — LEONIDA", "brand": "Leonida Map", "sub": "spoiler-free pins", "all": "All", "search": "Search map...", "hide_found": "Hide found", "found": "Found", "reset": "Reset", "modern": "Leaflet", "old": "Old-school", "lang_label": "RU", "mark": "Mark as found", "marked": "Found ✓", "open_entry": "Open in leaflet", "chapter": "chapter", "screen": "Screenshot", "empty": "Click any pin on the map to see the spot and spoiler-free hint.", "attr": "Map: <a href=\"https://map.gtadb.org\" target=\"_blank\" rel=\"noopener\">GTA VI Map Tiles (CC BY 4.0)<\/a>", "conf": {"confirmed": "confirmed", "single": "one report", "rumor": "rumor"}}, "entryPrefix": "./#e-"};
+  var W = 3240, H = 3600, B = DATA.bounds, UI = DATA.ui;
+  var stage = document.getElementById("stage"), world = document.getElementById("world"), side = document.getElementById("side");
+  var mq = document.getElementById("mq"), mhide = document.getElementById("mhide"), fcnt = document.getElementById("fcnt");
+  var marks = {};
+  try { marks = JSON.parse(localStorage.getItem("marks") || "{}") || {}; } catch (e) {}
+  function isDone(id) { return !!(marks[id] && marks[id][0]); }
+  function toggleMark(id) {
+    marks[id] = [isDone(id) ? 0 : 1, Date.now()];
+    try { localStorage.setItem("marks", JSON.stringify(marks)); } catch (e) {}
+    syncMarks();
+  }
+  function updateCount() {
+    var c = 0;
+    DATA.pins.forEach(function(p) { if (isDone(p.id)) c++; });
+    fcnt.textContent = UI.found + ": " + c;
+  }
+
+  var scale = 1, minScale = 0.2, maxScale = 4, tx = 0, ty = 0;
+  function clamp() {
+    var sw = stage.clientWidth, sh = stage.clientHeight;
+    var vw = W * scale, vh = H * scale;
+    var pad = 120;
+    if (vw <= sw) tx = (sw - vw) / 2;
+    else tx = Math.min(pad, Math.max(sw - vw - pad, tx));
+    if (vh <= sh) ty = (sh - vh) / 2;
+    else ty = Math.min(pad, Math.max(sh - vh - pad, ty));
+  }
+  function applyTransform() {
+    clamp();
+    world.style.transform = "translate(" + tx + "px," + ty + "px) scale(" + scale + ")";
+    world.style.setProperty("--s", scale);
+  }
+  function fit() {
+    var sw = stage.clientWidth || window.innerWidth, sh = stage.clientHeight || (window.innerHeight - 60);
+    scale = Math.min(sw / W, sh / H) * 0.96;
+    minScale = scale * 0.7;
+    tx = (sw - W * scale) / 2;
+    ty = (sh - H * scale) / 2;
+    applyTransform();
+  }
+  function zoomAt(factor, cx, cy) {
+    var next = Math.min(maxScale, Math.max(minScale, scale * factor));
+    var r = next / scale;
+    tx = cx - (cx - tx) * r;
+    ty = cy - (cy - ty) * r;
+    scale = next;
+    applyTransform();
+  }
+
+  var curSec = "all", curPin = null, pinEls = {};
+  function esc(s) {
+    return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
+  }
+  DATA.pins.forEach(function(p) {
+    var btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = "pin";
+    btn.title = "#" + p.n + " " + p.title;
+    btn.style.left = ((p.x - B.minX) / B.width * W) + "px";
+    btn.style.top = ((p.y - B.minY) / B.height * H) + "px";
+    btn.style.background = p.color;
+    btn.addEventListener("click", function(ev) {
+      ev.stopPropagation();
+      selectPin(p);
+    });
+    world.appendChild(btn);
+    pinEls[p.id] = btn;
+  });
+
+  function selectPin(p) {
+    if (curPin && pinEls[curPin.id]) pinEls[curPin.id].classList.remove("sel");
+    curPin = p;
+    pinEls[p.id].classList.add("sel");
+    side.classList.add("open");
+    renderCard(p);
+  }
+  function renderCard(p) {
+    var done = isDone(p.id);
+    var ch = p.chapter ? " · " + UI.chapter + " " + p.chapter + (p.chapter_note ? " (" + esc(p.chapter_note) + ")" : "") : "";
+    var shot = "";
+    if (p.img) {
+      var cap = p.img_src ? '<div class="cap">' + esc(UI.screen) + ': <a href="' + esc(p.img_src.url) + '" target="_blank" rel="noopener">' + esc(p.img_src.name) + '</a></div>' : '';
+      shot = '<a href="' + esc(p.img) + '" target="_blank"><img class="shot" src="' + esc(p.img) + '" alt=""></a>' + cap;
+    }
+    side.innerHTML =
+      '<div class="card">' +
+      '<div class="card-top"><span class="badge">#' + p.n + ' · ' + esc(p.sec_name) + '</span>' +
+      '<button type="button" class="close-card" id="cclose">✕</button></div>' +
+      '<h2>' + esc(p.title) + '</h2>' +
+      '<div class="meta">' + esc(UI.conf[p.conf] || p.conf) + ch + '</div>' +
+      '<div class="hint">' + esc(p.hint) + '</div>' +
+      shot +
+      '<div class="acts">' +
+      '<button type="button" class="btn-mark' + (done ? ' on' : '') + '" id="cmark">' + esc(done ? UI.marked : UI.mark) + '</button>' +
+      '<a class="btn-link" href="' + esc(DATA.entryPrefix + p.id) + '">' + esc(UI.open_entry) + '</a>' +
+      '</div></div>';
+    document.getElementById("cmark").addEventListener("click", function() { toggleMark(p.id); renderCard(p); });
+    document.getElementById("cclose").addEventListener("click", function() { side.classList.remove("open"); });
+  }
+
+  function syncMarks() {
+    var hide = mhide.checked;
+    var q = mq.value.trim().toLowerCase();
+    DATA.pins.forEach(function(p) {
+      var el = pinEls[p.id];
+      var done = isDone(p.id);
+      el.classList.toggle("done", done);
+      var okSec = (curSec === "all" || p.sec === curSec);
+      var okHide = !(hide && done);
+      var okQ = !q || (p.title + " " + p.hint).toLowerCase().indexOf(q) >= 0;
+      el.style.display = (okSec && okHide && okQ) ? "" : "none";
+    });
+    updateCount();
+  }
+
+  document.querySelectorAll(".fbtn").forEach(function(b) {
+    b.addEventListener("click", function() {
+      document.querySelectorAll(".fbtn").forEach(function(x) { x.classList.remove("on"); });
+      b.classList.add("on");
+      curSec = b.getAttribute("data-sec");
+      syncMarks();
+    });
+  });
+  mq.addEventListener("input", syncMarks);
+  mhide.addEventListener("change", syncMarks);
+
+  // Pan & zoom (mouse + touch)
+  var dragging = false, sx = 0, sy = 0, stx = 0, sty = 0;
+  stage.addEventListener("mousedown", function(e) {
+    if (e.target.closest(".pin") || e.target.closest(".zoomctrl")) return;
+    dragging = true; stage.classList.add("drag");
+    sx = e.clientX; sy = e.clientY; stx = tx; sty = ty;
+  });
+  window.addEventListener("mousemove", function(e) {
+    if (!dragging) return;
+    tx = stx + (e.clientX - sx); ty = sty + (e.clientY - sy);
+    applyTransform();
+  });
+  window.addEventListener("mouseup", function() { dragging = false; stage.classList.remove("drag"); });
+  stage.addEventListener("wheel", function(e) {
+    e.preventDefault();
+    var rect = stage.getBoundingClientRect();
+    zoomAt(e.deltaY < 0 ? 1.18 : 1 / 1.18, e.clientX - rect.left, e.clientY - rect.top);
+  }, { passive: false });
+
+  var pts = [], lastDist = 0;
+  stage.addEventListener("touchstart", function(e) {
+    if (e.target.closest(".pin") || e.target.closest(".zoomctrl")) return;
+    pts = Array.prototype.slice.call(e.touches);
+    if (pts.length === 1) { stx = tx; sty = ty; sx = pts[0].clientX; sy = pts[0].clientY; }
+    if (pts.length === 2) {
+      lastDist = Math.hypot(pts[0].clientX - pts[1].clientX, pts[0].clientY - pts[1].clientY);
+    }
+  }, { passive: true });
+  stage.addEventListener("touchmove", function(e) {
+    if (e.touches.length === 1 && pts.length === 1) {
+      e.preventDefault();
+      tx = stx + (e.touches[0].clientX - sx); ty = sty + (e.touches[0].clientY - sy);
+      applyTransform();
+    } else if (e.touches.length === 2) {
+      e.preventDefault();
+      var d = Math.hypot(e.touches[0].clientX - e.touches[1].clientX, e.touches[0].clientY - e.touches[1].clientY);
+      if (lastDist > 0) {
+        var rect = stage.getBoundingClientRect();
+        var cx = (e.touches[0].clientX + e.touches[1].clientX) / 2 - rect.left;
+        var cy = (e.touches[0].clientY + e.touches[1].clientY) / 2 - rect.top;
+        zoomAt(d / lastDist, cx, cy);
+      }
+      lastDist = d;
+    }
+  }, { passive: false });
+  stage.addEventListener("touchend", function(e) { pts = Array.prototype.slice.call(e.touches); if (pts.length < 2) lastDist = 0; });
+
+  document.getElementById("zin").addEventListener("click", function() { zoomAt(1.3, stage.clientWidth / 2, stage.clientHeight / 2); });
+  document.getElementById("zout").addEventListener("click", function() { zoomAt(1 / 1.3, stage.clientWidth / 2, stage.clientHeight / 2); });
+  document.getElementById("zrst").addEventListener("click", fit);
+  window.addEventListener("resize", applyTransform);
+
+  fit();
+  syncMarks();
+})();
+</script>
+</body>
+</html>

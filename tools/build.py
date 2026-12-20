@@ -305,6 +305,13 @@ def validate(data: dict, strict: bool = False) -> tuple[list[str], list[str]]:
             warnings.append(f"{where}: у картинки нет image_source, на сайт она не попадёт")
         if e.get("image") and not (ROOT / e["image"]).is_file():
             warnings.append(f"{where}: нет файла картинки {e['image']}, в листок не попадёт")
+        if "coords" in e:
+            c = e["coords"]
+            if (not isinstance(c, list) or len(c) != 2
+                    or not all(isinstance(v, (int, float)) and not isinstance(v, bool) for v in c)):
+                errors.append(f"{where}: coords должен быть массивом [x, y] из двух чисел")
+            elif not (128 <= c[0] <= 704 and 160 <= c[1] <= 800):
+                errors.append(f"{where}: coords вне границ карты Леониды ({c[0]}, {c[1]})")
 
     for sec in sections:
         if sec.get("image") and not (ROOT / sec["image"]).is_file():
@@ -556,6 +563,8 @@ def render_html(data: dict, links: dict | None = None, img_prefix: str = "../",
     if has_section(data, "controls"):
         nav.append(lnk("Кнопки", "Управление"))
     nav += [lnk("Версия для печати"), lnk("Файлы", "Скачать PDF"), lnk("Форум"), lnk("Гостевая книга")]
+    if links.get("Карта"):
+        nav.insert(2, f'<a href="{esc(links["Карта"])}" style="color:#00ffcc">Карта</a>')
     if links.get("Другая игра"):
         text, href = links["Другая игра"]
         nav.insert(1, f'<a href="{esc(href)}" style="color:#ffcc00">{esc(text)}</a>')
@@ -1202,9 +1211,10 @@ def render_modern(data: dict, links: dict | None = None, img_prefix: str = "../"
     other = ""
     if links.get("Другая игра"):
         other = f'<a class="game" href="{esc(links["Другая игра"][1])}">{esc(links["Другая игра"][0])}</a>'
+    map_btn = f'<a href="{esc(links["Карта"])}">Карта</a>' if links.get("Карта") else ""
     add('<div class="app">')
     add(f'<header class="hud"><div class="l">Пасхалки {game_of(data)["short"]}<small>выпуск №{meta["issue"]}, {d}.{m}.{y}</small></div>'
-        f'<div class="r"><span class="cnt">{len(numbered)} записей</span>{other}'
+        f'<div class="r"><span class="cnt">{len(numbered)} записей</span>{other}{map_btn}'
         f'<a class="opt" href="{esc(links.get("Печать", "#"))}">Печать</a><a class="opt" href="{esc(links.get("PDF", "#"))}">PDF</a>'
         f'<a class="opt" href="{esc(links.get("Прислать пасхалку", "#"))}">Прислать свою</a>'
         '<a href="#" data-mopen>Отметки</a><a href="index.html">Старый вид</a></div></header>\n')
@@ -1662,6 +1672,15 @@ def cmd_build(args: argparse.Namespace) -> int:
         else:
             print("PDF не собран. HTML для печати готов.")
         print(f"{data['meta']['game']}. Записей: {len(numbered_entries(data))}.")
+    if any(e.get("coords") for e in games[0]["entries"]):
+        import map_page
+        mp = out_dir / "map.html"
+        mp.write_text(map_page.render_map(games[0], lang="ru", map_img="../assets/leonida-map.webp",
+                                          img_prefix="../", modern_href=f"{game_of(games[0])['out']}_{games[0]['meta']['issue']}.html",
+                                          old_href=f"{game_of(games[0])['out']}_{games[0]['meta']['issue']}.html",
+                                          alt_href="#", entry_href_prefix=f"{game_of(games[0])['out']}_{games[0]['meta']['issue']}.html#",
+                                          need_credit=False), encoding="utf-8")
+        print(f"Готово: {mp}")
     return 0
 
 
@@ -1695,6 +1714,7 @@ def write_seo(data: dict) -> None:
 def write_en(data: dict) -> None:
     """Английская версия в docs/en: index.html - современный вид, old.html - старый."""
     import i18n
+    import map_page
     import seo
 
     out = SITE / "en"
@@ -1702,7 +1722,7 @@ def write_en(data: dict) -> None:
     d = i18n.localize(data)
     issues = f"{REPO_URL}/issues"
     links = {"Главная": "./", "Наверх": "#", "Коды": "#cheats", "Пасхалки": "#keys", "Читы": "#cheats", "Машины": "#cars",
-             "Ultimate": "#ultimate", "Кнопки": "#controls", "WAiNK": "#waink", "Версия для печати": "print.html", "Файлы": "print.html",
+             "Ultimate": "#ultimate", "Кнопки": "#controls", "WAiNK": "#waink", "Карта": "map.html", "Версия для печати": "print.html", "Файлы": "print.html",
              "Форум": issues, "Гостевая книга": issues, "Обсудить на форуме": issues, "Прислать пасхалку": f"{issues}/new", "GitHub": REPO_URL}
     desc = (f"{len(d['entries'])} GTA 6 tips: easter eggs, rare cars, cheat codes, WAiNK scans. Where to go and what to press, no spoilers.")
     url = SITE_URL + "en/"
@@ -1722,6 +1742,12 @@ def write_en(data: dict) -> None:
     for topic in seo.TOPICS:
         page = i18n.ui(seo.topic_page_en(topic, data, d, SITE_URL, render_hint))
         (out / f"{seo.EN[topic[0]][0]}.html").write_text(page, encoding="utf-8")
+    (out / "map.html").write_text(
+        map_page.render_map(d, lang="en", map_img="../leonida-map.webp", img_prefix="../",
+                            modern_href="./", old_href="old.html", alt_href="../map.html",
+                            entry_href_prefix="./#e-", need_credit=True),
+        encoding="utf-8",
+    )
 
 
 def for_paper(data: dict) -> dict:
@@ -1793,6 +1819,7 @@ def cmd_site(args: argparse.Namespace) -> int:
         "Машины": "#cars", "Ultimate": "#ultimate",
         "Кнопки": "#controls",
         "WAiNK": "#waink",
+        "Карта": "map.html",
         "Версия для печати": pdf_name,
         "Файлы": pdf_name,
         "Форум": f"{REPO_URL}/issues",
@@ -1828,6 +1855,13 @@ def cmd_site(args: argparse.Namespace) -> int:
     if make_pdf(pm, SITE / "leonida_easter_eggs_modern.pdf"):
         print(f"Готово: {SITE / 'leonida_easter_eggs_modern.pdf'}")
     index.write_text(render_html(data, links=site_links, img_prefix="", need_credit=True), encoding="utf-8")
+    import map_page
+    (SITE / "map.html").write_text(
+        map_page.render_map(data, lang="ru", map_img="leonida-map.webp", img_prefix="",
+                            modern_href="modern.html", old_href="index.html", alt_href="en/map.html",
+                            entry_href_prefix="modern.html#e-", need_credit=True),
+        encoding="utf-8",
+    )
     print(f"Готово: {print_page}")
     write_seo(data)
     for other in others:

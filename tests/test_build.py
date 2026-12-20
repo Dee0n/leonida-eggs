@@ -233,5 +233,22 @@ class EnglishTests(unittest.TestCase):
         self.assertEqual(len(i18n.problems(data)), 1)
 
 
+class MapTests(unittest.TestCase):
+    def test_map_renders_all_coords(self) -> None:
+        import map_page
+        data = build.load_data()
+        html = map_page.render_map(data, lang="ru")
+        with_coords = [e for e in data["entries"] if e.get("coords")]
+        self.assertGreater(len(with_coords), 50)
+        for e in with_coords:
+            self.assertIn(e["id"], html)
+
+    def test_invalid_coords_is_error(self) -> None:
+        data = copy.deepcopy(build.load_data())
+        data["entries"][0]["coords"] = [9999, 9999]
+        errors, _ = build.validate(data)
+        self.assertTrue(any("coords" in err for err in errors))
+
+
 if __name__ == "__main__":
     unittest.main()

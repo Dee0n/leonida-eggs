@@ -130,7 +130,11 @@
         }
       ],
       "added": "2026-11-24",
-      "added_by": "lead"
+      "added_by": "lead",
+      "coords": [
+        429.3,
+        700.5
+      ]
     },
     {
       "id": "tommy-substations",
@@ -217,7 +221,11 @@
         "url": "https://beebom.com/gta-6-easter-eggs/"
       },
       "chapter": 1,
-      "note": "Что это лодка именно Майкла, пишет Beebom; gtascoop считает это слухом."
+      "note": "Что это лодка именно Майкла, пишет Beebom; gtascoop считает это слухом.",
+      "coords": [
+        438.6,
+        685.4
+      ]
     },
     {
       "id": "jason-magazine",
@@ -233,7 +241,11 @@
       ],
       "added": "2026-11-24",
       "added_by": "lead",
-      "kind": "poi"
+      "kind": "poi",
+      "coords": [
+        438.6,
+        684.5
+      ]
     },
     {
       "id": "jason-book",
@@ -250,7 +262,11 @@
       "added": "2026-11-24",
       "added_by": "lead",
       "kind": "poi",
-      "chapter": 1
+      "chapter": 1,
+      "coords": [
+        438.4,
+        684.9
+      ]
     },
     {
       "id": "joystation",
@@ -270,7 +286,11 @@
       ],
       "added": "2026-11-24",
       "added_by": "lead",
-      "kind": "poi"
+      "kind": "poi",
+      "coords": [
+        438.4,
+        684.9
+      ]
     },
     {
       "id": "rx-men",
@@ -312,7 +332,11 @@
         "url": "https://beebom.com/gta-6-easter-eggs/"
       },
       "chapter": 1,
-      "note": "Связь с попугаем Розенберга пишет только Beebom."
+      "note": "Связь с попугаем Розенберга пишет только Beebom.",
+      "coords": [
+        434.6,
+        698.7
+      ]
     },
     {
       "id": "brians-marina",
@@ -328,7 +352,11 @@
       ],
       "added": "2026-11-24",
       "added_by": "lead",
-      "kind": "poi"
+      "kind": "poi",
+      "coords": [
+        432.2,
+        695.1
+      ]
     },
     {
       "id": "toilet-flyer",
@@ -383,7 +411,11 @@
         }
       ],
       "added": "2026-11-24",
-      "added_by": "lead"
+      "added_by": "lead",
+      "coords": [
+        289.5,
+        718.2
+      ]
     },
     {
       "id": "souvenirs",
@@ -419,7 +451,11 @@
       "image_source": {
         "name": "Beebom",
         "url": "https://beebom.com/gta-6-easter-eggs/"
-      }
+      },
+      "coords": [
+        284.9,
+        634.8
+      ]
     },
     {
       "id": "crab-lab",
@@ -447,7 +483,11 @@
       "image_source": {
         "name": "Beebom",
         "url": "https://beebom.com/gta-6-easter-eggs/"
-      }
+      },
+      "coords": [
+        388.2,
+        640.2
+      ]
     },
     {
       "id": "capri-warehouse",
@@ -482,7 +522,11 @@
       ],
       "added": "2026-11-30",
       "added_by": "claude-daily",
-      "kind": "poi"
+      "kind": "poi",
+      "coords": [
+        425.4,
+        715.2
+      ]
     },
     {
       "id": "donnie-trailer",
@@ -503,7 +547,11 @@
       "image_source": {
         "name": "GameRant",
         "url": "https://gamerant.com/grand-theft-auto-6-easter-eggs-gta-4-girl/"
-      }
+      },
+      "coords": [
+        428.2,
+        701.2
+      ]
     },
     {
       "id": "fatal-incursion",
@@ -519,7 +567,11 @@
       ],
       "added": "2026-12-01",
       "added_by": "leonida-eggs-daily",
-      "kind": "poi"
+      "kind": "poi",
+      "coords": [
+        406.0,
+        726.2
+      ]
     },
     {
       "id": "donnie-tower",
@@ -534,7 +586,11 @@
         }
       ],
       "added": "2026-12-01",
-      "added_by": "leonida-eggs-daily"
+      "added_by": "leonida-eggs-daily",
+      "coords": [
+        429.3,
+        700.6
+      ]
     },
     {
       "id": "pelican-notepad",
@@ -601,7 +657,11 @@
       "image_source": {
         "name": "Beebom",
         "url": "https://beebom.com/gta-6-easter-eggs/"
-      }
+      },
+      "coords": [
+        556.7,
+        443.2
+      ]
     },
     {
       "id": "vercetti-mansion",
@@ -622,7 +682,11 @@
       "image_source": {
         "name": "Beebom",
         "url": "https://beebom.com/gta-6-easter-eggs/"
-      }
+      },
+      "coords": [
+        540.3,
+        491.3
+      ]
     },
     {
       "id": "eclipse",
@@ -667,7 +731,11 @@
       "image_source": {
         "name": "Beebom",
         "url": "https://beebom.com/gta-6-easter-eggs/"
-      }
+      },
+      "coords": [
+        491.8,
+        490.8
+      ]
     },
     {
       "id": "russo",
@@ -692,7 +760,11 @@
       "image_source": {
         "name": "Beebom",
         "url": "https://beebom.com/gta-6-free-tank-secret-bunker-location/"
-      }
+      },
+      "coords": [
+        500.9,
+        514.4
+      ]
     },
     {
       "id": "russo-bunker",
@@ -716,7 +788,11 @@
       "image_source": {
         "name": "Beebom",
         "url": "https://beebom.com/gta-6-free-tank-secret-bunker-location/"
-      }
+      },
+      "coords": [
+        516.2,
+        346.2
+      ]
     },
     {
       "id": "collateral",
@@ -777,7 +853,11 @@
       ],
       "added": "2026-11-25",
       "added_by": "claude-daily",
-      "chapter": 1
+      "chapter": 1,
+      "coords": [
+        487.7,
+        497.0
+      ]
     },
     {
       "id": "egg-tower",
@@ -805,7 +885,11 @@
       "image_source": {
         "name": "Beebom",
         "url": "https://beebom.com/gta-6-easter-eggs/"
-      }
+      },
+      "coords": [
+        432.3,
+        585.0
+      ]
     },
     {
       "id": "skunk-ape",
@@ -909,7 +993,11 @@
         "name": "Beebom",
         "url": "https://beebom.com/gta-6-easter-eggs/"
       },
-      "chapter": 2
+      "chapter": 2,
+      "coords": [
+        465.0,
+        419.0
+      ]
     },
     {
       "id": "monument",
@@ -959,7 +1047,11 @@
         "name": "Beebom",
         "url": "https://beebom.com/gta-6-easter-eggs/"
       },
-      "chapter": 2
+      "chapter": 2,
+      "coords": [
+        308.7,
+        419.8
+      ]
     },
     {
       "id": "mini-golf",
@@ -984,7 +1076,11 @@
       "image_source": {
         "name": "Beebom",
         "url": "https://beebom.com/gta-6-easter-eggs/"
-      }
+      },
+      "coords": [
+        503.0,
+        395.2
+      ]
     },
     {
       "id": "mario",
@@ -1012,7 +1108,11 @@
       "image_source": {
         "name": "Beebom",
         "url": "https://beebom.com/gta-6-easter-eggs/"
-      }
+      },
+      "coords": [
+        384.4,
+        281.0
+      ]
     },
     {
       "id": "kalaga",
@@ -1044,7 +1144,11 @@
       ],
       "added": "2026-11-24",
       "added_by": "lead",
-      "chapter": 2
+      "chapter": 2,
+      "coords": [
+        344.7,
+        403.8
+      ]
     },
     {
       "id": "farm-fix-return",
@@ -1070,7 +1174,11 @@
       "added_by": "claude",
       "chapter": 3,
       "chapter_note": "после миссии Buddy...?",
-      "note": "Находка владельца. Условие и место: TechWiser и GTA VI Insider. Код: GTA VI Insider и GTA6.house. В игре не проверялось."
+      "note": "Находка владельца. Условие и место: TechWiser и GTA VI Insider. Код: GTA VI Insider и GTA6.house. В игре не проверялось.",
+      "coords": [
+        475.5,
+        395.1
+      ]
     },
     {
       "id": "tootsie",
@@ -1094,7 +1202,11 @@
       "image_source": {
         "name": "Beebom",
         "url": "https://beebom.com/gta-6-easter-eggs/"
-      }
+      },
+      "coords": [
+        372.5,
+        445.7
+      ]
     },
     {
       "id": "hyde-island",
@@ -1118,7 +1230,11 @@
       "image_source": {
         "name": "Beebom",
         "url": "https://beebom.com/gta-6-easter-eggs/"
-      }
+      },
+      "coords": [
+        432.3,
+        247.7
+      ]
     },
     {
       "id": "tallaloko",
@@ -1158,7 +1274,11 @@
       ],
       "added": "2026-11-24",
       "added_by": "lead",
-      "kind": "poi"
+      "kind": "poi",
+      "coords": [
+        478.9,
+        309.2
+      ]
     },
     {
       "id": "pineapple",
@@ -1270,7 +1390,11 @@
         }
       ],
       "added": "2026-11-24",
-      "added_by": "lead"
+      "added_by": "lead",
+      "coords": [
+        533.0,
+        314.1
+      ]
     },
     {
       "id": "signpost",
@@ -3086,7 +3210,11 @@
       "added": "2026-11-26",
       "added_by": "claude-daily",
       "chapter": 2,
-      "chapter_note": "после открытия мастерской Мозеса"
+      "chapter_note": "после открытия мастерской Мозеса",
+      "coords": [
+        304.3,
+        510.6
+      ]
     },
     {
       "id": "capri-patrol",
@@ -3123,7 +3251,11 @@
         }
       ],
       "added": "2026-11-29",
-      "added_by": "claude-daily"
+      "added_by": "claude-daily",
+      "coords": [
+        307.1,
+        513.3
+      ]
     },
     {
       "id": "bayside-night",
@@ -3138,7 +3270,11 @@
         }
       ],
       "added": "2026-11-29",
-      "added_by": "claude-daily"
+      "added_by": "claude-daily",
+      "coords": [
+        490.6,
+        474.7
+      ]
     },
     {
       "id": "fake-tunnel",
@@ -3154,7 +3290,11 @@
         }
       ],
       "added": "2026-11-29",
-      "added_by": "claude-daily"
+      "added_by": "claude-daily",
+      "coords": [
+        505.7,
+        444.6
+      ]
     },
     {
       "id": "kalaga-keypad",
@@ -3198,7 +3338,11 @@
       "image_source": {
         "name": "Beebom",
         "url": "https://beebom.com/gta-6-free-tank-secret-bunker-location/"
-      }
+      },
+      "coords": [
+        452.8,
+        262.5
+      ]
     },
     {
       "id": "grayson-pet-cemetery",
@@ -3218,7 +3362,11 @@
       ],
       "added": "2026-11-27",
       "added_by": "claude-daily",
-      "note": "2026-12-20: было poi, стало пасхалкой с цепочкой действий; название нейтральное."
+      "note": "2026-12-20: было poi, стало пасхалкой с цепочкой действий; название нейтральное.",
+      "coords": [
+        333.8,
+        299.7
+      ]
     },
     {
       "id": "car-how",
@@ -4605,7 +4753,11 @@
         }
       ],
       "added": "2026-12-01",
-      "added_by": "leonida-eggs-daily"
+      "added_by": "leonida-eggs-daily",
+      "coords": [
+        477.3,
+        313.5
+      ]
     },
     {
       "id": "car-smokescreen-carbon",
@@ -4698,7 +4850,11 @@
         }
       ],
       "added": "2026-12-04",
-      "added_by": "claude"
+      "added_by": "claude",
+      "coords": [
+        509.7,
+        399.5
+      ]
     },
     {
       "id": "car-magma-cliffhanger",
@@ -4814,7 +4970,11 @@
       "image_source": {
         "name": "GTA Wiki",
         "url": "https://gta.fandom.com/wiki/File:OfficialScreenshots-GTAVI-PromotionalWebsite-PortGellhorn-SS1.jpg"
-      }
+      },
+      "coords": [
+        344.7,
+        403.8
+      ]
     },
     {
       "id": "gellhorn-eager-beaver",
@@ -4829,7 +4989,11 @@
         }
       ],
       "added": "2026-12-20",
-      "added_by": "leonida-eggs-daily"
+      "added_by": "leonida-eggs-daily",
+      "coords": [
+        314.1,
+        425.3
+      ]
     },
     {
       "id": "tallaloko-cabin",
@@ -4848,7 +5012,11 @@
         }
       ],
       "added": "2026-11-30",
-      "added_by": "claude-daily"
+      "added_by": "claude-daily",
+      "coords": [
+        452.1,
+        293.3
+      ]
     },
     {
       "id": "belville-cane",
@@ -4901,7 +5069,11 @@
         }
       ],
       "added": "2026-11-30",
-      "added_by": "claude-daily"
+      "added_by": "claude-daily",
+      "coords": [
+        385.2,
+        591.1
+      ]
     },
     {
       "id": "ambrosia-pizza",
@@ -4926,7 +5098,11 @@
       "image_source": {
         "name": "GameRant",
         "url": "https://gamerant.com/gta-6-where-find-breaking-bad-easter-eggs-location/"
-      }
+      },
+      "coords": [
+        405.6,
+        381.4
+      ]
     },
     {
       "id": "ambrosia-roof",
@@ -4942,7 +5118,11 @@
       ],
       "added": "2026-12-01",
       "added_by": "leonida-eggs-daily",
-      "note": "Место и лестница: Dexerto. Время и стул: GTA Scoop со ссылкой на Dexerto."
+      "note": "Место и лестница: Dexerto. Время и стул: GTA Scoop со ссылкой на Dexerto.",
+      "coords": [
+        412.2,
+        384.7
+      ]
     },
     {
       "id": "killtelligence-road",
@@ -4970,7 +5150,11 @@
       "image_source": {
         "name": "GameRant",
         "url": "https://gamerant.com/gta-6-ghost-woman-easter-egg-location-la-llorona/"
-      }
+      },
+      "coords": [
+        425.9,
+        276.9
+      ]
     },
     {
       "id": "weeknd-house",
@@ -5028,7 +5212,11 @@
       "added": "2026-11-28",
       "added_by": "claude",
       "chapter": 3,
-      "chapter_note": "после миссии Here, Kitty Kitty"
+      "chapter_note": "после миссии Here, Kitty Kitty",
+      "coords": [
+        429.4,
+        492.8
+      ]
     },
     {
       "id": "tyrone-rockridge",
@@ -5049,7 +5237,11 @@
       "added": "2026-11-28",
       "added_by": "claude",
       "chapter": 3,
-      "chapter_note": "после миссии Here, Kitty Kitty"
+      "chapter_note": "после миссии Here, Kitty Kitty",
+      "coords": [
+        473.9,
+        480.9
+      ]
     },
     {
       "id": "tyrone-crosstown",
@@ -5070,7 +5262,11 @@
       "added": "2026-11-28",
       "added_by": "claude",
       "chapter": 3,
-      "chapter_note": "после миссии Here, Kitty Kitty"
+      "chapter_note": "после миссии Here, Kitty Kitty",
+      "coords": [
+        490.4,
+        482.8
+      ]
     },
     {
       "id": "tyrone-decor",
@@ -5091,7 +5287,11 @@
       "added": "2026-11-28",
       "added_by": "claude",
       "chapter": 3,
-      "chapter_note": "после миссии Here, Kitty Kitty"
+      "chapter_note": "после миссии Here, Kitty Kitty",
+      "coords": [
+        499.5,
+        445.9
+      ]
     },
     {
       "id": "tyrone-little-cuba",
@@ -5112,7 +5312,11 @@
       "added": "2026-11-28",
       "added_by": "claude",
       "chapter": 3,
-      "chapter_note": "после миссии Here, Kitty Kitty"
+      "chapter_note": "после миссии Here, Kitty Kitty",
+      "coords": [
+        479.9,
+        507.7
+      ]
     },
     {
       "id": "tyrone-salton",
@@ -5133,7 +5337,11 @@
       "added": "2026-11-28",
       "added_by": "claude",
       "chapter": 3,
-      "chapter_note": "после миссии Here, Kitty Kitty"
+      "chapter_note": "после миссии Here, Kitty Kitty",
+      "coords": [
+        466.9,
+        552.4
+      ]
     },
     {
       "id": "tyrone-tequesta",
@@ -5154,7 +5362,11 @@
       "added": "2026-11-28",
       "added_by": "claude",
       "chapter": 3,
-      "chapter_note": "после миссии Here, Kitty Kitty"
+      "chapter_note": "после миссии Here, Kitty Kitty",
+      "coords": [
+        476.8,
+        542.5
+      ]
     },
     {
       "id": "tyrone-vice-dale",
@@ -5175,7 +5387,11 @@
       "added": "2026-11-28",
       "added_by": "claude",
       "chapter": 3,
-      "chapter_note": "после миссии Here, Kitty Kitty"
+      "chapter_note": "после миссии Here, Kitty Kitty",
+      "coords": [
+        464.1,
+        533.2
+      ]
     },
     {
       "id": "decor-shutter",
@@ -5195,7 +5411,11 @@
       "image_source": {
         "name": "GameRant",
         "url": "https://gamerant.com/gta-6-killer-sex-robot-factory-sex-dolls-grand-theft-auto-6/"
-      }
+      },
+      "coords": [
+        505.8,
+        448.5
+      ]
     },
     {
       "id": "electric-fang-arcade",
@@ -5216,7 +5436,11 @@
       "added": "2026-12-20",
       "added_by": "claude-daily",
       "chapter": 2,
-      "chapter_note": "тату-салоны открываются с главы 2"
+      "chapter_note": "тату-салоны открываются с главы 2",
+      "coords": [
+        499.9,
+        454.8
+      ]
     },
     {
       "id": "capri-fountain",
@@ -5241,7 +5465,11 @@
       "image_source": {
         "name": "GameRant",
         "url": "https://gamerant.com/gta-6-where-find-fountain-of-youth-location/"
-      }
+      },
+      "coords": [
+        298.3,
+        514.0
+      ]
     },
     {
       "id": "rialto-garage",
@@ -5258,7 +5486,11 @@
       "added": "2026-12-01",
       "added_by": "leonida-eggs-daily",
       "kind": "poi",
-      "note": "Пишут KeenGamer и TheGamer, но оба пересказывают один пост Synth Potato, поэтому single."
+      "note": "Пишут KeenGamer и TheGamer, но оба пересказывают один пост Synth Potato, поэтому single.",
+      "coords": [
+        528.5,
+        466.6
+      ]
     },
     {
       "id": "braithwaite-doghouse",
@@ -5318,7 +5550,11 @@
       ],
       "added": "2026-11-28",
       "added_by": "claude",
-      "chapter": 1
+      "chapter": 1,
+      "coords": [
+        415.6,
+        718.6
+      ]
     },
     {
       "id": "ult-es9",
@@ -5334,7 +5570,11 @@
       ],
       "added": "2026-11-28",
       "added_by": "claude",
-      "chapter": 1
+      "chapter": 1,
+      "coords": [
+        434.2,
+        700.8
+      ]
     },
     {
       "id": "ult-goodtime",
@@ -5350,7 +5590,11 @@
       ],
       "added": "2026-11-28",
       "added_by": "claude",
-      "chapter": 1
+      "chapter": 1,
+      "coords": [
+        420.3,
+        712.3
+      ]
     },
     {
       "id": "ult-willies",
@@ -5370,7 +5614,11 @@
       ],
       "added": "2026-11-28",
       "added_by": "claude",
-      "chapter": 1
+      "chapter": 1,
+      "coords": [
+        454.3,
+        335.2
+      ]
     },
     {
       "id": "ult-rideout",
@@ -5386,7 +5634,11 @@
       ],
       "added": "2026-11-28",
       "added_by": "claude",
-      "chapter": 1
+      "chapter": 1,
+      "coords": [
+        485.0,
+        481.5
+      ]
     },
     {
       "id": "ult-stock305",
@@ -5407,7 +5659,11 @@
       "image_source": {
         "name": "GTA Wiki",
         "url": "https://gta.fandom.com/wiki/File:GTAVI-Stock305-SaySorryBeNice.jpg"
-      }
+      },
+      "coords": [
+        501.7,
+        456.8
+      ]
     },
     {
       "id": "ult-saras",
@@ -5427,7 +5683,11 @@
       ],
       "added": "2026-11-28",
       "added_by": "claude",
-      "chapter": 1
+      "chapter": 1,
+      "coords": [
+        431.9,
+        618.3
+      ]
     },
     {
       "id": "ult-electric-fang",
@@ -5447,7 +5707,11 @@
       ],
       "added": "2026-11-28",
       "added_by": "claude",
-      "chapter": 1
+      "chapter": 1,
+      "coords": [
+        500.2,
+        454.5
+      ]
     },
     {
       "id": "ult-youngins",
@@ -5467,7 +5731,11 @@
       ],
       "added": "2026-11-28",
       "added_by": "claude",
-      "chapter": 1
+      "chapter": 1,
+      "coords": [
+        458.4,
+        569.1
+      ]
     },
     {
       "id": "ult-k17",
@@ -5499,7 +5767,11 @@
       ],
       "added": "2026-11-28",
       "added_by": "claude",
-      "chapter": 2
+      "chapter": 2,
+      "coords": [
+        387.4,
+        605.8
+      ]
     },
     {
       "id": "ult-classics",
@@ -5603,7 +5875,11 @@
         }
       ],
       "added": "2026-12-02",
-      "added_by": "claude-daily"
+      "added_by": "claude-daily",
+      "coords": [
+        457.8,
+        501.4
+      ]
     },
     {
       "id": "big-house-storage",
@@ -5652,7 +5928,11 @@
         }
       ],
       "added": "2026-12-02",
-      "added_by": "claude-daily"
+      "added_by": "claude-daily",
+      "coords": [
+        393.4,
+        268.8
+      ]
     },
     {
       "id": "moreau-ruins",
@@ -5723,7 +6003,11 @@
         }
       ],
       "added": "2026-12-04",
-      "added_by": "leonida-eggs-daily"
+      "added_by": "leonida-eggs-daily",
+      "coords": [
+        407.2,
+        379.2
+      ]
     },
     {
       "id": "hamlet-trailer",
@@ -5809,7 +6093,11 @@
         }
       ],
       "added": "2026-12-04",
-      "added_by": "leonida-eggs-daily"
+      "added_by": "leonida-eggs-daily",
+      "coords": [
+        370.4,
+        428.3
+      ]
     },
     {
       "id": "washington-beach-parking",
@@ -5867,7 +6155,11 @@
         }
       ],
       "added": "2026-12-04",
-      "added_by": "leonida-eggs-daily"
+      "added_by": "leonida-eggs-daily",
+      "coords": [
+        455.8,
+        245.7
+      ]
     },
     {
       "id": "car-pixel-elegy",
@@ -5954,7 +6246,11 @@
       "added": "2026-12-08",
       "added_by": "claude-daily",
       "chapter": 2,
-      "kind": "poi"
+      "kind": "poi",
+      "coords": [
+        344.7,
+        403.8
+      ]
     },
     {
       "id": "lockup-spider-sign",
@@ -5970,7 +6266,11 @@
       ],
       "added": "2026-12-08",
       "added_by": "claude-daily",
-      "kind": "poi"
+      "kind": "poi",
+      "coords": [
+        410.4,
+        716.8
+      ]
     },
     {
       "id": "sharleen-sale",
@@ -5989,7 +6289,11 @@
         }
       ],
       "added": "2026-12-15",
-      "added_by": "claude"
+      "added_by": "claude",
+      "coords": [
+        441.6,
+        686.2
+      ]
     },
     {
       "id": "jason-stairs",
@@ -6010,7 +6314,11 @@
       "added": "2026-12-15",
       "added_by": "claude",
       "chapter": 2,
-      "chapter_note": "после главы 1"
+      "chapter_note": "после главы 1",
+      "coords": [
+        438.4,
+        684.9
+      ]
     },
     {
       "id": "rad-dads-flyer",
@@ -6030,7 +6338,11 @@
       ],
       "added": "2026-12-15",
       "added_by": "claude",
-      "kind": "poi"
+      "kind": "poi",
+      "coords": [
+        434.4,
+        698.6
+      ]
     },
     {
       "id": "dawson-dam",
@@ -6090,7 +6402,11 @@
       ],
       "added": "2026-12-16",
       "added_by": "leonida-eggs-daily",
-      "chapter": 1
+      "chapter": 1,
+      "coords": [
+        357.4,
+        591.6
+      ]
     },
     {
       "id": "lummox-footpath",
@@ -6121,7 +6437,11 @@
       ],
       "added": "2026-12-15",
       "added_by": "claude",
-      "kind": "poi"
+      "kind": "poi",
+      "coords": [
+        440.9,
+        579.5
+      ]
     },
     {
       "id": "skeeters-bar",
@@ -6141,7 +6461,11 @@
       ],
       "added": "2026-12-15",
       "added_by": "claude",
-      "kind": "poi"
+      "kind": "poi",
+      "coords": [
+        430.8,
+        633.5
+      ]
     },
     {
       "id": "grayson-psychic",
@@ -6194,7 +6518,11 @@
         }
       ],
       "added": "2026-12-15",
-      "added_by": "claude"
+      "added_by": "claude",
+      "coords": [
+        314.0,
+        375.3
+      ]
     },
     {
       "id": "moreau-cabin",
@@ -6213,7 +6541,11 @@
         }
       ],
       "added": "2026-12-15",
-      "added_by": "claude"
+      "added_by": "claude",
+      "coords": [
+        401.0,
+        257.2
+      ]
     },
     {
       "id": "kalaga-flag",
@@ -6296,7 +6628,11 @@
       ],
       "added": "2026-12-14",
       "added_by": "leonida-eggs-daily",
-      "kind": "poi"
+      "kind": "poi",
+      "coords": [
+        489.5,
+        295.4
+      ]
     },
     {
       "id": "belpoint-yacht",
@@ -6315,7 +6651,11 @@
         }
       ],
       "added": "2026-12-15",
-      "added_by": "leonida-eggs-daily"
+      "added_by": "leonida-eggs-daily",
+      "coords": [
+        250.7,
+        521.7
+      ]
     },
     {
       "id": "car-hot-hustler",
@@ -6423,7 +6763,11 @@
         }
       ],
       "added": "2026-12-20",
-      "added_by": "antigravity"
+      "added_by": "antigravity",
+      "coords": [
+        418.4,
+        708.6
+      ]
     },
     {
       "id": "kalaga-treehouse",
@@ -6477,7 +6821,11 @@
       ],
       "added": "2026-12-20",
       "added_by": "antigravity",
-      "kind": "poi"
+      "kind": "poi",
+      "coords": [
+        437.8,
+        536.2
+      ]
     },
     {
       "id": "radio-rhythm-night",

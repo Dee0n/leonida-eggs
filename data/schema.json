@@ -215,6 +215,15 @@
           "chapter_note": {
             "type": "string",
             "description": "уточнение к главе: миссия, время, до какого момента успеть"
+          },
+          "coords": {
+            "type": "array",
+            "minItems": 2,
+            "maxItems": 2,
+            "items": {
+              "type": "number"
+            },
+            "description": "координаты [x, y] на карте Леониды (x: 128..704, y: 160..800)"
           }
         }
       }

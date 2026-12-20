@@ -5,6 +5,7 @@
 
 **Открыть листок:** https://dee0n.github.io/leonida-eggs/ (вид сайта 2005 года, по умолчанию)
 **Современный вид:** https://dee0n.github.io/leonida-eggs/modern.html
+**Интерактивная карта:** https://dee0n.github.io/leonida-eggs/map.html (тайлы: [GTA VI Map Tiles (CC BY 4.0)](https://map.gtadb.org))
 **PDF для печати (A4):** [распечатка в стиле 2005](https://dee0n.github.io/leonida-eggs/leonida_easter_eggs.pdf), [современная](https://dee0n.github.io/leonida-eggs/leonida_easter_eggs_modern.pdf)
 **GTA 5:** [пасхалки, машины, чек-листы и чит-коды](https://dee0n.github.io/leonida-eggs/gta5/), [PDF](https://dee0n.github.io/leonida-eggs/gta5/gta5_easter_eggs.pdf)
 **Нашёл пасхалку:** [прислать](https://github.com/Dee0n/leonida-eggs/issues/new?template=egg.yml)
