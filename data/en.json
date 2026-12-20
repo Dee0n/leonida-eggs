@@ -1622,7 +1622,8 @@
       "title": "Waning Sands: Lake Bonner neighborhood after midnight",
       "hint": "Leonard County, southern Waning Sands: the houses on Mamey Circle around Lake Bonner. Come after midnight. Examine and read in order: south end, behind a house by the wall; north, a garage (shutter or side door); south-west, by the pool. Then the construction site south-west of the neighborhood: SCOOP container next to the bulldozer, cut the lock with the Cut-Off Tool. Finally the house in the north-west, go in through the side door.",
       "note": "The Cut-Off Tool comes from the mission Meet the Heders",
-      "ru": "8cf779d2"
+      "ru": "a63f05b2",
+      "chapter_note": "after mission Meet the Heders; solo only, 00:00 to 05:00"
     },
     "manifest-cave": {
       "title": "Cave by the railway tunnel in Manifest Canyon: a Stranger Things reference",
@@ -1644,6 +1645,41 @@
       "hint": "Ultimate Edition required. Vice City, Stockyard, Coral Avenue, Electric Fang in the Hub Gallery building. Come at night. Inside, interact with the DELUXX arcade machine and wait until the parlor looks normal again. Second visit: after buying something in the parlor, start the machine again and wait for the lobster on screen. Then check Stock 305.",
       "chapter_note": "tattoo parlors open from Chapter 2",
       "ru": "dec3bc94"
+    },
+    "leonida-bay-ruins": {
+      "title": "Leonida Bay: seabed between Mile Zero and Gambit Bay",
+      "hint": "Open water in Leonida Bay, south of the Mariana County coast, roughly 700 m east-southeast of the Keys lighthouse. Take a boat out, put on scuba gear, and dive straight to the bottom.",
+      "ru": "79d41d52"
+    },
+    "keylento-sunken-hotel": {
+      "title": "Key Lento: submerged building off the north coast",
+      "hint": "Mariana County, shallow water just off the northern coast of Key Lento. Put on scuba gear, swim inside through the holes in the walls, and check the bathrooms.",
+      "ru": "c299285f"
+    },
+    "kalaga-treehouse": {
+      "title": "Mount Kalaga: treehouse in the southeast corner",
+      "hint": "Lummox County, southeastern corner of Mount Kalaga National Park. Find the lone treehouse in the woods and take the steps leading down underneath it.",
+      "ru": "7fd35cb1"
+    },
+    "driscoll-tower": {
+      "title": "Downtown: Driscoll Tower skyscraper",
+      "hint": "Vice City, Downtown, on the same block as the Fleeca branch. The main south-side doors next to the Fleeca entrance are open from the start. Walk into the lobby and take the elevator to the top. Bring a parachute.",
+      "ru": "7568d15e"
+    },
+    "vcia-gary-plauche": {
+      "title": "Vice City Airport (VCIA): passerby in a striped polo, Gary Plauche nod",
+      "hint": "Vice City International Airport (VCIA), around the terminals. Look for a man in a white striped polo shirt, white baseball cap, and sunglasses.",
+      "ru": "8eb640f7"
+    },
+    "radio-rhythm-night": {
+      "title": "CircoLoco Records Radio: Michael Bibi's Rhythm of the Night",
+      "hint": "Tune in to CircoLoco Records Radio and wait for Michael Bibi's Rhythm of the Night. Listen closely around the 1:48 mark for a buried audio track beneath the music.",
+      "ru": "872731a0"
+    },
+    "snapmatic-strife": {
+      "title": "ERIS sneaker ad on Snapmatic: Final Fantasy VII reference",
+      "hint": "Open Snapmatic on your phone and scroll the feed until an ERIS sneaker ad pops up. Check the shoe design and read the comments under the post.",
+      "ru": "fa1d8ba0"
     }
   },
   "waink": {

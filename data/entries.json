@@ -498,7 +498,12 @@
       ],
       "added": "2026-12-01",
       "added_by": "leonida-eggs-daily",
-      "kind": "poi"
+      "kind": "poi",
+      "image": "images/donnie-trailer.jpg",
+      "image_source": {
+        "name": "GameRant",
+        "url": "https://gamerant.com/grand-theft-auto-6-easter-eggs-gta-4-girl/"
+      }
     },
     {
       "id": "fatal-incursion",
@@ -682,7 +687,12 @@
       ],
       "added": "2026-11-24",
       "added_by": "lead",
-      "note": "2026-11-27: убран код 030712, его нет в источниках; коды бункеров вынесены в russo-bunker и russo-hatch."
+      "note": "2026-11-27: убран код 030712, его нет в источниках; коды бункеров вынесены в russo-bunker и russo-hatch.",
+      "image": "images/russo.jpg",
+      "image_source": {
+        "name": "Beebom",
+        "url": "https://beebom.com/gta-6-free-tank-secret-bunker-location/"
+      }
     },
     {
       "id": "russo-bunker",
@@ -701,7 +711,12 @@
         }
       ],
       "added": "2026-11-27",
-      "added_by": "claude-daily"
+      "added_by": "claude-daily",
+      "image": "images/russo-bunker.jpg",
+      "image_source": {
+        "name": "Beebom",
+        "url": "https://beebom.com/gta-6-free-tank-secret-bunker-location/"
+      }
     },
     {
       "id": "collateral",
@@ -2989,7 +3004,12 @@
         }
       ],
       "added": "2026-11-26",
-      "added_by": "claude-daily"
+      "added_by": "claude-daily",
+      "image": "images/tallaloko-drain.jpg",
+      "image_source": {
+        "name": "Middle East Gamer",
+        "url": "https://www.middleeastgamer.com/gta-6-ninja-turtles-easter-egg/"
+      }
     },
     {
       "id": "haymarket-lift",
@@ -3004,7 +3024,12 @@
         }
       ],
       "added": "2026-11-26",
-      "added_by": "claude-daily"
+      "added_by": "claude-daily",
+      "image": "images/haymarket-lift.jpg",
+      "image_source": {
+        "name": "GameRant",
+        "url": "https://gamerant.com/gta-6-it-the-clown-easter-egg-secret-location-find/"
+      }
     },
     {
       "id": "sunlite-motel",
@@ -3035,7 +3060,12 @@
         }
       ],
       "added": "2026-11-26",
-      "added_by": "claude-daily"
+      "added_by": "claude-daily",
+      "image": "images/sunlite-motel.jpg",
+      "image_source": {
+        "name": "Beebom",
+        "url": "https://beebom.com/gta-6-scarface-easter-egg-little-friend-smg-location/"
+      }
     },
     {
       "id": "capri-halloween",
@@ -3163,7 +3193,12 @@
         }
       ],
       "added": "2026-11-27",
-      "added_by": "claude-daily"
+      "added_by": "claude-daily",
+      "image": "images/russo-hatch.jpg",
+      "image_source": {
+        "name": "Beebom",
+        "url": "https://beebom.com/gta-6-free-tank-secret-bunker-location/"
+      }
     },
     {
       "id": "grayson-pet-cemetery",
@@ -4712,7 +4747,12 @@
         }
       ],
       "added": "2026-11-30",
-      "added_by": "claude-daily"
+      "added_by": "claude-daily",
+      "image": "images/gloriana-dive.jpg",
+      "image_source": {
+        "name": "GameRant",
+        "url": "https://gamerant.com/gta-6-kraken-location-easter-egg/"
+      }
     },
     {
       "id": "mcclane",
@@ -4881,7 +4921,12 @@
       ],
       "added": "2026-11-30",
       "added_by": "claude-daily",
-      "kind": "poi"
+      "kind": "poi",
+      "image": "images/ambrosia-pizza.jpg",
+      "image_source": {
+        "name": "GameRant",
+        "url": "https://gamerant.com/gta-6-where-find-breaking-bad-easter-eggs-location/"
+      }
     },
     {
       "id": "ambrosia-roof",
@@ -4920,7 +4965,12 @@
         }
       ],
       "added": "2026-12-01",
-      "added_by": "leonida-eggs-daily"
+      "added_by": "leonida-eggs-daily",
+      "image": "images/killtelligence-road.jpg",
+      "image_source": {
+        "name": "GameRant",
+        "url": "https://gamerant.com/gta-6-ghost-woman-easter-egg-location-la-llorona/"
+      }
     },
     {
       "id": "weeknd-house",
@@ -5140,7 +5190,12 @@
         }
       ],
       "added": "2026-11-30",
-      "added_by": "claude-daily"
+      "added_by": "claude-daily",
+      "image": "images/decor-shutter.jpg",
+      "image_source": {
+        "name": "GameRant",
+        "url": "https://gamerant.com/gta-6-killer-sex-robot-factory-sex-dolls-grand-theft-auto-6/"
+      }
     },
     {
       "id": "electric-fang-arcade",
@@ -5181,7 +5236,12 @@
       ],
       "added": "2026-11-30",
       "added_by": "claude-daily",
-      "chapter": 1
+      "chapter": 1,
+      "image": "images/capri-fountain.jpg",
+      "image_source": {
+        "name": "GameRant",
+        "url": "https://gamerant.com/gta-6-where-find-fountain-of-youth-location/"
+      }
     },
     {
       "id": "rialto-garage",
@@ -5701,7 +5761,12 @@
         }
       ],
       "added": "2026-12-04",
-      "added_by": "leonida-eggs-daily"
+      "added_by": "leonida-eggs-daily",
+      "image": "images/manifest-tower.jpg",
+      "image_source": {
+        "name": "GameRant",
+        "url": "https://gamerant.com/gta-6-nancy-garage-lock-up-location-manifest-canyon-cell-tower-code/"
+      }
     },
     {
       "id": "manifest-cave",
@@ -6000,7 +6065,12 @@
       ],
       "added": "2026-12-15",
       "added_by": "leonida-eggs-daily",
-      "note": "Переключение героев похоже на глитч, могут закрыть патчем. Screen Rant предлагает экскаватор."
+      "note": "Переключение героев похоже на глитч, могут закрыть патчем. Screen Rant предлагает экскаватор.",
+      "image": "images/bluegrass-hangar.jpg",
+      "image_source": {
+        "name": "GameRant",
+        "url": "https://gamerant.com/gta-6-hidden-warehouse-weapons-vice-dale-location/"
+      }
     },
     {
       "id": "mill-station-radar",
@@ -6174,12 +6244,16 @@
         {
           "name": "Magic Game World",
           "url": "https://www.magicgameworld.com/gta-6-killer-karen-guide-four-victims-and-lake-bonner-house-location/"
+        },
+        {
+          "name": "VGC",
+          "url": "https://www.videogameschronicle.com/guide/gta-6-killer-karen-mission-guide/"
         }
       ],
       "added": "2026-12-17",
       "added_by": "claude-daily",
       "chapter": 3,
-      "chapter_note": "Cut-Off Tool дают в миссии Meet the Heders"
+      "chapter_note": "после миссии Meet the Heders; только в одиночку, с 00:00 до 05:00"
     },
     {
       "id": "burg-labs",
@@ -6307,6 +6381,142 @@
       ],
       "added": "2026-12-15",
       "added_by": "claude"
+    },
+    {
+      "id": "leonida-bay-ruins",
+      "section": "water",
+      "title": "Залив Леонида: дно между Mile Zero и Gambit Bay",
+      "hint": "Открытая вода в заливе Леонида, южнее берега округа Марианна, примерно в 700 м к востоку-юго-востоку от маяка у Кис. Приплыви на лодке, надень акваланг и ныряй прямо ко дну.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "Middle East Gamer",
+          "url": "https://www.middleeastgamer.com/gta-6-atlantis-location/"
+        },
+        {
+          "name": "Rockstar Intel",
+          "url": "https://rockstarintel.com/gta-vi-players-may-have-discovered-the-lost-city-of-atlantis/"
+        }
+      ],
+      "added": "2026-12-20",
+      "added_by": "antigravity",
+      "image": "images/leonida-bay-ruins.jpg",
+      "image_source": {
+        "name": "Middle East Gamer",
+        "url": "https://www.middleeastgamer.com/gta-6-atlantis-location/"
+      }
+    },
+    {
+      "id": "keylento-sunken-hotel",
+      "section": "water",
+      "title": "Ки-Ленто: затопленное здание у северного берега",
+      "hint": "Округ Марианна, мелководье сразу у северного берега Ки-Ленто. Надень акваланг, заплывай внутрь здания через проломы в стенах и осмотри санузлы.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "U7BUY",
+          "url": "https://www.u7buy.com/blog/gta-6-underwater-discovery-locations/"
+        },
+        {
+          "name": "Duuro",
+          "url": "https://duuro.net/blog/gta-6-underwater-discoveries"
+        }
+      ],
+      "added": "2026-12-20",
+      "added_by": "antigravity"
+    },
+    {
+      "id": "kalaga-treehouse",
+      "section": "north",
+      "title": "Гора Калага: домик на дереве на юго-востоке",
+      "hint": "Округ Ламмокс, юго-восточный угол национального парка «Гора Калага». Найди в лесу одинокий домик на дереве и спустись по ступеням вниз под него.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "GameSpot",
+          "url": "https://www.gamespot.com/articles/gta-6-hidden-bunker-locations/"
+        },
+        {
+          "name": "Games.gg",
+          "url": "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-hidden-bunker-locations-rewards/"
+        }
+      ],
+      "added": "2026-12-20",
+      "added_by": "antigravity"
+    },
+    {
+      "id": "driscoll-tower",
+      "section": "city",
+      "title": "Даунтаун: небоскрёб Driscoll Tower",
+      "hint": "Вайс-Сити, Даунтаун, в одном квартале с отделением Fleeca. Главные двери с южной стороны рядом со входом в Fleeca открыты сразу. Зайди в лобби и поднимись на лифте на самый верх. Захвати парашют.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "Dexerto",
+          "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/driscoll-tower/"
+        }
+      ],
+      "added": "2026-12-20",
+      "added_by": "antigravity"
+    },
+    {
+      "id": "vcia-gary-plauche",
+      "section": "city",
+      "title": "Аэропорт Вайс-Сити (VCIA): прохожий в полосатом поло, отсылка к Гэри Плаше",
+      "hint": "Аэропорт Вайс-Сити (VCIA), у терминалов. Ищи мужчину в белом полосатом поло, белой кепке и тёмных очках.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "Notebookcheck",
+          "url": "https://www.notebookcheck.net/GTA-6-Players-discover-Easter-egg-referencing-a-real-US-crime-or-do-they.1473863.0.html"
+        },
+        {
+          "name": "Rockstar Intel",
+          "url": "https://rockstarintel.com/gta-vi-players-think-rockstar-referenced-a-real-life-airport-shooting/"
+        }
+      ],
+      "added": "2026-12-20",
+      "added_by": "antigravity",
+      "kind": "poi"
+    },
+    {
+      "id": "radio-rhythm-night",
+      "section": "phone",
+      "title": "Радио CircoLoco Records: трек Michael Bibi «Rhythm of the Night»",
+      "hint": "Включи станцию CircoLoco Records Radio и дождись трека Michael Bibi «Rhythm of the Night». Прислушайся на отметке 1:48: под музыкой спрятана дорожка.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "IGN",
+          "url": "https://www.ign.com/articles/gta-6-hidden-message-easter-egg-radio-circoloco-records-rhythm-of-the-night"
+        },
+        {
+          "name": "Dexerto",
+          "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/hidden-radio-message-rhythm-of-the-night/"
+        }
+      ],
+      "added": "2026-12-20",
+      "added_by": "antigravity"
+    },
+    {
+      "id": "snapmatic-strife",
+      "section": "phone",
+      "title": "Реклама кроссовок ERIS в Snapmatic: отсылка к Final Fantasy VII",
+      "hint": "Открой Snapmatic в телефоне и листай ленту, пока не попадётся реклама кроссовок ERIS. Осмотри модель и почитай комментарии под постом.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "Dexerto",
+          "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/final-fantasy-7-shoes/"
+        },
+        {
+          "name": "Every Easter Egg",
+          "url": "https://everyeasteregg.com/egg/black-and-red-sneaker-design"
+        }
+      ],
+      "added": "2026-12-20",
+      "added_by": "antigravity",
+      "kind": "poi"
     }
   ]
 }
