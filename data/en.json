@@ -355,9 +355,10 @@
       "ru": "2474311b"
     },
     "grayson-pet-cemetery": {
-      "title": "Pet cemetery near Grayson: Stephen King's Pet Sematary",
-      "hint": "Lummox County, the woods south of Grayson, next to State Route 73. Find the small graves around the altar and scan the altar with WAiNK.",
-      "ru": "6771d350"
+      "title": "Grayson: Benson Real Estate at night and the woods to the south",
+      "hint": "Lummox County, Grayson. Spot the black cat in town twice: by the first store on the main road, behind the Pay 'n' Spray and gas station, or on the path up the slope. Then at night, after 9 PM, go into Benson Real Estate northeast of the bait shop. Scan the item under the desk with WAiNK. On the way out, follow the cat into the woods to the south, by State Route 73. Light the remaining candles at the altar.",
+      "note": "2026-12-20: was a point of interest, now an easter egg with a chain of steps; neutral title.",
+      "ru": "f7b2abae"
     },
     "car-how": {
       "title": "How to keep a car",
@@ -1637,6 +1638,12 @@
       "title": "Gertrude the poodle's doghouse in Capri: Braithwaite Manor from RDR 2",
       "hint": "Western tip of Capri, end of Coconut Cove Ct, a yellow villa with a car out front. Walk past the house and garage into the back garden facing the gulf; the doghouse is past the pool and the bar. A small wooden ramp on its side lets you climb onto the roof.",
       "ru": "abecbb5f"
+    },
+    "electric-fang-arcade": {
+      "title": "Stockyard, Electric Fang: the arcade machine at night",
+      "hint": "Ultimate Edition required. Vice City, Stockyard, Coral Avenue, Electric Fang in the Hub Gallery building. Come at night. Inside, interact with the DELUXX arcade machine and wait until the parlor looks normal again. Second visit: after buying something in the parlor, start the machine again and wait for the lobster on screen. Then check Stock 305.",
+      "chapter_note": "tattoo parlors open from Chapter 2",
+      "ru": "dec3bc94"
     }
   },
   "waink": {

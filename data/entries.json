@@ -3168,18 +3168,22 @@
     {
       "id": "grayson-pet-cemetery",
       "section": "north",
-      "kind": "poi",
-      "title": "Кладбище животных у Грейсона: «Кладбище домашних животных» Стивена Кинга",
-      "hint": "Округ Ламмокс, лес к югу от Грейсона, рядом с State Route 73. Найди могилки вокруг алтаря и отсканируй алтарь в WAiNK.",
-      "confidence": "single",
+      "title": "Грейсон: Benson Real Estate ночью и лес к югу",
+      "hint": "Округ Ламмокс, Грейсон. Найди в городке чёрного кота дважды: у первого магазина на главной дороге, за Pay 'n' Spray с заправкой или на тропе вверх по склону. Потом ночью, после 21:00, зайди в Benson Real Estate северо-восточнее магазина наживки. Отсканируй в WAiNK предмет под столом. На выходе иди за котом в лес к югу, к State Route 73. Там зажги оставшиеся свечи у алтаря.",
+      "confidence": "confirmed",
       "sources": [
         {
           "name": "GTAside",
           "url": "https://gtaside.com/tips/gta6/easter-eggs/"
+        },
+        {
+          "name": "Gfinity",
+          "url": "https://www.gfinityesports.com/article/gta-6-pet-cemetery-easter-egg-unlock-zombie-deer-tattoo"
         }
       ],
       "added": "2026-11-27",
-      "added_by": "claude-daily"
+      "added_by": "claude-daily",
+      "note": "2026-12-20: было poi, стало пасхалкой с цепочкой действий; название нейтральное."
     },
     {
       "id": "car-how",
@@ -5137,6 +5141,27 @@
       ],
       "added": "2026-11-30",
       "added_by": "claude-daily"
+    },
+    {
+      "id": "electric-fang-arcade",
+      "section": "city",
+      "title": "Сток-ярд, Electric Fang: аркадный автомат ночью",
+      "hint": "Нужна Ultimate Edition. Vice City, Сток-ярд, Coral Avenue, салон Electric Fang в здании Hub Gallery. Приходи ночью. Внутри нажми взаимодействие у автомата DELUXX и подожди, пока салон снова станет обычным. Второй заход: после покупки в салоне снова включи автомат и жди лобстера на экране. Потом загляни в Stock 305.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "PlayStation LifeStyle",
+          "url": "https://www.playstationlifestyle.net/2026/12/15/gta-6-bizarre-tattoo-shop-unexpected-surprise"
+        },
+        {
+          "name": "T-Pose Gaming",
+          "url": "https://tposegaming.com/gta-6-secret-tattoo/"
+        }
+      ],
+      "added": "2026-12-20",
+      "added_by": "claude-daily",
+      "chapter": 2,
+      "chapter_note": "тату-салоны открываются с главы 2"
     },
     {
       "id": "capri-fountain",
