@@ -3,7 +3,7 @@
     "title": "ЛЕОНИДА",
     "subtitle": "ЛИСТОК ПАСХАЛОК",
     "issue": 2,
-    "date": "2026-12-20",
+    "date": "2026-12-21",
     "game": "Grand Theft Auto VI",
     "news_title": "Что нового в выпуске №2 (с 24.11)",
     "news": [
@@ -3585,17 +3585,22 @@
     {
       "id": "car-hogstars",
       "section": "cars",
-      "title": "Challenger в здании Hog Stars (Амброзия)",
-      "hint": "Округ Леонард, Амброзия: здание с вывеской Hog Stars, внутри охрана. Лучше зайти тихо через крышу.",
-      "confidence": "single",
+      "title": "Gauntlet Devil's Rope в гараже Hog Stars (Амброзия)",
+      "hint": "Амброзия, Acacia St: гараж Hog Stars за автомойкой Big Joe's, Pay 'n' Spray чуть южнее. Внутри байкеры. Залезь на крышу по лестнице или с мусорного бака и спрыгни в открытый люк в мастерскую. Key Cloner не нужен, трекера нет: регистрируй у Moses в Порт-Геллхорне (с главы 2) или в Pay 'n' Spray (с главы 3).",
+      "confidence": "confirmed",
       "sources": [
         {
           "name": "DETONATED",
           "url": "https://detonated.com/gta-6-best-car-locations/"
+        },
+        {
+          "name": "Player.One",
+          "url": "https://www.player.one/gta-6-players-can-find-secret-bulletproof-muscle-car-hidden-inside-biker-garage-164775"
         }
       ],
       "added": "2026-11-27",
-      "added_by": "lead"
+      "added_by": "lead",
+      "note": "2026-12-21: уточнены модель и вход по Player.One; DETONATED называет машину Challenger."
     },
     {
       "id": "car-nfs",
@@ -4015,6 +4020,31 @@
       ],
       "added": "2026-11-29",
       "added_by": "claude"
+    },
+    {
+      "id": "car-1010-cheetah",
+      "section": "cars",
+      "title": "1010 Cheetah: пять муралов 1010 и гараж Southside Storage в Salton",
+      "hint": "Глава 3: сначала открой пост про 1010 в Snapmatic, без него фото не засчитаются. Снимай камерой телефона (не WAiNK) с метки 1010: крыша Parlor Apartments (Rockridge), крыши Piker Financial Center и New Quay Plaza (Даунтаун), Barlow St у бара Effluvia (Ocean Beach), станция Crosstown на NE 2nd Ave, когда поезд стоит. Потом юг Salton: Southside Storage севернее Slator Towing, код 1010.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "PowerPyx",
+          "url": "https://powerpyx.com/gta-6-all-1010-mural-locations"
+        },
+        {
+          "name": "KeenGamer",
+          "url": "https://www.keengamer.com/articles/guides/gta-6-all-5-1010-mural-locations-and-cheetah-garage-code/"
+        },
+        {
+          "name": "The Tab",
+          "url": "https://thetab.com/2026/12/14/the-three-hardest-cars-to-find-in-gta-6-that-are-totally-worth-the-effort"
+        }
+      ],
+      "added": "2026-12-21",
+      "added_by": "claude",
+      "chapter": 3,
+      "chapter_note": "пост в Snapmatic позже пропадает, не тяни"
     },
     {
       "id": "car-black-emerus",

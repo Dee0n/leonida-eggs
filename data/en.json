@@ -418,9 +418,10 @@
       "ru": "befb2f4d"
     },
     "car-hogstars": {
-      "title": "Challenger in the Hog Stars building (Ambrosia)",
-      "hint": "Leonard County, Ambrosia: the building with the Hog Stars sign, guards inside. Better to sneak in through the roof.",
-      "ru": "a3b6201e"
+      "title": "Devil's Rope Gauntlet in the Hog Stars garage (Ambrosia)",
+      "hint": "Ambrosia, Acacia St: Hog Stars garage behind Big Joe's Car Wash, Pay 'n' Spray just south. Bikers inside. Climb onto the roof by the ladder or a dumpster and drop through the open skylight into the workshop. No Key Cloner, no tracker: register it with Moses in Port Gellhorn (from chapter 2) or at Pay 'n' Spray (from chapter 3).",
+      "note": "2026-12-21: model and entry refined per Player.One; DETONATED calls the car a Challenger.",
+      "ru": "e026f536"
     },
     "car-nfs": {
       "title": "The Need for Speed car in Peacock Estates",
@@ -1680,6 +1681,12 @@
       "title": "ERIS sneaker ad on Snapmatic: Final Fantasy VII reference",
       "hint": "Open Snapmatic on your phone and scroll the feed until an ERIS sneaker ad pops up. Check the shoe design and read the comments under the post.",
       "ru": "fa1d8ba0"
+    },
+    "car-1010-cheetah": {
+      "title": "1010 Cheetah: five 1010 murals and the Southside Storage garage in Salton",
+      "hint": "Chapter 3: open the 1010 post in Snapmatic first, or the photos won't count. Shoot with the phone camera (not WAiNK) from the 1010 mark: Parlor Apartments roof (Rockridge), Piker Financial Center and New Quay Plaza roofs (Downtown), Barlow St by Effluvia bar (Ocean Beach), Crosstown station on NE 2nd Ave while the train is stopped. Then south Salton: Southside Storage north of Slator Towing, code 1010.",
+      "chapter_note": "the Snapmatic post disappears later, don't wait",
+      "ru": "c16dcd37"
     }
   },
   "waink": {
