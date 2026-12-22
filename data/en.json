@@ -92,8 +92,8 @@
     },
     "dexter": {
       "title": "Dexter Morgan's apartment: Trinity Apartments",
-      "hint": "Washington Island, next to the Top Fun Drones store. You can't get inside, climb to the roof.",
-      "ru": "7d135eb4"
+      "hint": "Washington Island, next to the Top Fun Drones store. You can't get inside, climb to the roof. The Lure Predator L35P boat, a lookalike of the Slice of Life, is docked nearby.",
+      "ru": "394d7be3"
     },
     "vercetti-mansion": {
       "title": "Tommy Vercetti's mansion on Starfish Island",
@@ -1509,8 +1509,8 @@
     },
     "dawson-dam": {
       "title": "Mount Kalaga: the control building at Dawson Dam",
-      "hint": "Lummox County, Kalaga Reservoir, the small building on the slope by the water. Come without your partner. The door is locked: climb onto the roof and drop through the open hatch. Set the panel to LOW and pull the lever. Sleep for 6-7 in-game days and come back to the south-west bank, south of the dam.",
-      "ru": "c54660b2"
+      "hint": "Lummox County, Kalaga Reservoir, the small building on the slope by the water. Come without your partner. The door is locked: climb the fence and the yellow generator onto the roof and drop through the open hatch. Set the panel to LOW and pull the lever. Sleep for 5-7 in-game days and come back to the south-west bank, south of the dam.",
+      "ru": "4d4c98c8"
     },
     "burg-labs": {
       "title": "The sea around the Keys: five yellow platforms",
@@ -1687,6 +1687,31 @@
       "hint": "Chapter 3: open the 1010 post in Snapmatic first, or the photos won't count. Shoot with the phone camera (not WAiNK) from the 1010 mark: Parlor Apartments roof (Rockridge), Piker Financial Center and New Quay Plaza roofs (Downtown), Barlow St by Effluvia bar (Ocean Beach), Crosstown station on NE 2nd Ave while the train is stopped. Then south Salton: Southside Storage north of Slator Towing, code 1010.",
       "chapter_note": "the Snapmatic post disappears later, don't wait",
       "ru": "c16dcd37"
+    },
+    "gloriana-arcade": {
+      "title": "Seabed off Gloriana Key: The Wizard's Ruin arcade machine from GTA Online",
+      "hint": "South-east of Gloriana Key, slightly south-west of the spot in the entry about the deep water off this island. Park the boat by the green buoy, put on scuba gear and dive. The bottom slopes: stay close to it and follow the slope down.",
+      "ru": "0a4d9c37"
+    },
+    "bobcat-deep": {
+      "title": "Bobcat Key: deep water north-west of Watson Bay",
+      "hint": "West coast, open water off Bobcat Key, north-west of Watson Bay, Mariana County. The spot is on the map. Take a boat out by day, put on scuba gear and dive straight down. Bring a flashlight: it's dark down there.",
+      "ru": "e8f9ad5f"
+    },
+    "millport-musical-road": {
+      "title": "Millport, I-297: the musical road with a GTA III tune",
+      "hint": "Interstate 297 south of Millport, near Exit 1, look for the WE GOT IT! billboard. Turn the radio off and drive west in the far left lane. Keep your left wheels on the rumble strips by the yellow line at about 70 mph. If it doesn't work, drive over them in the opposite direction.",
+      "ru": "ec4c1fcc"
+    },
+    "car-cotton-candy": {
+      "title": "Pink Albany Cotton Candy Devanity '59 in Waning Sands",
+      "hint": "Leonard County, the very south end of Waning Sands, the pink house. Climb the lattice gate, there are guards on the grounds. The garage side door is by the green hose and bin, open it with the Snap Gun. The car has an alarm and a standard tracker. Register it at a Pay 'n' Spray after the Welcome to Vice City mission.",
+      "ru": "5f1816cf"
+    },
+    "car-comet-hardtop": {
+      "title": "Hardtop Pfister Comet S2 at Gellhorn Raceway",
+      "hint": "South of Port Gellhorn. Do the introduction and the Keep It PG series, then wait for the Supercars races. Look at the drag strip start line on a supercar day or by the FUPO Auto Parts trailer. The right one has a folding roof in body color. Not there? Drive off and come back, or sleep a day. Check it in WAiNK: you may need the Key Cloner.",
+      "ru": "4b814cce"
     }
   },
   "waink": {
