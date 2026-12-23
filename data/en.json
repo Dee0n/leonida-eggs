@@ -1712,6 +1712,66 @@
       "title": "Hardtop Pfister Comet S2 at Gellhorn Raceway",
       "hint": "South of Port Gellhorn. Do the introduction and the Keep It PG series, then wait for the Supercars races. Look at the drag strip start line on a supercar day or by the FUPO Auto Parts trailer. The right one has a folding roof in body color. Not there? Drive off and come back, or sleep a day. Check it in WAiNK: you may need the Key Cloner.",
       "ru": "4b814cce"
+    },
+    "keylento-christmas-house": {
+      "title": "Key Lento, Sunset Drive: the Christmas House",
+      "hint": "Key Lento, north shore, Sunset Drive, a red-and-white striped house on stilts across from the Nifty Threads store. About 800 m south-west of Jason's house, past the Badger R&D tower. Scan the house and the boat on the trailer in WAiNK, then walk round the yard, aim at the poodle and pick Study. The lights are on only at night, the scans work at any time.",
+      "ru": "62a89f89"
+    },
+    "love-fist-poster": {
+      "title": "Key Lento, Rusty Anchor bar: Love Fist poster from Vice City",
+      "hint": "North of Key Lento, the Rusty Anchor bar. Go inside, find the 1986 tour poster on the wall and read the list of cities.",
+      "ru": "0283d336"
+    },
+    "banshee-showroom": {
+      "title": "Southside, Sunrise Premium Autos: the blue Banshee from GTA III",
+      "hint": "North of Southside, El Joven Boulevard, the Sunrise Premium Autos showroom. You need the Key Cloner from the mission Clonin' Keys, Makin' Gs. Save, walk up to the blue Banshee with the white stripe, pick Clone Key and drive straight out through the window, not the doors. A Banshee from the street doesn't count.",
+      "ru": "45d20a61"
+    },
+    "peewees-billboards": {
+      "title": "Belville, Peewees diner: four billboards around the state",
+      "hint": "Scan the billboards in WAiNK. Balsero, between US 10 and US 35, north-west of Randy's dealership. North Mariana County, US 82, on the median near Big Pine. Waning Sands, SR 27, east side. Lummox County, US 628 north of the SR 73 junction. The covered letters spell BELVILLE. Then go to Peewees in Belville and talk to the manager.",
+      "ru": "0d7438fa"
+    },
+    "lummox-mushroom": {
+      "title": "Lummox County, metal mushrooms: The Last of Us reference",
+      "hint": "Lummox County, a fenced yard with huge metal mushrooms north-west of the North Kalaga Bridge. Climb the fence by the road. Under the biggest mushroom look for an opening in the stem and take the ladder up.",
+      "ru": "bf31d167"
+    },
+    "game-horde-shelf": {
+      "title": "Port Gellhorn, Game Horde store: a joke about The Last of Us remasters",
+      "hint": "Port Gellhorn, the Game Horde electronics store, headphones icon on the map. Find the shelf of JoySystem games by the consoles and read the spines at the end of the row.",
+      "ru": "67465f3c"
+    },
+    "kalaga-waterfall": {
+      "title": "Mount Kalaga: the waterfall by the wooden footbridge",
+      "hint": "Mount Kalaga National Park, south-west of the reservoir, near Forest Mill Rd. Stand on the wooden footbridge by the falls, drop into the water and swim towards the lights under the bridge. Climb onto the rock ledge by the surfboards and check the far end.",
+      "ru": "43c8d17f"
+    },
+    "lovers-lookout": {
+      "title": "Grayson, Lovers Lookout: the well by the path",
+      "hint": "South-west Lummox County, near Grayson, the Lovers Lookout viewpoint. Go through the white gate and follow the ribbons up. Use the prompt at the well on the way. Bring your partner along.",
+      "ru": "b5ea500b"
+    },
+    "emerald-telescope": {
+      "title": "Emerald Springs: the telescope at the lookout",
+      "hint": "Kelly County, Emerald Springs, the roadside lookout. Walk up to the telescope and look through it.",
+      "ru": "7ea5213e"
+    },
+    "riquezas-shack": {
+      "title": "Riquezas Keys: the shack by the radar dome",
+      "hint": "The Riquezas Keys, by boat west of Mile Zero Air Station. Land north-east of the white radar dome and look for a fenced yard with graffiti and plastic flamingos. Go into the shack and check the wall behind the table. You can shoot the flamingos.",
+      "ru": "6d1fe139"
+    },
+    "car-spiderweb-coquette": {
+      "title": "Red Invetero Spiderweb Coquette in a garage on Key Lento",
+      "hint": "North-east Key Lento, Dolphin Drive, a house on stilts with a manatee statue at the entrance. Take the side stairs up; the code is the date on the photo by the fridge: 092319. Go down to the garage at the back by the water and enter it on the keypad. The car is unlocked, with a standard tracker. Register it at Pay 'n' Spray.",
+      "ru": "fddcbb09"
+    },
+    "car-gentrifier-comet": {
+      "title": "Yellow Pfister Gentrifier Comet outside the motel in Salton",
+      "hint": "First throw a painted egg from the tallest tower north of Hamlet. Then clear the Kitty Litter lab in the big building in Salton. Leave, sleep for a day and come back: the car is parked outside that building. It has an alarm but no tracker.",
+      "ru": "30f70da9"
     }
   },
   "waink": {

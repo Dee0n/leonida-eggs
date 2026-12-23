@@ -3,7 +3,7 @@
     "title": "ЛЕОНИДА",
     "subtitle": "ЛИСТОК ПАСХАЛОК",
     "issue": 2,
-    "date": "2026-12-22",
+    "date": "2026-12-23",
     "game": "Grand Theft Auto VI",
     "news_title": "Что нового в выпуске №2 (с 24.11)",
     "news": [
@@ -6424,6 +6424,50 @@
       ]
     },
     {
+      "id": "keylento-christmas-house",
+      "section": "keys",
+      "title": "Ки-Ленто, Sunset Drive: рождественский дом",
+      "hint": "Ки-Ленто, северный берег, Sunset Drive, дом на сваях в красно-белую полоску, напротив магазина Nifty Threads. От дома Джейсона около 800 м на юго-запад, мимо вышки Badger R&D. Сканируй в WAiNK дом и катер на прицепе, потом обойди двор: наведись на пуделя и нажми Study. Огни горят только ночью, для сканов подходит любое время.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "Techloy",
+          "url": "https://www.techloy.com/gta-6-christmas-house-location-snow/"
+        },
+        {
+          "name": "VGTimes",
+          "url": "https://vgtimes.com/cheats/177334-gta-6-easter-eggs.html"
+        },
+        {
+          "name": "GTA6Map.city",
+          "url": "https://gta6map.city/secrets/key-lento-festive-poodle/"
+        }
+      ],
+      "added": "2026-12-23",
+      "added_by": "claude-daily",
+      "kind": "poi"
+    },
+    {
+      "id": "love-fist-poster",
+      "section": "keys",
+      "title": "Ки-Ленто, бар Rusty Anchor: афиша Love Fist из Vice City",
+      "hint": "Север Ки-Ленто, бар Rusty Anchor. Зайди внутрь и найди на стене афишу тура 1986 года, прочитай список городов.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "VGTimes",
+          "url": "https://vgtimes.com/cheats/177334-gta-6-easter-eggs.html"
+        },
+        {
+          "name": "MeowDB",
+          "url": "https://meowdb.com/gta6/easter-eggs"
+        }
+      ],
+      "added": "2026-12-23",
+      "added_by": "claude-daily",
+      "kind": "poi"
+    },
+    {
       "id": "dawson-dam",
       "section": "north",
       "title": "Гора Калага: диспетчерская у плотины Dawson Dam",
@@ -6635,11 +6679,15 @@
       "section": "north",
       "title": "Гора Калага: турист с флагом на тропе",
       "hint": "Тропа на гору Калага. Найди туриста с американским флагом, забери флаг и донеси до вершины. Воткни его там.",
-      "confidence": "single",
+      "confidence": "confirmed",
       "sources": [
         {
           "name": "Vice City DB",
           "url": "https://vicecitydb.org/easter-eggs"
+        },
+        {
+          "name": "GTA6Map.city",
+          "url": "https://gta6map.city/secrets/kalaga-flag-fireworks/"
         }
       ],
       "added": "2026-12-15",
@@ -6852,6 +6900,45 @@
       "added_by": "claude-daily"
     },
     {
+      "id": "car-spiderweb-coquette",
+      "section": "cars",
+      "title": "Красный Invetero Spiderweb Coquette в гараже на Ки-Ленто",
+      "hint": "Северо-восток Ки-Ленто, Dolphin Drive, дом на сваях со статуей ламантина у входа. Поднимись по боковой лестнице, код - дата на фото у холодильника: 092319. Спустись к гаражу сзади, у воды, и введи его на кейпаде. Машина открыта, трекер обычный. Регистрируй в Pay 'n' Spray.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "GTA Intel",
+          "url": "https://gtaintel.com/news/spiderweb-coquette-location-and-garage-code-in-gta-6"
+        },
+        {
+          "name": "gameta.gg",
+          "url": "https://gameta.gg/gta6/vehicles/spiderweb-coquette/"
+        },
+        {
+          "name": "GTA6Map.city",
+          "url": "https://gta6map.city/secrets/key-lento-party-house-garage-092319-spiderweb-coquette/"
+        }
+      ],
+      "added": "2026-12-23",
+      "added_by": "claude-daily"
+    },
+    {
+      "id": "car-gentrifier-comet",
+      "section": "cars",
+      "title": "Жёлтый Pfister Gentrifier Comet у мотеля в Salton",
+      "hint": "Сначала брось крашеное яйцо с самой высокой вышки севернее Хэмлета. Потом зачисти лабораторию Kitty Litter в большом доме в Salton. Уйди, проспи день и вернись: машина стоит снаружи у этого дома. Есть сигнализация, трекера нет.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "GTA6Map.city",
+          "url": "https://gta6map.city/secrets/gentrifier-comet-salton/"
+        }
+      ],
+      "added": "2026-12-23",
+      "added_by": "claude-daily",
+      "note": "gameta.gg подтверждает машину и мотель в Salton, порядок действий есть только у GTA6Map.city, поэтому single: https://gameta.gg/gta6/vehicles/gentrifier-comet/"
+    },
+    {
       "id": "leonida-bay-ruins",
       "section": "water",
       "title": "Залив Леонида: дно между Mile Zero и Gambit Bay",
@@ -6919,6 +7006,29 @@
       ]
     },
     {
+      "id": "riquezas-shack",
+      "section": "water",
+      "title": "Riquezas Keys: лачуга у радиолокационного купола",
+      "hint": "Острова Riquezas Keys, на лодке к западу от Mile Zero Air Station. Высадись северо-восточнее белого купола радара, ищи огороженный двор с граффити и пластиковыми фламинго. Зайди в лачугу, осмотри стену за столом. По фламинго можно стрелять.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "Dexerto",
+          "url": "https://www.dexerto.com/wikis/gta-6/npc-encounters/cults-and-weirdos/birds-aren-t-real-shrine/"
+        },
+        {
+          "name": "GTA6Map.city",
+          "url": "https://gta6map.city/secrets/riquezas-bird-shrine/"
+        },
+        {
+          "name": "VGTimes",
+          "url": "https://vgtimes.com/cheats/177334-gta-6-easter-eggs.html"
+        }
+      ],
+      "added": "2026-12-23",
+      "added_by": "claude-daily"
+    },
+    {
       "id": "kalaga-treehouse",
       "section": "north",
       "title": "Гора Калага: домик на дереве на юго-востоке",
@@ -6936,6 +7046,127 @@
       ],
       "added": "2026-12-20",
       "added_by": "antigravity"
+    },
+    {
+      "id": "peewees-billboards",
+      "section": "north",
+      "title": "Белвилл, закусочная Peewees: четыре щита по штату",
+      "hint": "Сканируй щиты в WAiNK. Balsero, между US 10 и US 35, северо-западнее автосалона Рэнди. Север округа Марианна, US 82, на разделительной полосе у Big Pine. Уэйнинг-Сэндс, SR 27, восточная сторона. Округ Ламмокс, US 628 севернее развилки с SR 73. Слово из закрытых букв: BELVILLE. Потом зайди в Peewees в Белвилле и поговори с менеджером.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "MagicGameWorld",
+          "url": "https://www.magicgameworld.com/gta-6-peewees-billboards-guide-all-four-locations-and-the-belville-prize/"
+        },
+        {
+          "name": "Push Square",
+          "url": "https://pushsquare.com/guides/gta-6-peewees-billboard-locations-and-grand-prize-puzzle-solution"
+        },
+        {
+          "name": "VGTimes",
+          "url": "https://vgtimes.com/cheats/177334-gta-6-easter-eggs.html"
+        }
+      ],
+      "added": "2026-12-23",
+      "added_by": "claude-daily"
+    },
+    {
+      "id": "lummox-mushroom",
+      "section": "north",
+      "title": "Округ Ламмокс, металлические грибы: отсылка к The Last of Us",
+      "hint": "Округ Ламмокс, огороженный двор с огромными металлическими грибами северо-западнее моста North Kalaga Bridge. Перелезь через забор у дороги. Под самым большим грибом ищи проём в ножке и лезь по лестнице наверх.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "Insider Gaming",
+          "url": "https://insider-gaming.com/gta-6-last-of-us-easter-egg/"
+        },
+        {
+          "name": "GTA6Map.city",
+          "url": "https://gta6map.city/secrets/lummox-mushroom-guitar-hideout/"
+        }
+      ],
+      "added": "2026-12-23",
+      "added_by": "claude-daily",
+      "kind": "poi",
+      "note": "VGTimes пишет про юго-запад Ламмокса, Insider Gaming и GTA6Map.city - про север и восток, взято по двум."
+    },
+    {
+      "id": "game-horde-shelf",
+      "section": "north",
+      "title": "Порт-Геллхорн, магазин Game Horde: пародия на ремастеры The Last of Us",
+      "hint": "Порт-Геллхорн, магазин электроники Game Horde, на карте значок наушников. Найди полку с играми JoySystem у консолей и прочитай корешки в конце ряда.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "Insider Gaming",
+          "url": "https://insider-gaming.com/gta-6-last-of-us-easter-egg/"
+        },
+        {
+          "name": "VGTimes",
+          "url": "https://vgtimes.com/cheats/177334-gta-6-easter-eggs.html"
+        }
+      ],
+      "added": "2026-12-23",
+      "added_by": "claude-daily",
+      "kind": "poi"
+    },
+    {
+      "id": "kalaga-waterfall",
+      "section": "north",
+      "title": "Гора Калага: водопад у деревянного мостика",
+      "hint": "Национальный парк Калага, юго-западнее водохранилища, рядом Forest Mill Rd. Встань на деревянный пешеходный мостик у водопада, прыгай в воду и плыви на огни под мостом. Вылезай на каменный уступ у досок для сёрфинга и осмотри дальний край.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "LibertyCity",
+          "url": "https://libertycity.net/map/gta6/5659-hidden-party-cave.html"
+        },
+        {
+          "name": "GTA6Map.city",
+          "url": "https://gta6map.city/secrets/kalaga-waterfall-flooded-party-cave/"
+        }
+      ],
+      "added": "2026-12-23",
+      "added_by": "claude-daily"
+    },
+    {
+      "id": "lovers-lookout",
+      "section": "north",
+      "title": "Грейсон, Lovers Lookout: колодец у тропы",
+      "hint": "Юго-запад округа Ламмокс, у Грейсона, смотровая Lovers Lookout. Пройди в белую калитку и иди вдоль лент вверх. У колодца по дороге жми подсказку. Приходи вдвоём с напарником.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "GTA6Map.city",
+          "url": "https://gta6map.city/secrets/lovers-lookout-wishing-well/"
+        },
+        {
+          "name": "LibertyCity",
+          "url": "https://libertycity.net/map/gta6/5836-wishing-well.html"
+        }
+      ],
+      "added": "2026-12-23",
+      "added_by": "claude-daily"
+    },
+    {
+      "id": "emerald-telescope",
+      "section": "north",
+      "title": "Эмералд-Спрингс: телескоп на смотровой",
+      "hint": "Округ Келли, Эмералд-Спрингс, смотровая площадка у дороги. Подойди к телескопу и посмотри в него.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "Dexerto",
+          "url": "https://www.dexerto.com/wikis/gta-6/npc-encounters/supernatural-and-cryptids/bigfoot-prankster/"
+        },
+        {
+          "name": "VGTimes",
+          "url": "https://vgtimes.com/cheats/177334-gta-6-easter-eggs.html"
+        }
+      ],
+      "added": "2026-12-23",
+      "added_by": "claude-daily"
     },
     {
       "id": "driscoll-tower",
@@ -6975,6 +7206,30 @@
         437.8,
         536.2
       ]
+    },
+    {
+      "id": "banshee-showroom",
+      "section": "city",
+      "title": "Саутсайд, Sunrise Premium Autos: синий Banshee из GTA III",
+      "hint": "Север Саутсайда, El Joven Boulevard, салон Sunrise Premium Autos. Нужен Key Cloner из миссии Clonin' Keys, Makin' Gs. Сохранись, подойди к синему Banshee с белой полосой, выбери Clone Key и выезжай прямо через витрину, не через ворота. Машину с улицы не засчитают.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "KeenGamer",
+          "url": "https://www.keengamer.com/articles/guides/gta-6-capital-offense-trophy-blue-banshee-showroom-location/"
+        },
+        {
+          "name": "Rockstar Intel",
+          "url": "https://rockstarintel.com/gta-vi-brings-back-a-classic-gta-iii-banshee-easter-egg/"
+        },
+        {
+          "name": "MagicGameWorld",
+          "url": "https://www.magicgameworld.com/gta-6-bravado-banshee-location-sunrise-premium-autos-and-capital-offense/"
+        }
+      ],
+      "added": "2026-12-23",
+      "added_by": "claude-daily",
+      "chapter": 3
     },
     {
       "id": "radio-rhythm-night",
