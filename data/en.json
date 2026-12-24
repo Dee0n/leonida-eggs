@@ -246,8 +246,8 @@
     },
     "signpost": {
       "title": "Islands near Gambit Bay: signpost to the cities of older GTAs",
-      "hint": "The islands south of Cottonmouth Lake and Gambit Bay, the one with the piano. Go deep into the trees.",
-      "ru": "072b98d0"
+      "hint": "The Permit Keys between Southwind and Key Lento, by boat only. Land on the middle island of the chain and look among the trees on the sandy north side.",
+      "ru": "ea7ab542"
     },
     "sea-monster": {
       "title": "Shipwreck: mission \"Island Dreams\"",
@@ -1772,6 +1772,81 @@
       "title": "Yellow Pfister Gentrifier Comet outside the motel in Salton",
       "hint": "First throw a painted egg from the tallest tower north of Hamlet. Then clear the Kitty Litter lab in the big building in Salton. Leave, sleep for a day and come back: the car is parked outside that building. It has an alarm but no tracker.",
       "ru": "30f70da9"
+    },
+    "buckskin-sign": {
+      "title": "Buckskin Swamp: the red sign with numbers and arrows",
+      "hint": "Kelly County, north of Buckskin Swamp, a red wooden sign standing in the water. Don't read the sign itself, read its reflection. By compass: 8 steps west, 18 south, 13 southwest, 11 southeast. Turns are marked with a cross on a tree. At the end check the water by the broken stump. Go by day and watch for alligators.",
+      "ru": "ffff0815"
+    },
+    "starlet-gnome": {
+      "title": "Starlet Motel roof: a garden gnome styled after Tommy from Vice City",
+      "hint": "Kelly County, the Starlet Motel east of Port Gellhorn. Climb from the wooden bench onto the metal roof, go to the air conditioner above the office and walk around the figure.",
+      "ru": "5a3d76cb"
+    },
+    "landfill-slope": {
+      "title": "Vice-Dale County: West Vice-Dale County Landfill",
+      "hint": "West Vice-Dale County Landfill. Start at the stunt jump and walk along the mounds of trash. Look for a bicycle, then for purple boxes on the slope next to it.",
+      "ru": "7cac045a"
+    },
+    "deep-roots-bobby": {
+      "title": "Deep Roots Graveyard west of Southside: a nod to Greyfriars Bobby",
+      "hint": "Deep Roots Graveyard west of Southside, the eastern garden. Go to the north end of the large circular path and find the headstone marked Grey.",
+      "ru": "0bc3d447"
+    },
+    "grove-street": {
+      "title": "Grove Street dead end near Hamlet: CJ's street from San Andreas",
+      "hint": "Near Hamlet, find the dead-end Grove Street on the map and look at the street sign.",
+      "ru": "0ea150a1"
+    },
+    "panos-signs": {
+      "title": "Neon signs near Panos Plaza: a nod to the film They Live",
+      "hint": "Vice City, around Panos Plaza. Come at night and find seven faulty neon signs: Corporate Machine, Losewood, Enslave, We Sell Lies, Xero, Arm the Nation, Fat Berg. One letter flickers on each, put them together in this order.",
+      "ru": "b1be5219"
+    },
+    "stock-305-poster": {
+      "title": "Stockyard, Stock 305: a poster with a twist on Rockstar's motto",
+      "hint": "Vice City, Stockyard, the Stock 305 clothing store. Go inside and find the Say Sorry, Be Vice poster on the wall.",
+      "ru": "cbfb94ba"
+    },
+    "big-smoke-cigar": {
+      "title": "Ocean Beach: the Big Smoke cigar shop from San Andreas",
+      "hint": "Ocean Beach, near the Ocean View Hotel. Walk along the storefronts and look for the Big Smoke Cigar Co. sign.",
+      "ru": "fd80c357"
+    },
+    "phils-ammu-nation": {
+      "title": "Phil's Ammu-Nation in Bluegrass: Phil Cassidy from Vice City",
+      "hint": "Bluegrass, west of Southside, the Phil's Ammu-Nation gun store. Look at the sign, then go in and take a good look at the owner behind the counter.",
+      "ru": "f7644e05"
+    },
+    "simply-sound": {
+      "title": "Downtown, Simply Sound: tunes from past GTA games",
+      "hint": "Downtown, Vice Civic Center, the Simply Sound electronics store. Go to the display keyboards and try each one in turn.",
+      "ru": "0ed11b0f"
+    },
+    "bubblegum-statue": {
+      "title": "Washington Beach, Y Hotel: Princess Robot Bubblegum from GTA V",
+      "hint": "Washington Beach, the entrance to the Y Hotel. The statues are outside, no need to go in.",
+      "ru": "61b8a7fe"
+    },
+    "drip-drops-room-12": {
+      "title": "La Perle: the Drip Drops store and Room 12",
+      "hint": "La Perle, Del Rio Boulevard, the Drip Drops store. Go through the red Staff Only door, break open the small safe by the electrical meters and read the note. Leave through the back, cross the alley, take the outside stairs up one floor to Room 12. Kitchen safe: 4124.",
+      "ru": "2892e205"
+    },
+    "car-revenant-gauntlet": {
+      "title": "'69 Bravado Revenant Gauntlet (the John Wick car) in a barn in Frogswater",
+      "hint": "Kelly County, Frogswater, west of Ambrosia. The big red barn across the road from the PILOT WANTED sign by McKittrick Farm. Enter from the side by the blue container, the car is behind a wooden partition. No tracker, no alarm. Register it with Moses from Chapter 2.",
+      "ru": "c86397e6"
+    },
+    "car-flx-pwrd": {
+      "title": "Dinka '85 Blista with the FLX PWRD plate from Back to the Future in Waning Sands",
+      "hint": "Waning Sands, north end of Flamingo Parkway, the last beachfront mansion. Go through the gates to the fountain, the silver car is on the left by the garages. Open it with the Slim Jim. Photograph the plate before you register the car: it gets replaced.",
+      "ru": "c302ac19"
+    },
+    "car-soaring-phoenix": {
+      "title": "'77 Imponte Soaring Phoenix in a garage in Watson Bay",
+      "hint": "Mariana County, Watson Bay, a garage blocked by a forklift and a pallet. Get in the forklift, move the pallet away from the doors, then go in through the side door at the back. No tracker, no alarm.",
+      "ru": "e607dfe3"
     }
   },
   "waink": {

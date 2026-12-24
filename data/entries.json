@@ -3,7 +3,7 @@
     "title": "ЛЕОНИДА",
     "subtitle": "ЛИСТОК ПАСХАЛОК",
     "issue": 2,
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "game": "Grand Theft Auto VI",
     "news_title": "Что нового в выпуске №2 (с 24.11)",
     "news": [
@@ -1404,12 +1404,20 @@
       "id": "signpost",
       "section": "water",
       "title": "Острова у Gambit Bay: указатель на города прошлых GTA",
-      "hint": "Острова южнее Cottonmouth Lake и Gambit Bay, тот, где пианино. Иди вглубь деревьев.",
-      "confidence": "single",
+      "hint": "Острова Permit Keys между Southwind и Ки-Ленто, только на лодке. Высадись на среднем острове цепочки и ищи среди деревьев на песчаном севере.",
+      "confidence": "confirmed",
       "sources": [
         {
           "name": "Beebom",
           "url": "https://beebom.com/gta-6-easter-eggs/"
+        },
+        {
+          "name": "VGTimes",
+          "url": "https://vgtimes.com/cheats/177334-gta-6-easter-eggs.html"
+        },
+        {
+          "name": "GTA6Map.city",
+          "url": "https://gta6map.city/secrets/gta-cities-signpost-lonely-island/"
         }
       ],
       "added": "2026-11-24",
@@ -1418,7 +1426,8 @@
       "image_source": {
         "name": "Beebom",
         "url": "https://beebom.com/gta-6-easter-eggs/"
-      }
+      },
+      "note": "Beebom писал про остров с пианино, VGTimes и GTA6Map.city указывают средний остров Permit Keys, VGTimes отдельно пишет, что пианино на другом острове."
     },
     {
       "id": "sea-monster",
@@ -6939,6 +6948,71 @@
       "note": "gameta.gg подтверждает машину и мотель в Salton, порядок действий есть только у GTA6Map.city, поэтому single: https://gameta.gg/gta6/vehicles/gentrifier-comet/"
     },
     {
+      "id": "car-revenant-gauntlet",
+      "section": "cars",
+      "title": "'69 Bravado Revenant Gauntlet (машина Джона Уика) в амбаре во Фрогсуотер",
+      "hint": "Округ Келли, Фрогсуотер, западнее Амброзии. Большой красный амбар через дорогу от вывески PILOT WANTED у фермы McKittrick. Вход сбоку, у синего контейнера, машина за деревянной перегородкой. Трекера и сигнализации нет. Регистрация у Moses с главы 2.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "MagicGameWorld",
+          "url": "https://www.magicgameworld.com/gta-6-revenant-gauntlet-frogswater-john-wick-build/"
+        },
+        {
+          "name": "gameta.gg",
+          "url": "https://gameta.gg/gta6/vehicles/revenant-gauntlet/"
+        },
+        {
+          "name": "GTA6Map.city",
+          "url": "https://gta6map.city/secrets/revenant-gauntlet-barn-east-kelly/"
+        }
+      ],
+      "added": "2026-12-24",
+      "added_by": "claude-daily"
+    },
+    {
+      "id": "car-flx-pwrd",
+      "section": "cars",
+      "title": "Dinka '85 Blista с номером FLX PWRD из «Назад в будущее» в Уэйнинг-Сэндс",
+      "hint": "Уэйнинг-Сэндс, север Flamingo Parkway, последний особняк у пляжа. Пройди через ворота к фонтану, серебристая машина слева у гаражей. Открой Slim Jim. Номер сфотографируй до регистрации: потом его заменят.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "GAMES.GG",
+          "url": "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-delorean-flx-pwrd-car-location/"
+        },
+        {
+          "name": "GTA6Map.city",
+          "url": "https://gta6map.city/secrets/flx-pwrd-blista/"
+        }
+      ],
+      "added": "2026-12-24",
+      "added_by": "claude-daily"
+    },
+    {
+      "id": "car-soaring-phoenix",
+      "section": "cars",
+      "title": "'77 Imponte Soaring Phoenix в гараже у залива Уотсон",
+      "hint": "Округ Марианна, залив Уотсон, гараж, заставленный погрузчиком и поддоном. Сядь в погрузчик, убери поддон от ворот, потом зайди через боковую дверь сзади. Трекера и сигнализации нет.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "gameta.gg",
+          "url": "https://gameta.gg/gta6/vehicles/soaring-phoenix/"
+        },
+        {
+          "name": "LibertyCity",
+          "url": "https://libertycity.net/map/gta6/3504-soaring-phoenix.html"
+        },
+        {
+          "name": "GTA6Map.city",
+          "url": "https://gta6map.city/secrets/imponte-soaring-phoenix-watson-bay-forklift-garage/"
+        }
+      ],
+      "added": "2026-12-24",
+      "added_by": "claude-daily"
+    },
+    {
       "id": "leonida-bay-ruins",
       "section": "water",
       "title": "Залив Леонида: дно между Mile Zero и Gambit Bay",
@@ -7169,6 +7243,96 @@
       "added_by": "claude-daily"
     },
     {
+      "id": "buckskin-sign",
+      "section": "north",
+      "title": "Болото Buckskin: красный знак с числами и стрелками",
+      "hint": "Округ Келли, север болота Buckskin Swamp, красный деревянный знак в воде. Читай не сам знак, а его отражение. По компасу: 8 шагов на запад, 18 на юг, 13 на юго-запад, 11 на юго-восток. Повороты отмечены крестом на дереве. В конце осмотри воду у сломанного пня. Лучше днём, рядом аллигаторы.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "GameRant",
+          "url": "https://gamerant.com/gta-6-buckskin-swamp-puzzle-rewards/"
+        },
+        {
+          "name": "Pro-Gamer.gg",
+          "url": "https://pro-gamer.gg/gta-6-buckskin-swamp-sign-puzzle/"
+        }
+      ],
+      "added": "2026-12-24",
+      "added_by": "claude-daily"
+    },
+    {
+      "id": "starlet-gnome",
+      "section": "north",
+      "title": "Мотель Starlet, крыша: садовый гном в стиле Томми из Vice City",
+      "hint": "Округ Келли, мотель Starlet восточнее Порт-Геллхорна. С деревянной скамейки залезь на металлическую крышу, иди к кондиционеру над офисом и обойди фигурку кругом.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "Press F News",
+          "url": "https://news.pressf.com/article/20261218_gta_6_gde_nayti_gnoma_v_trusakh_tommi_versetti_na_kryshe"
+        },
+        {
+          "name": "GTA6Map.city",
+          "url": "https://gta6map.city/secrets/starlet-roof-gnome/"
+        },
+        {
+          "name": "Gamers-Life",
+          "url": "https://gamers-life.ru/gajdy/gnom-tommi-versetti-v-gta-6-dve-tochki-na-karte/"
+        }
+      ],
+      "added": "2026-12-24",
+      "added_by": "claude-daily",
+      "kind": "poi"
+    },
+    {
+      "id": "landfill-slope",
+      "section": "north",
+      "title": "Округ Вайс-Дейл: свалка West Vice-Dale County Landfill",
+      "hint": "Запад округа Вайс-Дейл, свалка West Vice-Dale County Landfill. Начни от трамплина и иди вдоль куч мусора. Ориентир - велосипед, рядом на склоне ищи фиолетовые коробки.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "GTA6Map.city",
+          "url": "https://gta6map.city/secrets/vice-dale-landfill-game-burial/"
+        }
+      ],
+      "added": "2026-12-24",
+      "added_by": "claude-daily"
+    },
+    {
+      "id": "deep-roots-bobby",
+      "section": "north",
+      "title": "Кладбище Deep Roots западнее Саутсайда: отсылка к Грейфрайерс Бобби",
+      "hint": "Кладбище Deep Roots западнее Саутсайда, восточный сад. Дойди до северного края большой круглой дорожки и найди надгробие с именем Grey.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "GTA6Map.city",
+          "url": "https://gta6map.city/secrets/greyfriars-bobby-dog-grave/"
+        }
+      ],
+      "added": "2026-12-24",
+      "added_by": "claude-daily",
+      "kind": "poi"
+    },
+    {
+      "id": "grove-street",
+      "section": "north",
+      "title": "Тупик Grove Street у Хэмлета: улица Си-Джея из San Andreas",
+      "hint": "Рядом с Хэмлетом найди на карте тупиковую улицу Grove Street и посмотри на табличку с названием.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "VGTimes",
+          "url": "https://vgtimes.com/cheats/177334-gta-6-easter-eggs.html"
+        }
+      ],
+      "added": "2026-12-24",
+      "added_by": "claude-daily",
+      "kind": "poi"
+    },
+    {
       "id": "driscoll-tower",
       "section": "city",
       "title": "Даунтаун: небоскрёб Driscoll Tower",
@@ -7230,6 +7394,137 @@
       "added": "2026-12-23",
       "added_by": "claude-daily",
       "chapter": 3
+    },
+    {
+      "id": "panos-signs",
+      "section": "city",
+      "title": "Неоновые вывески у Panos Plaza: отсылка к фильму «Чужие среди нас»",
+      "hint": "Вайс-Сити, район Panos Plaza. Приезжай ночью и найди семь неисправных неоновых вывесок: Corporate Machine, Losewood, Enslave, We Sell Lies, Xero, Arm the Nation, Fat Berg. На каждой мигает одна буква, сложи их в этом порядке.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "GameRant",
+          "url": "https://gamerant.com/gta-6-secrets-easter-eggs-consume-signs"
+        }
+      ],
+      "added": "2026-12-24",
+      "added_by": "claude-daily",
+      "kind": "poi"
+    },
+    {
+      "id": "stock-305-poster",
+      "section": "city",
+      "title": "Сток-ярд, магазин Stock 305: постер с переделанным девизом Rockstar",
+      "hint": "Вайс-Сити, Сток-ярд, магазин одежды Stock 305. Зайди внутрь и найди на стене постер Say Sorry, Be Vice.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "VGTimes",
+          "url": "https://vgtimes.com/cheats/177334-gta-6-easter-eggs.html"
+        },
+        {
+          "name": "GTA6Map.city",
+          "url": "https://gta6map.city/secrets/say-sorry-be-vice-poster/"
+        }
+      ],
+      "added": "2026-12-24",
+      "added_by": "claude-daily",
+      "kind": "poi"
+    },
+    {
+      "id": "big-smoke-cigar",
+      "section": "city",
+      "title": "Оушен-Бич: табачная лавка Big Smoke из San Andreas",
+      "hint": "Оушен-Бич, рядом с отелем Ocean View. Иди пешком вдоль витрин и ищи вывеску Big Smoke Cigar Co.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "VGTimes",
+          "url": "https://vgtimes.com/cheats/177334-gta-6-easter-eggs.html"
+        },
+        {
+          "name": "GTA6Map.city",
+          "url": "https://gta6map.city/secrets/big-smoke-cigar-co/"
+        }
+      ],
+      "added": "2026-12-24",
+      "added_by": "claude-daily",
+      "kind": "poi"
+    },
+    {
+      "id": "phils-ammu-nation",
+      "section": "city",
+      "title": "Phil's Ammu-Nation в Bluegrass: Фил Кэссиди из Vice City",
+      "hint": "Bluegrass, западнее Саутсайда, оружейный Phil's Ammu-Nation. Посмотри на вывеску, потом зайди и присмотрись к хозяину за прилавком.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "VGTimes",
+          "url": "https://vgtimes.com/cheats/177334-gta-6-easter-eggs.html"
+        },
+        {
+          "name": "GTA6Map.city",
+          "url": "https://gta6map.city/secrets/phils-ammu-nation-reference/"
+        }
+      ],
+      "added": "2026-12-24",
+      "added_by": "claude-daily",
+      "kind": "poi"
+    },
+    {
+      "id": "simply-sound",
+      "section": "city",
+      "title": "Даунтаун, магазин Simply Sound: мелодии из прошлых GTA",
+      "hint": "Даунтаун, торговый центр Vice Civic Center, магазин электроники Simply Sound. Подойди к клавишным на витрине и попробуй каждый инструмент по очереди.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "GTA6Map.city",
+          "url": "https://gta6map.city/secrets/simply-sound-piano-gta-themes/"
+        }
+      ],
+      "added": "2026-12-24",
+      "added_by": "claude-daily",
+      "kind": "poi"
+    },
+    {
+      "id": "bubblegum-statue",
+      "section": "city",
+      "title": "Вашингтон-Бич, Y Hotel: Princess Robot Bubblegum из GTA V",
+      "hint": "Вашингтон-Бич, вход в отель Y Hotel. Статуи стоят снаружи, заходить внутрь не нужно.",
+      "confidence": "single",
+      "sources": [
+        {
+          "name": "VGTimes",
+          "url": "https://vgtimes.com/cheats/177334-gta-6-easter-eggs.html"
+        }
+      ],
+      "added": "2026-12-24",
+      "added_by": "claude-daily",
+      "kind": "poi"
+    },
+    {
+      "id": "drip-drops-room-12",
+      "section": "city",
+      "title": "Ла-Перль: магазин Drip Drops и комната 12",
+      "hint": "Ла-Перль, Del Rio Boulevard, магазин Drip Drops. Пройди за красную дверь Staff Only, вскрой маленький сейф у электрощитка и прочитай записку. Выйди сзади, перейди переулок, по наружной лестнице на второй этаж, комната 12. Сейф на кухне: 4124.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "name": "GTA6.house",
+          "url": "https://gta6.house/guides/gta-6-illegal-sneaker-trade-safe-room-12-code"
+        },
+        {
+          "name": "Vice Keys",
+          "url": "https://getvicekeys.com/guides/gta-6-illegal-sneaker-trade-safe-code"
+        },
+        {
+          "name": "GTA6Map.city",
+          "url": "https://gta6map.city/secrets/drip-drops-room-12/"
+        }
+      ],
+      "added": "2026-12-24",
+      "added_by": "claude-daily"
     },
     {
       "id": "radio-rhythm-night",
